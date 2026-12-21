@@ -29,7 +29,7 @@
 - sparse down GEMM 相对 dense down GEMM 的 relative L2 误差为 `4.85e-5`、`6.79e-5`、`3.87e-4`
 - Wikitext validation 的 PPL 由原始 dense 的 5.9078 变为 down-only 稀疏模型的 6.6305
 
-详细 kernel 结果见 `weight_sparse/check_down_only.json`，模型验证结果见 `weight_sparse/validation_down_only/summary.json`。
+详细 kernel 结果见 `weight_sparse/check_down_only.json`，模型验证结果见 `weight_sparse/validation/summary.json`。
 
 ## SGLang 效率
 
