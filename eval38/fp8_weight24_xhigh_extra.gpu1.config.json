@@ -1,0 +1,32 @@
+{
+  "model_path": "/fsx/lihongbin/model/Qwen3.8-27B-FP8-MLP-SparseGPT-2of4",
+  "quantization": "fp8",
+  "kv_cache_dtype": "fp8_e4m3",
+  "attention_backend": "trtllm_mha",
+  "page_size": 64,
+  "mamba_radix_cache_strategy": "extra_buffer",
+  "max_running_requests": 64,
+  "context_length": null,
+  "cuda_graph_backend_prefill": null,
+  "gpu": 1,
+  "pid": 1210713,
+  "probe": "7",
+  "launches": {
+    "prefill": "Q38_FP8 prefill trtllm_paged_attention_context QKV=E4M3 D=256 q=(16384, 24, 256) k=(33333, 4, 64, 256) v=(33333, 4, 64, 256) out=torch.bfloat16",
+    "decode": "Q38_FP8 decode trtllm_paged_attention_decode QKV=E4M3 D=256 q=(64, 24, 256) k=(33333, 4, 64, 256) v=(33333, 4, 64, 256) out=torch.bfloat16"
+  },
+  "mlp": "weight 2of4",
+  "mlp_layers": 64,
+  "mlp_dtype": "fp8",
+  "projections": [
+    "gate_up_proj",
+    "down_proj"
+  ],
+  "gemm": "CUTLASS",
+  "weight_implementation": "split2_acc",
+  "reasoning_effort": "xhigh",
+  "probe_prompt_tokens": {
+    "medium": 17,
+    "xhigh": 59
+  }
+}

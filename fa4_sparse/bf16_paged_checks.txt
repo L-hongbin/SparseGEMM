@@ -1,0 +1,42 @@
+paged torch.float8_e4m3fn
+1 1 False 0.0
+1 129 False 0.0
+1 4097 False 0.0
+paged torch.float8_e4m3fn
+3 99 True 0.0
+147 147 True 0.0
+258 541 True 0.0
+paged torch.bfloat16
+129 261 False 0.0
+3 129 False 0.0
+paged torch.bfloat16
+1 4096 False 0.0
+paged torch.bfloat16
+1 1 False 0.0
+1 7 False 0.0
+1 127 False 0.0
+1 130 False 0.0
+1 212 False 0.0
+1 388 False 0.0
+1 511 False 0.0
+1 1024 False 0.0
+replay torch.float8_e4m3fn 8 1 False 0.0
+replay torch.float8_e4m3fn 8 127 False 0.0
+replay torch.float8_e4m3fn 8 129 False 0.0
+replay torch.float8_e4m3fn 8 2051 False 0.0
+replay torch.float8_e4m3fn 8 4096 False 0.0
+replay torch.float8_e4m3fn 4 1 True 0.0
+replay torch.float8_e4m3fn 4 127 True 0.0
+replay torch.float8_e4m3fn 4 129 True 0.0027711340226233006
+replay torch.float8_e4m3fn 4 2051 True 0.026601193472743034
+replay torch.float8_e4m3fn 4 4096 True 0.026886535808444023
+replay torch.bfloat16 8 1 False 0.0
+replay torch.bfloat16 8 127 False 0.0
+replay torch.bfloat16 8 129 False 0.0
+replay torch.bfloat16 8 2051 False 0.0
+replay torch.bfloat16 8 4096 False 0.0
+replay torch.bfloat16 4 1 True 0.0
+replay torch.bfloat16 4 127 True 0.0
+replay torch.bfloat16 4 129 True 0.003584082704037428
+replay torch.bfloat16 4 2051 True 0.003611735301092267
+replay torch.bfloat16 4 4096 True 0.0034096278250217438

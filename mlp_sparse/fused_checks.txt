@@ -1,0 +1,15 @@
+bf16 CUDA events 1 ['_ZN3q3810fused_downEN7cutlass4gemm6kernel13GemmUniversalIN4c']
+fp8 CUDA events 1 ['_ZN3q3810fused_downEN7cutlass4gemm6kernel13GemmUniversalIN4c']
+nvfp4 CUDA events 1 ['_ZN3q3810fused_downEN7cutlass4gemm6kernel13GemmUniversalIN4c']
+sm100a_16_51503d7cd4678b8c_9e4e1ed57483.so
+        /*4a80*/                   UTCHMMA gdesc[UR30], gdesc[UR32], tmem[UR9], tmem[UR28], idesc[UR29], UP3 ;  /* 0x00ff1c201e0075ea */
+sm100a_4_51503d7cd4678b8c_9e4e1ed57483.so
+        /*50e0*/                   UTCOMMA.4X gdesc[UR52], gdesc[UR56], tmem[UR17], tmem[UR50], idesc[UR51], tmem[UR12], UP2 ;  /* 0x800c3238340075ea */
+sm100a_8_51503d7cd4678b8c_9e4e1ed57483.so
+        /*5090*/                   UTCQMMA gdesc[UR40], gdesc[UR42], tmem[UR18], tmem[UR38], idesc[UR39], tmem[UR12], UP2 ;  /* 0x000c262a28007dea */
+
+SGLang NVFP4 smoke, GPU 5, MLP_SPARSE_IMPL=fused, MLP_SPARSE_MIN_TOKENS=1, decode graph BS 1/2/4, prefill graph off
+answer '7' tokens 25
+answer '7' tokens 412
+NVFP4 fused layers 64 small True
+NVFP4 fused layers 64 small False

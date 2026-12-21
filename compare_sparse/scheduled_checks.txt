@@ -1,0 +1,16 @@
+torch.float8_e4m3fn 32 32 11 bitwise_equal
+torch.float8_e4m3fn 47 321 11 bitwise_equal
+torch.float8_e4m3fn 64 2048 11 bitwise_equal
+torch.bfloat16 32 32 11 bitwise_equal
+torch.bfloat16 47 321 11 bitwise_equal
+torch.bfloat16 64 2048 11 bitwise_equal
+cutlass___call____fa4_FlashAttentionForwardSm100_True_True_True_True_True_ScheduledFlashAttentionForwardSm100_object_at__Tensorgmemoi64i64i641_Tensorgmemoi64i64i641_Tensorgmemoi64i.sm_100a.cubin
+UR51
+0x8410014
+sparse_bit=1
+/*3150*/                   UTCQMMA tmem[UR11], gdesc[UR54], tmem[UR9], tmem[UR50], idesc[UR51], UP0
+cutlass___call____fa4_FlashAttentionForwardSm100_True_False_True_True_True_ScheduledFlashAttentionForwardSm100_object_at__Tensorgmemoi64i64i641_Tensorgmemoi64i64i641_Tensorgmemoi64.sm_100a.cubin
+UR5
+0x8410494
+sparse_bit=1
+/*3dd0*/                   UTCHMMA tmem[UR69], gdesc[UR6], tmem[UR23], tmem[UR4], idesc[UR5], UP0

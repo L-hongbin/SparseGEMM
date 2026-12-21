@@ -1,0 +1,20 @@
+{
+  "fp8_weight24_xhigh_extra": {
+    "lcb": {
+      "generated": 1055,
+      "total": 1055,
+      "length": 194,
+      "mean_tokens": 51418,
+      "graded": 1055,
+      "correct": 252,
+      "score": 23.886
+    },
+    "omni": {
+      "generated": 1355,
+      "total": 1355,
+      "length": 19,
+      "mean_tokens": 4591,
+      "score": 77.89
+    }
+  }
+}

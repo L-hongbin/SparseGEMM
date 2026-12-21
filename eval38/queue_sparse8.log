@@ -1,0 +1,15 @@
+Thu Dec 17 16:39:48 2026 Waiting for scores ['fp8/lcb', 'nvfp4/lcb', 'fp8_attn8/lcb', 'fp8_attn8/omni', 'nvfp4_attn8/lcb', 'nvfp4_attn8/omni']
+Thu Dec 17 16:45:48 2026 Waiting for scores ['fp8/lcb', 'fp8_attn8/lcb', 'fp8_attn8/omni', 'nvfp4_attn8/lcb', 'nvfp4_attn8/omni']
+Thu Dec 17 17:08:48 2026 Waiting for scores ['fp8/lcb', 'fp8_attn8/lcb', 'fp8_attn8/omni', 'nvfp4_attn8/lcb']
+Thu Dec 17 17:21:48 2026 Waiting for scores ['fp8_attn8/lcb', 'fp8_attn8/omni', 'nvfp4_attn8/lcb']
+Thu Dec 17 17:40:48 2026 Waiting for scores ['fp8_attn8/lcb']
+Thu Dec 17 18:03:48 2026 Prior scores complete, starting [0, 1, 2, 3]
+Thu Dec 17 18:03:49 2026 fp8_fa4_sparse loading 381523
+Thu Dec 17 18:03:49 2026 nvfp4_tritonm loading 381524
+Thu Dec 17 18:03:49 2026 nvfp4_fa4_sparse loading Thu Dec 17 18:03:49 2026381525 
+fp8_tritonm loading 381526
+Thu Dec 17 21:10:12 2026 nvfp4_fa4_sparse generated
+Thu Dec 17 21:34:52 2026 nvfp4_tritonm generated
+Thu Dec 17 21:45:02 2026 fp8_fa4_sparse generated
+Thu Dec 17 22:17:39 2026 fp8_tritonm generated
+Thu Dec 17 22:22:19 2026 Complete, see comparison_sparse8.csv

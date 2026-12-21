@@ -1,0 +1,12 @@
+bf16 1 ok
+bf16 64 ok
+bf16 129 ok
+bf16 2048 ok
+fp8 1 ok
+fp8 64 ok
+fp8 129 ok
+fp8 2048 ok
+nvfp4 1 ok
+nvfp4 64 ok
+nvfp4 129 ok
+nvfp4 2048 ok

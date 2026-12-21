@@ -1,0 +1,15 @@
+case,stage,median_ms
+cusparselt_prune,prune,0.04097087860107422
+torch_prune,prune,0.07229504108428955
+cusparselt_compress,compress,0.5031548690795898
+cutlass_compress,compress,0.20207199096679687
+tilelang_compress,compress,0.07350016117095948
+torch_compress,compress,0.5068352127075195
+cusparselt_gemm,gemm,0.1934102439880371
+cutlass_gemm,gemm,0.2819798469543457
+tilelang_gemm,gemm,0.28571487426757813
+torch_gemm,gemm,0.21840192794799806
+cusparselt_pipeline,prune_compress_gemm,0.8111158752441406
+cutlass_pipeline,prune_compress_gemm,0.523732795715332
+tilelang_pipeline,prune_compress_gemm,0.3494294357299805
+torch_pipeline,prune_compress_gemm,1.0173165130615236

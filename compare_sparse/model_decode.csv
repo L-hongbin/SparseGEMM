@@ -1,0 +1,5 @@
+case,dense_tps,fa4_sparse_before_tps,fa4_sparse_after_tps,fa4_sparse_gain_pct,fa4_sparse_vs_dense_pct,tritonm_before_tps,tritonm_after_tps,tritonm_gain_pct,tritonm_vs_dense_pct
+uniform4k,5000.11,4604.23,4674.01,1.52,-6.52,4091.89,4197.41,2.58,-16.05
+mix4k,4894.11,4397.61,4586.75,4.3,-6.28,3991.96,4105.2,2.84,-16.12
+tail4k,4421.57,3394.0,4553.11,34.15,2.97,3874.22,4003.83,3.35,-9.45
+mix8k,4410.18,3784.97,4074.58,7.65,-7.61,3279.08,3428.93,4.57,-22.25

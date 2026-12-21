@@ -1,0 +1,79 @@
+Check test_bf16
+Verified 6 position pairs x 4 KV heads x 16 groups, identity V, shuffled slots.
+tritonm sparse decode torch.Size([10, 24, 256]) torch.bfloat16 page 64 scales 1.0 1.0
+1 1 True 0.0
+2 1 True 0.001878
+3 1 True 0.001768
+4 1 True 0.001699
+31 2 True 0.001635
+32 2 True 0.001648
+33 2 True 0.001646
+63 3 True 0.001669
+64 4 True 0.001662
+65 1 True 0.001627
+17 2 False 0.001989
+67 3 False 0.001932
+129 1 False 0.002109
+511 4 False 0.002145
+4097 7 False 0.002159
+65535 8 False 0.00228
+0x8410494
+/*4330*/                   UTCHMMA tmem[UR72], gdesc[UR70], tmem[UR5], tmem[UR68], idesc[UR69], !UPT ;   /* 0x00ff4446480079ea */
+/*4360*/                   UTCHMMA tmem[UR68], gdesc[UR16], tmem[UR5], tmem[UR72], idesc[UR73], UPT ;    /* 0x00ff4810440079ea */
+2 @%p87 tcgen05.mma.sp.cta_group::1.kind::f16 [%r629], [packed_addr], %rd194, [meta_addr], sparse_desc, %p86;
+18 /*1c30*/                   UTCHMMA gdesc[UR68], gdesc[UR70], tmem[UR8], tmem[UR72], idesc[UR73], !UPT ;  /* 0x00ff4846440075ea */
+registers 255 spills 4
+tritonm sparse prefill torch.Size([1, 24, 256]) torch.bfloat16
+1 0 0.0
+17 3 0.0019048075191676617
+64 65 0.0021136843133717775
+129 127 0.0021465925965458155
+257 0 0.0019585026893764734
+1 128 0.0021296567283570766
+191 0 0.001930423197336495
+64 7 0.0020121801644563675
+257 129 0.0021474717650562525
+Check test
+<frozen runpy>:128: RuntimeWarning: 'tritonm.test' found in sys.modules after import of package 'tritonm', but prior to execution of 'tritonm.test'; this may result in unpredictable behaviour
+1 1 True 0.0
+2 1 True 0.001153
+3 1 True 0.001182
+4 1 True 0.001122
+31 2 True 0.001649
+32 2 True 0.001756
+33 2 True 0.001672
+63 3 True 0.001596
+64 4 True 0.001719
+65 1 True 0.001604
+17 2 False 0.021486
+67 3 False 0.021546
+129 1 False 0.022425
+511 4 False 0.024132
+4097 7 False 0.025347
+65535 8 False 0.026157
+0x8410014
+/*3b90*/                   UTCQMMA tmem[UR52], gdesc[UR4], tmem[UR53], tmem[UR56], idesc[UR57], !UPT ;   /* 0x00ff3804340079ea */
+1 @%p87 tcgen05.mma.sp.cta_group::1.kind::f8f6f4 [%r644], [packed_addr], %rd144, [meta_addr], sparse_desc, %p86;
+9 /*1cb0*/                   UTCQMMA gdesc[UR12], gdesc[UR4], tmem[UR17], tmem[UR56], idesc[UR57], !UPT ;  /* 0x00ff38040c0075ea */
+registers 246 spills 0
+Check metadata
+<frozen runpy>:128: RuntimeWarning: 'tritonm.metadata' found in sys.modules after import of package 'tritonm', but prior to execution of 'tritonm.metadata'; this may result in unpredictable behaviour
+Verified 6 position pairs x 4 KV heads x 16 groups, identity V, shuffled slots.
+Check prefill
+<frozen runpy>:128: RuntimeWarning: 'tritonm.prefill' found in sys.modules after import of package 'tritonm', but prior to execution of 'tritonm.prefill'; this may result in unpredictable behaviour
+1 0 0.0
+17 3 0.015765104442834854
+64 65 0.022127745673060417
+129 127 0.022253835573792458
+257 0 0.01805759035050869
+1 128 0.023417718708515167
+191 0 0.01748359575867653
+64 7 0.01937406323850155
+257 129 0.022260436788201332
+1 128 0.023649338632822037
+191 0 0.017570318654179573
+64 7 0.019117748364806175
+257 129 0.02222578041255474
+Check storage_test
+Unaligned decode and prefill agree exactly with aligned storage.
+Verified E4M3 saturation and non-unit scaling.

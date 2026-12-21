@@ -1,0 +1,33 @@
+{
+  "model_path": "/fsx/lihongbin/model/Qwen3.8-27B-FP8",
+  "quantization": "fp8",
+  "kv_cache_dtype": "fp8_e4m3",
+  "attention_backend": "triton",
+  "page_size": 128,
+  "mamba_radix_cache_strategy": "extra_buffer",
+  "max_running_requests": 64,
+  "context_length": null,
+  "cuda_graph_backend_prefill": "breakable",
+  "gpu": 3,
+  "pid": 5428,
+  "probe": "7",
+  "launches": {
+    "prefill": "tritonm sparse prefill torch.Size([16384, 24, 256]) torch.float8_e4m3fn",
+    "decode": "tritonm sparse decode torch.Size([64, 24, 256]) torch.float8_e4m3fn page 128 scales 1.0 1.0"
+  },
+  "kernel": "tritonm",
+  "sparsity": "P 2:4",
+  "settings": {
+    "CUDA_VISIBLE_DEVICES": "3",
+    "SGLANG_JIT_DEEPGEMM_PRECOMPILE": "0",
+    "Q38_REQUIRE_SPARSE_FP8": "1",
+    "TRITONM_IMPL": "native",
+    "TRITONM_TUNE_DECODE": "1",
+    "FA4_SPARSE_SPLIT_KV": "auto"
+  },
+  "reasoning_effort": "xhigh",
+  "probe_prompt_tokens": {
+    "medium": 17,
+    "xhigh": 59
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "nvfp4_weight24_xhigh_extra": {
+    "lcb": {
+      "generated": 1055,
+      "total": 1055,
+      "length": 174,
+      "mean_tokens": 42089,
+      "graded": 1055,
+      "correct": 4,
+      "score": 0.379
+    },
+    "omni": {
+      "generated": 1355,
+      "total": 1355,
+      "length": 277,
+      "mean_tokens": 19685,
+      "score": 33.61
+    }
+  }
+}

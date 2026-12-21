@@ -1,0 +1,33 @@
+fp8 1 split max_rel_l2 1.205576865004332e-07 last_mismatch_pct 0.0
+fp8 7 split max_rel_l2 7.985732372617349e-05 last_mismatch_pct 0.005580357174039818
+fp8 8 split max_rel_l2 2.1627070964314044e-05 last_mismatch_pct 0.01464843808207661
+fp8 16 split max_rel_l2 9.281882375944406e-05 last_mismatch_pct 0.0244140625
+fp8 32 split max_rel_l2 5.735690501751378e-05 last_mismatch_pct 0.014038085646461695
+fp8 48 split max_rel_l2 4.717761476058513e-05 last_mismatch_pct 0.01302083401242271
+fp8 63 split max_rel_l2 4.5883338316343725e-05 last_mismatch_pct 0.01550099259475246
+fp8 64 split max_rel_l2 4.3846295739058405e-05 last_mismatch_pct 0.015563964552711695
+fp8 65 split max_rel_l2 3.456459671724588e-05 last_mismatch_pct 0.013221154222264886
+fp8 96 split max_rel_l2 2.9648872441612184e-05 last_mismatch_pct 0.012613933358807117
+fp8 128 split max_rel_l2 4.2820305679924786e-05 last_mismatch_pct 0.01541137753520161
+nvfp4 1 split max_rel_l2 0.0 last_mismatch_pct 0.0
+nvfp4 7 split max_rel_l2 4.649201946449466e-05 last_mismatch_pct 0.005580357174039818
+nvfp4 8 split max_rel_l2 8.556828134942407e-08 last_mismatch_pct 0.002441406286379788
+nvfp4 16 split max_rel_l2 3.124247814412229e-05 last_mismatch_pct 0.0036621095205191523
+nvfp4 32 split max_rel_l2 2.2805590560892597e-05 last_mismatch_pct 0.0018310547602595761
+nvfp4 48 split max_rel_l2 2.0380843125167303e-05 last_mismatch_pct 0.0044759115553461015
+nvfp4 63 split max_rel_l2 1.7740077964845113e-05 last_mismatch_pct 0.001860119118646253
+nvfp4 64 split max_rel_l2 3.9442352317564655e-06 last_mismatch_pct 0.0030517578125
+nvfp4 65 split max_rel_l2 1.1347696272423491e-05 last_mismatch_pct 0.004206730955047533
+nvfp4 96 split max_rel_l2 9.766145922185387e-06 last_mismatch_pct 0.00386556021112483
+nvfp4 128 split max_rel_l2 1.1928382264159154e-05 last_mismatch_pct 0.002746582140389364
+bf16 512 cluster 1 CUDA kernel
+fp8 64 split 1 CUDA kernel
+fp8 512 cluster 1 CUDA kernel
+nvfp4 64 split 1 CUDA kernel
+nvfp4 512 cluster 1 CUDA kernel
+
+FP8 SGLang TP1, GPU 5, MLP_SPARSE_IMPL=fused, MLP_SPARSE_MIN_TOKENS=1, MLP_SPARSE_SPLIT_K=2, decode graph BS 1/2/4, prefill graph off
+answer '7' tokens 25
+answer '7' tokens 604
+FP8 fused layers 64 mode split
+FP8 fused layers 64 mode cluster

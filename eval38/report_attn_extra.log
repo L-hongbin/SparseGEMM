@@ -1,0 +1,651 @@
+Sat Dec 19 05:42:29 2026 0 of 9640 generated, 0 of 8 scored, 0 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 0/1055 score - omni 0/1355 score - LCB graded 0
+fp8_fa4_sparse_xhigh_extra lcb 0/1055 score - omni 0/1355 score - LCB graded 0
+nvfp4_tritonm_xhigh_extra lcb 0/1055 score - omni 0/1355 score - LCB graded 0
+nvfp4_fa4_sparse_xhigh_extra lcb 0/1055 score - omni 0/1355 score - LCB graded 0
+Sat Dec 19 05:44:30 2026 365 of 9640 generated, 0 of 8 scored, 1 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 8/1055 score - omni 54/1355 score - LCB graded 0
+fp8_fa4_sparse_xhigh_extra lcb 4/1055 score - omni 46/1355 score - LCB graded 0
+nvfp4_tritonm_xhigh_extra lcb 26/1055 score - omni 104/1355 score - LCB graded 0
+nvfp4_fa4_sparse_xhigh_extra lcb 24/1055 score - omni 99/1355 score - LCB graded 0
+Sat Dec 19 05:46:30 2026 958 of 9640 generated, 0 of 8 scored, 1 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 76/1055 score - omni 147/1355 score - LCB graded 65
+fp8_fa4_sparse_xhigh_extra lcb 74/1055 score - omni 144/1355 score - LCB graded 63
+nvfp4_tritonm_xhigh_extra lcb 91/1055 score - omni 156/1355 score - LCB graded 78
+nvfp4_fa4_sparse_xhigh_extra lcb 102/1055 score - omni 168/1355 score - LCB graded 94
+Sat Dec 19 05:48:30 2026 1346 of 9640 generated, 0 of 8 scored, 2 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 111/1055 score - omni 186/1355 score - LCB graded 65
+fp8_fa4_sparse_xhigh_extra lcb 116/1055 score - omni 196/1355 score - LCB graded 63
+nvfp4_tritonm_xhigh_extra lcb 128/1055 score - omni 213/1355 score - LCB graded 78
+nvfp4_fa4_sparse_xhigh_extra lcb 152/1055 score - omni 244/1355 score - LCB graded 94
+Sat Dec 19 05:50:30 2026 1726 of 9640 generated, 0 of 8 scored, 3 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 149/1055 score - omni 240/1355 score - LCB graded 135
+fp8_fa4_sparse_xhigh_extra lcb 158/1055 score - omni 253/1355 score - LCB graded 142
+nvfp4_tritonm_xhigh_extra lcb 168/1055 score - omni 265/1355 score - LCB graded 160
+nvfp4_fa4_sparse_xhigh_extra lcb 189/1055 score - omni 304/1355 score - LCB graded 186
+Sat Dec 19 05:52:31 2026 2048 of 9640 generated, 0 of 8 scored, 4 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 181/1055 score - omni 291/1355 score - LCB graded 135
+fp8_fa4_sparse_xhigh_extra lcb 201/1055 score - omni 317/1355 score - LCB graded 142
+nvfp4_tritonm_xhigh_extra lcb 195/1055 score - omni 317/1355 score - LCB graded 160
+nvfp4_fa4_sparse_xhigh_extra lcb 217/1055 score - omni 329/1355 score - LCB graded 186
+Sat Dec 19 05:54:31 2026 2268 of 9640 generated, 0 of 8 scored, 5 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 203/1055 score - omni 325/1355 score - LCB graded 199
+fp8_fa4_sparse_xhigh_extra lcb 228/1055 score - omni 339/1355 score - LCB graded 213
+nvfp4_tritonm_xhigh_extra lcb 220/1055 score - omni 333/1355 score - LCB graded 211
+nvfp4_fa4_sparse_xhigh_extra lcb 252/1055 score - omni 368/1355 score - LCB graded 224
+Sat Dec 19 05:56:31 2026 2501 of 9640 generated, 0 of 8 scored, 6 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 225/1055 score - omni 341/1355 score - LCB graded 200
+fp8_fa4_sparse_xhigh_extra lcb 254/1055 score - omni 387/1355 score - LCB graded 219
+nvfp4_tritonm_xhigh_extra lcb 239/1055 score - omni 360/1355 score - LCB graded 216
+nvfp4_fa4_sparse_xhigh_extra lcb 279/1055 score - omni 416/1355 score - LCB graded 247
+Sat Dec 19 05:58:31 2026 2728 of 9640 generated, 0 of 8 scored, 6 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 247/1055 score - omni 375/1355 score - LCB graded 235
+fp8_fa4_sparse_xhigh_extra lcb 277/1055 score - omni 416/1355 score - LCB graded 247
+nvfp4_tritonm_xhigh_extra lcb 262/1055 score - omni 401/1355 score - LCB graded 238
+nvfp4_fa4_sparse_xhigh_extra lcb 299/1055 score - omni 451/1355 score - LCB graded 264
+Sat Dec 19 06:00:32 2026 2928 of 9640 generated, 0 of 8 scored, 7 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 267/1055 score - omni 411/1355 score - LCB graded 247
+fp8_fa4_sparse_xhigh_extra lcb 292/1055 score - omni 446/1355 score - LCB graded 279
+nvfp4_tritonm_xhigh_extra lcb 286/1055 score - omni 423/1355 score - LCB graded 260
+nvfp4_fa4_sparse_xhigh_extra lcb 322/1055 score - omni 481/1355 score - LCB graded 304
+Sat Dec 19 06:02:32 2026 3103 of 9640 generated, 0 of 8 scored, 8 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 282/1055 score - omni 432/1355 score - LCB graded 262
+fp8_fa4_sparse_xhigh_extra lcb 317/1055 score - omni 469/1355 score - LCB graded 287
+nvfp4_tritonm_xhigh_extra lcb 303/1055 score - omni 450/1355 score - LCB graded 272
+nvfp4_fa4_sparse_xhigh_extra lcb 342/1055 score - omni 508/1355 score - LCB graded 310
+Sat Dec 19 06:04:32 2026 3251 of 9640 generated, 0 of 8 scored, 9 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 296/1055 score - omni 453/1355 score - LCB graded 282
+fp8_fa4_sparse_xhigh_extra lcb 335/1055 score - omni 496/1355 score - LCB graded 321
+nvfp4_tritonm_xhigh_extra lcb 315/1055 score - omni 469/1355 score - LCB graded 306
+nvfp4_fa4_sparse_xhigh_extra lcb 360/1055 score - omni 527/1355 score - LCB graded 348
+Sat Dec 19 06:06:33 2026 3416 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 312/1055 score - omni 467/1355 score - LCB graded 284
+fp8_fa4_sparse_xhigh_extra lcb 349/1055 score - omni 517/1355 score - LCB graded 325
+nvfp4_tritonm_xhigh_extra lcb 332/1055 score - omni 488/1355 score - LCB graded 308
+nvfp4_fa4_sparse_xhigh_extra lcb 390/1055 score - omni 561/1355 score - LCB graded 349
+Sat Dec 19 06:08:33 2026 3602 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 333/1055 score - omni 488/1355 score - LCB graded 315
+fp8_fa4_sparse_xhigh_extra lcb 370/1055 score - omni 541/1355 score - LCB graded 356
+nvfp4_tritonm_xhigh_extra lcb 344/1055 score - omni 507/1355 score - LCB graded 335
+nvfp4_fa4_sparse_xhigh_extra lcb 416/1055 score - omni 603/1355 score - LCB graded 403
+Sat Dec 19 06:10:33 2026 3764 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 342/1055 score - omni 509/1355 score - LCB graded 315
+fp8_fa4_sparse_xhigh_extra lcb 390/1055 score - omni 565/1355 score - LCB graded 356
+nvfp4_tritonm_xhigh_extra lcb 367/1055 score - omni 523/1355 score - LCB graded 335
+nvfp4_fa4_sparse_xhigh_extra lcb 435/1055 score - omni 633/1355 score - LCB graded 403
+Sat Dec 19 06:12:33 2026 3941 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 360/1055 score - omni 525/1355 score - LCB graded 349
+fp8_fa4_sparse_xhigh_extra lcb 411/1055 score - omni 599/1355 score - LCB graded 405
+nvfp4_tritonm_xhigh_extra lcb 383/1055 score - omni 556/1355 score - LCB graded 378
+nvfp4_fa4_sparse_xhigh_extra lcb 455/1055 score - omni 652/1355 score - LCB graded 450
+Sat Dec 19 06:14:34 2026 4121 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 368/1055 score - omni 542/1355 score - LCB graded 349
+fp8_fa4_sparse_xhigh_extra lcb 435/1055 score - omni 631/1355 score - LCB graded 405
+nvfp4_tritonm_xhigh_extra lcb 400/1055 score - omni 579/1355 score - LCB graded 378
+nvfp4_fa4_sparse_xhigh_extra lcb 479/1055 score - omni 687/1355 score - LCB graded 450
+Sat Dec 19 06:16:34 2026 4336 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 384/1055 score - omni 563/1355 score - LCB graded 367
+fp8_fa4_sparse_xhigh_extra lcb 461/1055 score - omni 663/1355 score - LCB graded 416
+nvfp4_tritonm_xhigh_extra lcb 430/1055 score - omni 620/1355 score - LCB graded 392
+nvfp4_fa4_sparse_xhigh_extra lcb 501/1055 score - omni 714/1355 score - LCB graded 458
+Sat Dec 19 06:18:34 2026 4500 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 404/1055 score - omni 588/1355 score - LCB graded 382
+fp8_fa4_sparse_xhigh_extra lcb 482/1055 score - omni 695/1355 score - LCB graded 469
+nvfp4_tritonm_xhigh_extra lcb 449/1055 score - omni 646/1355 score - LCB graded 435
+nvfp4_fa4_sparse_xhigh_extra lcb 519/1055 score - omni 717/1355 score - LCB graded 507
+Sat Dec 19 06:20:34 2026 4676 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 423/1055 score - omni 616/1355 score - LCB graded 382
+fp8_fa4_sparse_xhigh_extra lcb 498/1055 score - omni 714/1355 score - LCB graded 469
+nvfp4_tritonm_xhigh_extra lcb 474/1055 score - omni 680/1355 score - LCB graded 435
+nvfp4_fa4_sparse_xhigh_extra lcb 536/1055 score - omni 735/1355 score - LCB graded 507
+Sat Dec 19 06:22:35 2026 4797 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 440/1055 score - omni 639/1355 score - LCB graded 400
+fp8_fa4_sparse_xhigh_extra lcb 511/1055 score - omni 715/1355 score - LCB graded 477
+nvfp4_tritonm_xhigh_extra lcb 493/1055 score - omni 703/1355 score - LCB graded 444
+nvfp4_fa4_sparse_xhigh_extra lcb 549/1055 score - omni 747/1355 score - LCB graded 514
+Sat Dec 19 06:24:35 2026 4914 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 457/1055 score - omni 657/1355 score - LCB graded 443
+fp8_fa4_sparse_xhigh_extra lcb 532/1055 score - omni 725/1355 score - LCB graded 521
+nvfp4_tritonm_xhigh_extra lcb 506/1055 score - omni 714/1355 score - LCB graded 498
+nvfp4_fa4_sparse_xhigh_extra lcb 561/1055 score - omni 762/1355 score - LCB graded 555
+Sat Dec 19 06:26:35 2026 5044 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 480/1055 score - omni 690/1355 score - LCB graded 443
+fp8_fa4_sparse_xhigh_extra lcb 544/1055 score - omni 746/1355 score - LCB graded 521
+nvfp4_tritonm_xhigh_extra lcb 520/1055 score - omni 717/1355 score - LCB graded 498
+nvfp4_fa4_sparse_xhigh_extra lcb 571/1055 score - omni 776/1355 score - LCB graded 555
+Sat Dec 19 06:28:36 2026 5152 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 493/1055 score - omni 703/1355 score - LCB graded 473
+fp8_fa4_sparse_xhigh_extra lcb 555/1055 score - omni 759/1355 score - LCB graded 529
+nvfp4_tritonm_xhigh_extra lcb 531/1055 score - omni 732/1355 score - LCB graded 512
+nvfp4_fa4_sparse_xhigh_extra lcb 588/1055 score - omni 791/1355 score - LCB graded 567
+Sat Dec 19 06:30:36 2026 5250 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 507/1055 score - omni 714/1355 score - LCB graded 493
+fp8_fa4_sparse_xhigh_extra lcb 569/1055 score - omni 770/1355 score - LCB graded 557
+nvfp4_tritonm_xhigh_extra lcb 544/1055 score - omni 745/1355 score - LCB graded 531
+nvfp4_fa4_sparse_xhigh_extra lcb 595/1055 score - omni 806/1355 score - LCB graded 589
+Sat Dec 19 06:32:37 2026 5348 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 514/1055 score - omni 717/1355 score - LCB graded 493
+fp8_fa4_sparse_xhigh_extra lcb 580/1055 score - omni 787/1355 score - LCB graded 557
+nvfp4_tritonm_xhigh_extra lcb 557/1055 score - omni 757/1355 score - LCB graded 532
+nvfp4_fa4_sparse_xhigh_extra lcb 607/1055 score - omni 829/1355 score - LCB graded 589
+Sat Dec 19 06:34:37 2026 5448 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 526/1055 score - omni 723/1355 score - LCB graded 517
+fp8_fa4_sparse_xhigh_extra lcb 590/1055 score - omni 801/1355 score - LCB graded 586
+nvfp4_tritonm_xhigh_extra lcb 568/1055 score - omni 769/1355 score - LCB graded 562
+nvfp4_fa4_sparse_xhigh_extra lcb 619/1055 score - omni 852/1355 score - LCB graded 614
+Sat Dec 19 06:36:38 2026 5561 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 537/1055 score - omni 743/1355 score - LCB graded 517
+fp8_fa4_sparse_xhigh_extra lcb 601/1055 score - omni 818/1355 score - LCB graded 586
+nvfp4_tritonm_xhigh_extra lcb 581/1055 score - omni 783/1355 score - LCB graded 562
+nvfp4_fa4_sparse_xhigh_extra lcb 627/1055 score - omni 871/1355 score - LCB graded 614
+Sat Dec 19 06:38:38 2026 5655 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 549/1055 score - omni 749/1355 score - LCB graded 545
+fp8_fa4_sparse_xhigh_extra lcb 611/1055 score - omni 840/1355 score - LCB graded 610
+nvfp4_tritonm_xhigh_extra lcb 587/1055 score - omni 797/1355 score - LCB graded 584
+nvfp4_fa4_sparse_xhigh_extra lcb 635/1055 score - omni 887/1355 score - LCB graded 635
+Sat Dec 19 06:40:39 2026 5746 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 558/1055 score - omni 761/1355 score - LCB graded 545
+fp8_fa4_sparse_xhigh_extra lcb 620/1055 score - omni 863/1355 score - LCB graded 610
+nvfp4_tritonm_xhigh_extra lcb 595/1055 score - omni 808/1355 score - LCB graded 584
+nvfp4_fa4_sparse_xhigh_extra lcb 643/1055 score - omni 898/1355 score - LCB graded 635
+Sat Dec 19 06:42:39 2026 5831 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 567/1055 score - omni 770/1355 score - LCB graded 565
+fp8_fa4_sparse_xhigh_extra lcb 630/1055 score - omni 875/1355 score - LCB graded 622
+nvfp4_tritonm_xhigh_extra lcb 606/1055 score - omni 827/1355 score - LCB graded 602
+nvfp4_fa4_sparse_xhigh_extra lcb 651/1055 score - omni 905/1355 score - LCB graded 641
+Sat Dec 19 06:44:40 2026 5926 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 577/1055 score - omni 779/1355 score - LCB graded 565
+fp8_fa4_sparse_xhigh_extra lcb 637/1055 score - omni 889/1355 score - LCB graded 627
+nvfp4_tritonm_xhigh_extra lcb 619/1055 score - omni 849/1355 score - LCB graded 602
+nvfp4_fa4_sparse_xhigh_extra lcb 663/1055 score - omni 913/1355 score - LCB graded 652
+Sat Dec 19 06:46:40 2026 6016 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 588/1055 score - omni 795/1355 score - LCB graded 578
+fp8_fa4_sparse_xhigh_extra lcb 647/1055 score - omni 902/1355 score - LCB graded 632
+nvfp4_tritonm_xhigh_extra lcb 623/1055 score - omni 866/1355 score - LCB graded 610
+nvfp4_fa4_sparse_xhigh_extra lcb 671/1055 score - omni 924/1355 score - LCB graded 654
+Sat Dec 19 06:48:41 2026 6102 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 599/1055 score - omni 806/1355 score - LCB graded 589
+fp8_fa4_sparse_xhigh_extra lcb 654/1055 score - omni 909/1355 score - LCB graded 648
+nvfp4_tritonm_xhigh_extra lcb 634/1055 score - omni 882/1355 score - LCB graded 625
+nvfp4_fa4_sparse_xhigh_extra lcb 680/1055 score - omni 938/1355 score - LCB graded 674
+Sat Dec 19 06:50:41 2026 6202 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 612/1055 score - omni 829/1355 score - LCB graded 590
+fp8_fa4_sparse_xhigh_extra lcb 659/1055 score - omni 918/1355 score - LCB graded 649
+nvfp4_tritonm_xhigh_extra lcb 645/1055 score - omni 896/1355 score - LCB graded 629
+nvfp4_fa4_sparse_xhigh_extra lcb 687/1055 score - omni 956/1355 score - LCB graded 676
+Sat Dec 19 06:52:42 2026 6285 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 617/1055 score - omni 850/1355 score - LCB graded 615
+fp8_fa4_sparse_xhigh_extra lcb 670/1055 score - omni 926/1355 score - LCB graded 665
+nvfp4_tritonm_xhigh_extra lcb 653/1055 score - omni 903/1355 score - LCB graded 648
+nvfp4_fa4_sparse_xhigh_extra lcb 697/1055 score - omni 969/1355 score - LCB graded 693
+Sat Dec 19 06:54:42 2026 6365 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 624/1055 score - omni 867/1355 score - LCB graded 615
+fp8_fa4_sparse_xhigh_extra lcb 674/1055 score - omni 934/1355 score - LCB graded 665
+nvfp4_tritonm_xhigh_extra lcb 668/1055 score - omni 918/1355 score - LCB graded 648
+nvfp4_fa4_sparse_xhigh_extra lcb 706/1055 score - omni 974/1355 score - LCB graded 693
+Sat Dec 19 06:56:43 2026 6451 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 637/1055 score - omni 882/1355 score - LCB graded 622
+fp8_fa4_sparse_xhigh_extra lcb 681/1055 score - omni 948/1355 score - LCB graded 667
+nvfp4_tritonm_xhigh_extra lcb 674/1055 score - omni 930/1355 score - LCB graded 655
+nvfp4_fa4_sparse_xhigh_extra lcb 715/1055 score - omni 984/1355 score - LCB graded 694
+Sat Dec 19 06:58:43 2026 6540 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 645/1055 score - omni 899/1355 score - LCB graded 636
+fp8_fa4_sparse_xhigh_extra lcb 689/1055 score - omni 960/1355 score - LCB graded 680
+nvfp4_tritonm_xhigh_extra lcb 678/1055 score - omni 945/1355 score - LCB graded 675
+nvfp4_fa4_sparse_xhigh_extra lcb 723/1055 score - omni 1001/1355 score - LCB graded 715
+Sat Dec 19 07:00:43 2026 6616 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 654/1055 score - omni 906/1355 score - LCB graded 640
+fp8_fa4_sparse_xhigh_extra lcb 696/1055 score - omni 972/1355 score - LCB graded 682
+nvfp4_tritonm_xhigh_extra lcb 688/1055 score - omni 956/1355 score - LCB graded 675
+nvfp4_fa4_sparse_xhigh_extra lcb 728/1055 score - omni 1016/1355 score - LCB graded 715
+Sat Dec 19 07:02:44 2026 6711 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 666/1055 score - omni 920/1355 score - LCB graded 661
+fp8_fa4_sparse_xhigh_extra lcb 705/1055 score - omni 976/1355 score - LCB graded 692
+nvfp4_tritonm_xhigh_extra lcb 706/1055 score - omni 974/1355 score - LCB graded 689
+nvfp4_fa4_sparse_xhigh_extra lcb 737/1055 score - omni 1027/1355 score - LCB graded 718
+Sat Dec 19 07:04:44 2026 6779 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 672/1055 score - omni 929/1355 score - LCB graded 661
+fp8_fa4_sparse_xhigh_extra lcb 716/1055 score - omni 994/1355 score - LCB graded 705
+nvfp4_tritonm_xhigh_extra lcb 712/1055 score - omni 980/1355 score - LCB graded 701
+nvfp4_fa4_sparse_xhigh_extra lcb 742/1055 score - omni 1034/1355 score - LCB graded 734
+Sat Dec 19 07:06:45 2026 6866 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 678/1055 score - omni 944/1355 score - LCB graded 667
+fp8_fa4_sparse_xhigh_extra lcb 729/1055 score - omni 1013/1355 score - LCB graded 708
+nvfp4_tritonm_xhigh_extra lcb 718/1055 score - omni 995/1355 score - LCB graded 704
+nvfp4_fa4_sparse_xhigh_extra lcb 748/1055 score - omni 1041/1355 score - LCB graded 736
+Sat Dec 19 07:08:45 2026 6941 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 683/1055 score - omni 954/1355 score - LCB graded 680
+fp8_fa4_sparse_xhigh_extra lcb 737/1055 score - omni 1027/1355 score - LCB graded 733
+nvfp4_tritonm_xhigh_extra lcb 724/1055 score - omni 1011/1355 score - LCB graded 723
+nvfp4_fa4_sparse_xhigh_extra lcb 755/1055 score - omni 1050/1355 score - LCB graded 752
+Sat Dec 19 07:10:46 2026 7014 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 696/1055 score - omni 969/1355 score - LCB graded 680
+fp8_fa4_sparse_xhigh_extra lcb 744/1055 score - omni 1037/1355 score - LCB graded 733
+nvfp4_tritonm_xhigh_extra lcb 733/1055 score - omni 1020/1355 score - LCB graded 723
+nvfp4_fa4_sparse_xhigh_extra lcb 759/1055 score - omni 1056/1355 score - LCB graded 752
+Sat Dec 19 07:12:46 2026 7069 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 705/1055 score - omni 975/1355 score - LCB graded 685
+fp8_fa4_sparse_xhigh_extra lcb 747/1055 score - omni 1041/1355 score - LCB graded 739
+nvfp4_tritonm_xhigh_extra lcb 741/1055 score - omni 1030/1355 score - LCB graded 725
+nvfp4_fa4_sparse_xhigh_extra lcb 766/1055 score - omni 1064/1355 score - LCB graded 755
+Sat Dec 19 07:14:47 2026 7116 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 711/1055 score - omni 984/1355 score - LCB graded 707
+fp8_fa4_sparse_xhigh_extra lcb 752/1055 score - omni 1046/1355 score - LCB graded 747
+nvfp4_tritonm_xhigh_extra lcb 746/1055 score - omni 1038/1355 score - LCB graded 740
+nvfp4_fa4_sparse_xhigh_extra lcb 772/1055 score - omni 1067/1355 score - LCB graded 764
+Sat Dec 19 07:16:47 2026 7150 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 716/1055 score - omni 997/1355 score - LCB graded 707
+fp8_fa4_sparse_xhigh_extra lcb 754/1055 score - omni 1047/1355 score - LCB graded 747
+nvfp4_tritonm_xhigh_extra lcb 750/1055 score - omni 1044/1355 score - LCB graded 742
+nvfp4_fa4_sparse_xhigh_extra lcb 775/1055 score - omni 1067/1355 score - LCB graded 764
+Sat Dec 19 07:18:48 2026 7199 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 723/1055 score - omni 1010/1355 score - LCB graded 723
+fp8_fa4_sparse_xhigh_extra lcb 760/1055 score - omni 1049/1355 score - LCB graded 756
+nvfp4_tritonm_xhigh_extra lcb 754/1055 score - omni 1050/1355 score - LCB graded 753
+nvfp4_fa4_sparse_xhigh_extra lcb 782/1055 score - omni 1071/1355 score - LCB graded 780
+Sat Dec 19 07:20:48 2026 7234 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 726/1055 score - omni 1014/1355 score - LCB graded 723
+fp8_fa4_sparse_xhigh_extra lcb 765/1055 score - omni 1060/1355 score - LCB graded 756
+nvfp4_tritonm_xhigh_extra lcb 756/1055 score - omni 1052/1355 score - LCB graded 753
+nvfp4_fa4_sparse_xhigh_extra lcb 789/1055 score - omni 1072/1355 score - LCB graded 780
+Sat Dec 19 07:22:49 2026 7258 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 731/1055 score - omni 1019/1355 score - LCB graded 724
+fp8_fa4_sparse_xhigh_extra lcb 768/1055 score - omni 1062/1355 score - LCB graded 756
+nvfp4_tritonm_xhigh_extra lcb 757/1055 score - omni 1054/1355 score - LCB graded 753
+nvfp4_fa4_sparse_xhigh_extra lcb 793/1055 score - omni 1074/1355 score - LCB graded 782
+Sat Dec 19 07:24:49 2026 7288 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 737/1055 score - omni 1023/1355 score - LCB graded 734
+fp8_fa4_sparse_xhigh_extra lcb 770/1055 score - omni 1063/1355 score - LCB graded 769
+nvfp4_tritonm_xhigh_extra lcb 760/1055 score - omni 1055/1355 score - LCB graded 757
+nvfp4_fa4_sparse_xhigh_extra lcb 799/1055 score - omni 1081/1355 score - LCB graded 798
+Sat Dec 19 07:26:50 2026 7338 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 745/1055 score - omni 1036/1355 score - LCB graded 734
+fp8_fa4_sparse_xhigh_extra lcb 773/1055 score - omni 1065/1355 score - LCB graded 769
+nvfp4_tritonm_xhigh_extra lcb 762/1055 score - omni 1057/1355 score - LCB graded 757
+nvfp4_fa4_sparse_xhigh_extra lcb 808/1055 score - omni 1092/1355 score - LCB graded 798
+Sat Dec 19 07:28:50 2026 7361 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 750/1055 score - omni 1042/1355 score - LCB graded 749
+fp8_fa4_sparse_xhigh_extra lcb 775/1055 score - omni 1065/1355 score - LCB graded 775
+nvfp4_tritonm_xhigh_extra lcb 764/1055 score - omni 1057/1355 score - LCB graded 763
+nvfp4_fa4_sparse_xhigh_extra lcb 813/1055 score - omni 1095/1355 score - LCB graded 811
+Sat Dec 19 07:30:51 2026 7418 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 754/1055 score - omni 1046/1355 score - LCB graded 749
+fp8_fa4_sparse_xhigh_extra lcb 781/1055 score - omni 1067/1355 score - LCB graded 775
+nvfp4_tritonm_xhigh_extra lcb 772/1055 score - omni 1061/1355 score - LCB graded 763
+nvfp4_fa4_sparse_xhigh_extra lcb 822/1055 score - omni 1115/1355 score - LCB graded 811
+Sat Dec 19 07:32:51 2026 7472 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 755/1055 score - omni 1051/1355 score - LCB graded 751
+fp8_fa4_sparse_xhigh_extra lcb 788/1055 score - omni 1072/1355 score - LCB graded 778
+nvfp4_tritonm_xhigh_extra lcb 774/1055 score - omni 1067/1355 score - LCB graded 764
+nvfp4_fa4_sparse_xhigh_extra lcb 832/1055 score - omni 1133/1355 score - LCB graded 811
+Sat Dec 19 07:34:52 2026 7517 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 756/1055 score - omni 1051/1355 score - LCB graded 755
+fp8_fa4_sparse_xhigh_extra lcb 791/1055 score - omni 1075/1355 score - LCB graded 789
+nvfp4_tritonm_xhigh_extra lcb 784/1055 score - omni 1070/1355 score - LCB graded 779
+nvfp4_fa4_sparse_xhigh_extra lcb 842/1055 score - omni 1148/1355 score - LCB graded 841
+Sat Dec 19 07:36:52 2026 7560 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 760/1055 score - omni 1051/1355 score - LCB graded 755
+fp8_fa4_sparse_xhigh_extra lcb 796/1055 score - omni 1082/1355 score - LCB graded 789
+nvfp4_tritonm_xhigh_extra lcb 788/1055 score - omni 1072/1355 score - LCB graded 779
+nvfp4_fa4_sparse_xhigh_extra lcb 849/1055 score - omni 1162/1355 score - LCB graded 841
+Sat Dec 19 07:38:53 2026 7599 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 762/1055 score - omni 1051/1355 score - LCB graded 756
+fp8_fa4_sparse_xhigh_extra lcb 806/1055 score - omni 1090/1355 score - LCB graded 789
+nvfp4_tritonm_xhigh_extra lcb 791/1055 score - omni 1075/1355 score - LCB graded 780
+nvfp4_fa4_sparse_xhigh_extra lcb 852/1055 score - omni 1172/1355 score - LCB graded 841
+Sat Dec 19 07:40:53 2026 7639 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 765/1055 score - omni 1054/1355 score - LCB graded 762
+fp8_fa4_sparse_xhigh_extra lcb 813/1055 score - omni 1098/1355 score - LCB graded 808
+nvfp4_tritonm_xhigh_extra lcb 791/1055 score - omni 1077/1355 score - LCB graded 791
+nvfp4_fa4_sparse_xhigh_extra lcb 860/1055 score - omni 1181/1355 score - LCB graded 858
+Sat Dec 19 07:42:54 2026 7692 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 768/1055 score - omni 1060/1355 score - LCB graded 762
+fp8_fa4_sparse_xhigh_extra lcb 819/1055 score - omni 1108/1355 score - LCB graded 808
+nvfp4_tritonm_xhigh_extra lcb 796/1055 score - omni 1077/1355 score - LCB graded 791
+nvfp4_fa4_sparse_xhigh_extra lcb 870/1055 score - omni 1194/1355 score - LCB graded 858
+Sat Dec 19 07:44:54 2026 7734 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 770/1055 score - omni 1064/1355 score - LCB graded 764
+fp8_fa4_sparse_xhigh_extra lcb 825/1055 score - omni 1123/1355 score - LCB graded 810
+nvfp4_tritonm_xhigh_extra lcb 798/1055 score - omni 1078/1355 score - LCB graded 791
+nvfp4_fa4_sparse_xhigh_extra lcb 875/1055 score - omni 1201/1355 score - LCB graded 859
+Sat Dec 19 07:46:55 2026 7801 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 773/1055 score - omni 1064/1355 score - LCB graded 770
+fp8_fa4_sparse_xhigh_extra lcb 842/1055 score - omni 1145/1355 score - LCB graded 833
+nvfp4_tritonm_xhigh_extra lcb 801/1055 score - omni 1079/1355 score - LCB graded 798
+nvfp4_fa4_sparse_xhigh_extra lcb 884/1055 score - omni 1213/1355 score - LCB graded 877
+Sat Dec 19 07:48:55 2026 7857 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 779/1055 score - omni 1067/1355 score - LCB graded 770
+fp8_fa4_sparse_xhigh_extra lcb 847/1055 score - omni 1164/1355 score - LCB graded 833
+nvfp4_tritonm_xhigh_extra lcb 804/1055 score - omni 1083/1355 score - LCB graded 798
+nvfp4_fa4_sparse_xhigh_extra lcb 893/1055 score - omni 1220/1355 score - LCB graded 877
+Sat Dec 19 07:50:56 2026 7898 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 782/1055 score - omni 1071/1355 score - LCB graded 770
+fp8_fa4_sparse_xhigh_extra lcb 854/1055 score - omni 1172/1355 score - LCB graded 833
+nvfp4_tritonm_xhigh_extra lcb 811/1055 score - omni 1086/1355 score - LCB graded 799
+nvfp4_fa4_sparse_xhigh_extra lcb 898/1055 score - omni 1224/1355 score - LCB graded 877
+Sat Dec 19 07:52:56 2026 7944 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 784/1055 score - omni 1071/1355 score - LCB graded 777
+fp8_fa4_sparse_xhigh_extra lcb 859/1055 score - omni 1182/1355 score - LCB graded 835
+nvfp4_tritonm_xhigh_extra lcb 819/1055 score - omni 1097/1355 score - LCB graded 801
+nvfp4_fa4_sparse_xhigh_extra lcb 902/1055 score - omni 1230/1355 score - LCB graded 879
+Sat Dec 19 07:54:57 2026 8017 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 790/1055 score - omni 1073/1355 score - LCB graded 784
+fp8_fa4_sparse_xhigh_extra lcb 868/1055 score - omni 1193/1355 score - LCB graded 861
+nvfp4_tritonm_xhigh_extra lcb 829/1055 score - omni 1112/1355 score - LCB graded 818
+nvfp4_fa4_sparse_xhigh_extra lcb 913/1055 score - omni 1239/1355 score - LCB graded 904
+Sat Dec 19 07:56:57 2026 8089 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 794/1055 score - omni 1075/1355 score - LCB graded 785
+fp8_fa4_sparse_xhigh_extra lcb 879/1055 score - omni 1204/1355 score - LCB graded 861
+nvfp4_tritonm_xhigh_extra lcb 838/1055 score - omni 1135/1355 score - LCB graded 818
+nvfp4_fa4_sparse_xhigh_extra lcb 917/1055 score - omni 1247/1355 score - LCB graded 904
+Sat Dec 19 07:58:58 2026 8170 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 797/1055 score - omni 1079/1355 score - LCB graded 786
+fp8_fa4_sparse_xhigh_extra lcb 890/1055 score - omni 1219/1355 score - LCB graded 861
+nvfp4_tritonm_xhigh_extra lcb 847/1055 score - omni 1154/1355 score - LCB graded 820
+nvfp4_fa4_sparse_xhigh_extra lcb 927/1055 score - omni 1257/1355 score - LCB graded 904
+Sat Dec 19 08:00:58 2026 8236 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 801/1055 score - omni 1083/1355 score - LCB graded 797
+fp8_fa4_sparse_xhigh_extra lcb 904/1055 score - omni 1226/1355 score - LCB graded 898
+nvfp4_tritonm_xhigh_extra lcb 856/1055 score - omni 1172/1355 score - LCB graded 854
+nvfp4_fa4_sparse_xhigh_extra lcb 929/1055 score - omni 1265/1355 score - LCB graded 929
+Sat Dec 19 08:02:59 2026 8296 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 806/1055 score - omni 1091/1355 score - LCB graded 797
+fp8_fa4_sparse_xhigh_extra lcb 910/1055 score - omni 1235/1355 score - LCB graded 898
+nvfp4_tritonm_xhigh_extra lcb 864/1055 score - omni 1188/1355 score - LCB graded 854
+nvfp4_fa4_sparse_xhigh_extra lcb 931/1055 score - omni 1271/1355 score - LCB graded 929
+Sat Dec 19 08:04:59 2026 8340 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 813/1055 score - omni 1098/1355 score - LCB graded 797
+fp8_fa4_sparse_xhigh_extra lcb 915/1055 score - omni 1243/1355 score - LCB graded 898
+nvfp4_tritonm_xhigh_extra lcb 867/1055 score - omni 1193/1355 score - LCB graded 854
+nvfp4_fa4_sparse_xhigh_extra lcb 937/1055 score - omni 1274/1355 score - LCB graded 929
+Sat Dec 19 08:07:00 2026 8394 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 819/1055 score - omni 1104/1355 score - LCB graded 814
+fp8_fa4_sparse_xhigh_extra lcb 919/1055 score - omni 1252/1355 score - LCB graded 917
+nvfp4_tritonm_xhigh_extra lcb 876/1055 score - omni 1200/1355 score - LCB graded 871
+nvfp4_fa4_sparse_xhigh_extra lcb 944/1055 score - omni 1280/1355 score - LCB graded 939
+Sat Dec 19 08:09:00 2026 8440 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 823/1055 score - omni 1109/1355 score - LCB graded 814
+fp8_fa4_sparse_xhigh_extra lcb 923/1055 score - omni 1259/1355 score - LCB graded 917
+nvfp4_tritonm_xhigh_extra lcb 881/1055 score - omni 1210/1355 score - LCB graded 871
+nvfp4_fa4_sparse_xhigh_extra lcb 948/1055 score - omni 1287/1355 score - LCB graded 939
+Sat Dec 19 08:11:01 2026 8494 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 828/1055 score - omni 1129/1355 score - LCB graded 814
+fp8_fa4_sparse_xhigh_extra lcb 928/1055 score - omni 1262/1355 score - LCB graded 917
+nvfp4_tritonm_xhigh_extra lcb 886/1055 score - omni 1213/1355 score - LCB graded 871
+nvfp4_fa4_sparse_xhigh_extra lcb 952/1055 score - omni 1296/1355 score - LCB graded 939
+Sat Dec 19 08:13:01 2026 8564 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 837/1055 score - omni 1145/1355 score - LCB graded 833
+fp8_fa4_sparse_xhigh_extra lcb 930/1055 score - omni 1267/1355 score - LCB graded 929
+nvfp4_tritonm_xhigh_extra lcb 899/1055 score - omni 1225/1355 score - LCB graded 894
+nvfp4_fa4_sparse_xhigh_extra lcb 958/1055 score - omni 1303/1355 score - LCB graded 958
+Sat Dec 19 08:15:02 2026 8633 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 852/1055 score - omni 1160/1355 score - LCB graded 833
+fp8_fa4_sparse_xhigh_extra lcb 936/1055 score - omni 1273/1355 score - LCB graded 929
+nvfp4_tritonm_xhigh_extra lcb 909/1055 score - omni 1229/1355 score - LCB graded 894
+nvfp4_fa4_sparse_xhigh_extra lcb 964/1055 score - omni 1310/1355 score - LCB graded 958
+Sat Dec 19 08:17:03 2026 8690 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 858/1055 score - omni 1176/1355 score - LCB graded 834
+fp8_fa4_sparse_xhigh_extra lcb 943/1055 score - omni 1280/1355 score - LCB graded 929
+nvfp4_tritonm_xhigh_extra lcb 913/1055 score - omni 1240/1355 score - LCB graded 894
+nvfp4_fa4_sparse_xhigh_extra lcb 966/1055 score - omni 1314/1355 score - LCB graded 958
+Sat Dec 19 08:19:03 2026 8751 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 867/1055 score - omni 1192/1355 score - LCB graded 860
+fp8_fa4_sparse_xhigh_extra lcb 946/1055 score - omni 1286/1355 score - LCB graded 944
+nvfp4_tritonm_xhigh_extra lcb 917/1055 score - omni 1248/1355 score - LCB graded 913
+nvfp4_fa4_sparse_xhigh_extra lcb 977/1055 score - omni 1318/1355 score - LCB graded 972
+Sat Dec 19 08:21:04 2026 8825 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 870/1055 score - omni 1196/1355 score - LCB graded 860
+fp8_fa4_sparse_xhigh_extra lcb 948/1055 score - omni 1293/1355 score - LCB graded 944
+nvfp4_tritonm_xhigh_extra lcb 924/1055 score - omni 1257/1355 score - LCB graded 914
+nvfp4_fa4_sparse_xhigh_extra lcb 990/1055 score - omni 1347/1355 score - LCB graded 972
+Sat Dec 19 08:23:04 2026 8872 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 874/1055 score - omni 1201/1355 score - LCB graded 870
+fp8_fa4_sparse_xhigh_extra lcb 953/1055 score - omni 1298/1355 score - LCB graded 950
+nvfp4_tritonm_xhigh_extra lcb 931/1055 score - omni 1261/1355 score - LCB graded 928
+nvfp4_fa4_sparse_xhigh_extra lcb 999/1055 score - omni 1355/1355 score - LCB graded 996
+Sat Dec 19 08:25:04 2026 8926 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 881/1055 score - omni 1210/1355 score - LCB graded 870
+fp8_fa4_sparse_xhigh_extra lcb 962/1055 score - omni 1305/1355 score - LCB graded 950
+nvfp4_tritonm_xhigh_extra lcb 935/1055 score - omni 1271/1355 score - LCB graded 928
+nvfp4_fa4_sparse_xhigh_extra lcb 1007/1055 score - omni 1355/1355 score - LCB graded 996
+Sat Dec 19 08:27:05 2026 8962 of 9640 generated, 0 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 889/1055 score - omni 1219/1355 score - LCB graded 881
+fp8_fa4_sparse_xhigh_extra lcb 965/1055 score - omni 1307/1355 score - LCB graded 962
+nvfp4_tritonm_xhigh_extra lcb 940/1055 score - omni 1278/1355 score - LCB graded 935
+nvfp4_fa4_sparse_xhigh_extra lcb 1009/1055 score - omni 1355/1355 score - LCB graded 1008
+Sat Dec 19 08:29:05 2026 8999 of 9640 generated, 1 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 899/1055 score - omni 1225/1355 score - LCB graded 897
+fp8_fa4_sparse_xhigh_extra lcb 968/1055 score - omni 1311/1355 score - LCB graded 968
+nvfp4_tritonm_xhigh_extra lcb 942/1055 score - omni 1283/1355 score - LCB graded 942
+nvfp4_fa4_sparse_xhigh_extra lcb 1016/1055 score - omni 1355/1355 score 90.734 LCB graded 1016
+Sat Dec 19 08:31:06 2026 9038 of 9640 generated, 1 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 905/1055 score - omni 1232/1355 score - LCB graded 897
+fp8_fa4_sparse_xhigh_extra lcb 975/1055 score - omni 1316/1355 score - LCB graded 968
+nvfp4_tritonm_xhigh_extra lcb 946/1055 score - omni 1288/1355 score - LCB graded 942
+nvfp4_fa4_sparse_xhigh_extra lcb 1021/1055 score - omni 1355/1355 score 90.734 LCB graded 1016
+Sat Dec 19 08:33:06 2026 9094 of 9640 generated, 1 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 913/1055 score - omni 1242/1355 score - LCB graded 911
+fp8_fa4_sparse_xhigh_extra lcb 983/1055 score - omni 1331/1355 score - LCB graded 980
+nvfp4_tritonm_xhigh_extra lcb 952/1055 score - omni 1293/1355 score - LCB graded 948
+nvfp4_fa4_sparse_xhigh_extra lcb 1025/1055 score - omni 1355/1355 score 90.734 LCB graded 1024
+Sat Dec 19 08:35:07 2026 9159 of 9640 generated, 1 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 917/1055 score - omni 1249/1355 score - LCB graded 911
+fp8_fa4_sparse_xhigh_extra lcb 996/1055 score - omni 1355/1355 score - LCB graded 980
+nvfp4_tritonm_xhigh_extra lcb 958/1055 score - omni 1299/1355 score - LCB graded 948
+nvfp4_fa4_sparse_xhigh_extra lcb 1030/1055 score - omni 1355/1355 score 90.734 LCB graded 1024
+Sat Dec 19 08:37:07 2026 9193 of 9640 generated, 1 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 924/1055 score - omni 1257/1355 score - LCB graded 919
+fp8_fa4_sparse_xhigh_extra lcb 999/1055 score - omni 1355/1355 score - LCB graded 997
+nvfp4_tritonm_xhigh_extra lcb 963/1055 score - omni 1306/1355 score - LCB graded 960
+nvfp4_fa4_sparse_xhigh_extra lcb 1034/1055 score - omni 1355/1355 score 90.734 LCB graded 1031
+Sat Dec 19 08:39:08 2026 9223 of 9640 generated, 1 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 926/1055 score - omni 1262/1355 score - LCB graded 921
+fp8_fa4_sparse_xhigh_extra lcb 1004/1055 score - omni 1355/1355 score - LCB graded 997
+nvfp4_tritonm_xhigh_extra lcb 967/1055 score - omni 1313/1355 score - LCB graded 963
+nvfp4_fa4_sparse_xhigh_extra lcb 1041/1055 score - omni 1355/1355 score 90.734 LCB graded 1031
+Sat Dec 19 08:41:08 2026 9258 of 9640 generated, 1 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 932/1055 score - omni 1266/1355 score - LCB graded 926
+fp8_fa4_sparse_xhigh_extra lcb 1014/1055 score - omni 1355/1355 score - LCB graded 1004
+nvfp4_tritonm_xhigh_extra lcb 972/1055 score - omni 1320/1355 score - LCB graded 967
+nvfp4_fa4_sparse_xhigh_extra lcb 1044/1055 score - omni 1355/1355 score 90.734 LCB graded 1042
+Sat Dec 19 08:43:09 2026 9290 of 9640 generated, 2 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 936/1055 score - omni 1275/1355 score - LCB graded 935
+fp8_fa4_sparse_xhigh_extra lcb 1019/1055 score - omni 1355/1355 score 90.169 LCB graded 1018
+nvfp4_tritonm_xhigh_extra lcb 979/1055 score - omni 1326/1355 score - LCB graded 978
+nvfp4_fa4_sparse_xhigh_extra lcb 1045/1055 score - omni 1355/1355 score 90.734 LCB graded 1045
+Sat Dec 19 08:45:09 2026 9319 of 9640 generated, 2 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 937/1055 score - omni 1279/1355 score - LCB graded 935
+fp8_fa4_sparse_xhigh_extra lcb 1023/1055 score - omni 1355/1355 score 90.169 LCB graded 1018
+nvfp4_tritonm_xhigh_extra lcb 984/1055 score - omni 1339/1355 score - LCB graded 978
+nvfp4_fa4_sparse_xhigh_extra lcb 1047/1055 score - omni 1355/1355 score 90.734 LCB graded 1045
+Sat Dec 19 08:47:10 2026 9365 of 9640 generated, 2 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 943/1055 score - omni 1282/1355 score - LCB graded 940
+fp8_fa4_sparse_xhigh_extra lcb 1029/1055 score - omni 1355/1355 score 90.169 LCB graded 1029
+nvfp4_tritonm_xhigh_extra lcb 998/1055 score - omni 1355/1355 score - LCB graded 994
+nvfp4_fa4_sparse_xhigh_extra lcb 1048/1055 score - omni 1355/1355 score 90.734 LCB graded 1048
+Sat Dec 19 08:49:10 2026 9380 of 9640 generated, 2 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 947/1055 score - omni 1285/1355 score - LCB graded 940
+fp8_fa4_sparse_xhigh_extra lcb 1031/1055 score - omni 1355/1355 score 90.169 LCB graded 1029
+nvfp4_tritonm_xhigh_extra lcb 1002/1055 score - omni 1355/1355 score - LCB graded 994
+nvfp4_fa4_sparse_xhigh_extra lcb 1050/1055 score - omni 1355/1355 score 90.734 LCB graded 1048
+Sat Dec 19 08:51:10 2026 9399 of 9640 generated, 2 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 949/1055 score - omni 1292/1355 score - LCB graded 948
+fp8_fa4_sparse_xhigh_extra lcb 1035/1055 score - omni 1355/1355 score 90.169 LCB graded 1033
+nvfp4_tritonm_xhigh_extra lcb 1004/1055 score - omni 1355/1355 score - LCB graded 1003
+nvfp4_fa4_sparse_xhigh_extra lcb 1054/1055 score - omni 1355/1355 score 90.734 LCB graded 1050
+Sat Dec 19 08:53:11 2026 9415 of 9640 generated, 3 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 952/1055 score - omni 1298/1355 score - LCB graded 950
+fp8_fa4_sparse_xhigh_extra lcb 1039/1055 score - omni 1355/1355 score 90.169 LCB graded 1035
+nvfp4_tritonm_xhigh_extra lcb 1006/1055 score - omni 1355/1355 score 91.517 LCB graded 1004
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score - omni 1355/1355 score 90.734 LCB graded 1054
+Sat Dec 19 08:55:11 2026 9432 of 9640 generated, 4 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 960/1055 score - omni 1299/1355 score - LCB graded 952
+fp8_fa4_sparse_xhigh_extra lcb 1041/1055 score - omni 1355/1355 score 90.169 LCB graded 1039
+nvfp4_tritonm_xhigh_extra lcb 1012/1055 score - omni 1355/1355 score 91.517 LCB graded 1006
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Sat Dec 19 08:57:12 2026 9444 of 9640 generated, 4 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 960/1055 score - omni 1304/1355 score - LCB graded 960
+fp8_fa4_sparse_xhigh_extra lcb 1043/1055 score - omni 1355/1355 score 90.169 LCB graded 1042
+nvfp4_tritonm_xhigh_extra lcb 1017/1055 score - omni 1355/1355 score 91.517 LCB graded 1014
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Sat Dec 19 08:59:12 2026 9459 of 9640 generated, 4 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 965/1055 score - omni 1305/1355 score - LCB graded 960
+fp8_fa4_sparse_xhigh_extra lcb 1045/1055 score - omni 1355/1355 score 90.169 LCB graded 1042
+nvfp4_tritonm_xhigh_extra lcb 1024/1055 score - omni 1355/1355 score 91.517 LCB graded 1014
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Sat Dec 19 09:01:13 2026 9471 of 9640 generated, 4 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 967/1055 score - omni 1308/1355 score - LCB graded 965
+fp8_fa4_sparse_xhigh_extra lcb 1045/1055 score - omni 1355/1355 score 90.169 LCB graded 1045
+nvfp4_tritonm_xhigh_extra lcb 1031/1055 score - omni 1355/1355 score 91.517 LCB graded 1026
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Sat Dec 19 09:03:14 2026 9482 of 9640 generated, 4 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 970/1055 score - omni 1310/1355 score - LCB graded 965
+fp8_fa4_sparse_xhigh_extra lcb 1047/1055 score - omni 1355/1355 score 90.169 LCB graded 1045
+nvfp4_tritonm_xhigh_extra lcb 1035/1055 score - omni 1355/1355 score 91.517 LCB graded 1026
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Sat Dec 19 09:05:14 2026 9496 of 9640 generated, 4 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 973/1055 score - omni 1314/1355 score - LCB graded 971
+fp8_fa4_sparse_xhigh_extra lcb 1050/1055 score - omni 1355/1355 score 90.169 LCB graded 1048
+nvfp4_tritonm_xhigh_extra lcb 1039/1055 score - omni 1355/1355 score 91.517 LCB graded 1037
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Sat Dec 19 09:07:15 2026 9503 of 9640 generated, 4 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 976/1055 score - omni 1315/1355 score - LCB graded 975
+fp8_fa4_sparse_xhigh_extra lcb 1053/1055 score - omni 1355/1355 score 90.169 LCB graded 1053
+nvfp4_tritonm_xhigh_extra lcb 1039/1055 score - omni 1355/1355 score 91.517 LCB graded 1039
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Sat Dec 19 09:09:15 2026 9509 of 9640 generated, 4 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 977/1055 score - omni 1315/1355 score - LCB graded 975
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score - omni 1355/1355 score 90.169 LCB graded 1053
+nvfp4_tritonm_xhigh_extra lcb 1042/1055 score - omni 1355/1355 score 91.517 LCB graded 1039
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Sat Dec 19 09:11:16 2026 9518 of 9640 generated, 4 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 980/1055 score - omni 1319/1355 score - LCB graded 978
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score - omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1044/1055 score - omni 1355/1355 score 91.517 LCB graded 1043
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Sat Dec 19 09:13:16 2026 9533 of 9640 generated, 5 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 985/1055 score - omni 1329/1355 score - LCB graded 978
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1044/1055 score - omni 1355/1355 score 91.517 LCB graded 1043
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Sat Dec 19 09:15:17 2026 9545 of 9640 generated, 5 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 989/1055 score - omni 1333/1355 score - LCB graded 985
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1048/1055 score - omni 1355/1355 score 91.517 LCB graded 1044
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Sat Dec 19 09:17:17 2026 9581 of 9640 generated, 5 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1001/1055 score - omni 1355/1355 score - LCB graded 1001
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1050/1055 score - omni 1355/1355 score 91.517 LCB graded 1049
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Sat Dec 19 09:19:17 2026 9589 of 9640 generated, 5 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1009/1055 score - omni 1355/1355 score - LCB graded 1001
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1050/1055 score - omni 1355/1355 score 91.517 LCB graded 1049
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Sat Dec 19 09:21:18 2026 9592 of 9640 generated, 5 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1011/1055 score - omni 1355/1355 score - LCB graded 1010
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1051/1055 score - omni 1355/1355 score 91.517 LCB graded 1050
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Sat Dec 19 09:23:18 2026 9595 of 9640 generated, 6 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1013/1055 score - omni 1355/1355 score 90.995 LCB graded 1010
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1052/1055 score - omni 1355/1355 score 91.517 LCB graded 1050
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Sat Dec 19 09:25:19 2026 9601 of 9640 generated, 6 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1016/1055 score - omni 1355/1355 score 90.995 LCB graded 1013
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score - omni 1355/1355 score 91.517 LCB graded 1053
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Sat Dec 19 09:27:19 2026 9606 of 9640 generated, 6 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1021/1055 score - omni 1355/1355 score 90.995 LCB graded 1020
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score - omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Sat Dec 19 09:29:20 2026 9607 of 9640 generated, 7 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1022/1055 score - omni 1355/1355 score 90.995 LCB graded 1020
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Sat Dec 19 09:31:20 2026 9608 of 9640 generated, 7 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1023/1055 score - omni 1355/1355 score 90.995 LCB graded 1022
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Sat Dec 19 09:33:21 2026 9611 of 9640 generated, 7 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1026/1055 score - omni 1355/1355 score 90.995 LCB graded 1026
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Sat Dec 19 09:35:21 2026 9617 of 9640 generated, 7 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1032/1055 score - omni 1355/1355 score 90.995 LCB graded 1026
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Sat Dec 19 09:37:22 2026 9618 of 9640 generated, 7 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1033/1055 score - omni 1355/1355 score 90.995 LCB graded 1033
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Sat Dec 19 09:39:22 2026 9620 of 9640 generated, 7 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1035/1055 score - omni 1355/1355 score 90.995 LCB graded 1033
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Sat Dec 19 09:41:23 2026 9623 of 9640 generated, 7 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1038/1055 score - omni 1355/1355 score 90.995 LCB graded 1036
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Sat Dec 19 09:43:23 2026 9628 of 9640 generated, 7 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1043/1055 score - omni 1355/1355 score 90.995 LCB graded 1043
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Sat Dec 19 09:45:24 2026 9630 of 9640 generated, 7 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1045/1055 score - omni 1355/1355 score 90.995 LCB graded 1043
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Sat Dec 19 09:47:24 2026 9631 of 9640 generated, 7 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1046/1055 score - omni 1355/1355 score 90.995 LCB graded 1046
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Sat Dec 19 09:49:25 2026 9632 of 9640 generated, 7 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1047/1055 score - omni 1355/1355 score 90.995 LCB graded 1046
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Sat Dec 19 09:51:25 2026 9633 of 9640 generated, 7 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1048/1055 score - omni 1355/1355 score 90.995 LCB graded 1047
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Sat Dec 19 09:53:25 2026 9636 of 9640 generated, 7 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1051/1055 score - omni 1355/1355 score 90.995 LCB graded 1048
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Sat Dec 19 09:55:26 2026 9637 of 9640 generated, 7 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1052/1055 score - omni 1355/1355 score 90.995 LCB graded 1048
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Sat Dec 19 09:57:26 2026 9640 of 9640 generated, 7 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score - omni 1355/1355 score 90.995 LCB graded 1053
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Sat Dec 19 09:59:27 2026 9640 of 9640 generated, 7 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score - omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Sat Dec 19 10:01:27 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+All scores and performance measurements complete

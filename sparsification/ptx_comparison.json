@@ -1,0 +1,37 @@
+{
+  "scope": "Compare execution logic only; no timing analysis. FP16 STRIP pruning, 2:4 compression, and Hopper sparse GEMM.",
+  "prune": {
+    "cusparselt": "abs(fp16) -> fp32 -> enumerate six pair sums -> compare/select maximum-sum pair mask -> mask original values -> write dense pruned matrix",
+    "torch_compile": "abs -> pairwise comparisons with index-based tie handling -> rank counts (including packed add.s16x2) -> keep rank >= 2 -> write dense pruned matrix",
+    "equivalence": "Same top-2 magnitude objective for finite inputs; exact retained positions may differ on ties."
+  },
+  "compression": {
+    "common": "Read already-pruned values, identify retained positions, pack values and metadata; not magnitude pruning.",
+    "cusparselt": "Parameter-driven address/layout logic; zero tests, shifts/bitwise metadata updates, packed stores. Metadata reorder is a separate launched kernel.",
+    "cutlass": "Global -> shared staging, per-group nonzero detection and metadata encoding -> shared layout staging -> global packed values and metadata.",
+    "tilelang": "Each thread processes fixed local groups, counts nonzeros, fills missing slots, encodes indices by shifts/OR, and writes natural row-major metadata.",
+    "layout_caveat": "Outputs are not interchangeable byte-for-byte: metadata and physical layouts differ."
+  },
+  "gemm": {
+    "shared_opcode": "wgmma.mma_async.sp.sync.aligned.m64n128k32.f32.f16.f16",
+    "cutlass": "3D TMA descriptors including cluster multicast; metadata-to-register path; sparse WGMMA and epilogue.",
+    "tilelang": "2D TMA shared::cta path, shared.u16 metadata loads; same sparse WGMMA shape, different pipeline and output schedule."
+  },
+  "limitations": [
+    "cuSPARSELt metadata-reorder PTX entry contains only ret; it is a stub, not the real Hopper implementation.",
+    "cuSPARSELt selected Hopper GEMM has no corresponding PTX in the exported SM90 modules.",
+    "PyTorch exports include two autotuning candidates; do not assume both were executed in the original timing run.",
+    "PTX targets/versions differ: cuSPARSELt prune 9.2/sm90, compressor 9.4/sm80; CUTLASS/TileLang 9.0/sm90a; PyTorch 8.7/sm90a."
+  ],
+  "single_entry_excerpts": {
+    "cusparselt_strip.entry.ptx": "/data/lihongbin/code/Code-Agent/PTXBench/outputs/sparse24_supplement_20261130T090532Z/ptx_093400/comparison/cusparselt_strip.entry.ptx",
+    "cusparselt_compress.entry.ptx": "/data/lihongbin/code/Code-Agent/PTXBench/outputs/sparse24_supplement_20261130T090532Z/ptx_093400/comparison/cusparselt_compress.entry.ptx",
+    "cusparselt_reorder.entry.ptx": "/data/lihongbin/code/Code-Agent/PTXBench/outputs/sparse24_supplement_20261130T090532Z/ptx_093400/comparison/cusparselt_reorder.entry.ptx",
+    "cutlass_compress.entry.ptx": "/data/lihongbin/code/Code-Agent/PTXBench/outputs/sparse24_supplement_20261130T090532Z/ptx_093400/comparison/cutlass_compress.entry.ptx",
+    "tilelang_compress.entry.ptx": "/data/lihongbin/code/Code-Agent/PTXBench/outputs/sparse24_supplement_20261130T090532Z/ptx_093400/comparison/tilelang_compress.entry.ptx",
+    "torch_prune0.entry.ptx": "/data/lihongbin/code/Code-Agent/PTXBench/outputs/sparse24_supplement_20261130T090532Z/ptx_093400/comparison/torch_prune0.entry.ptx",
+    "torch_prune1.entry.ptx": "/data/lihongbin/code/Code-Agent/PTXBench/outputs/sparse24_supplement_20261130T090532Z/ptx_093400/comparison/torch_prune1.entry.ptx",
+    "cutlass_gemm.entry.ptx": "/data/lihongbin/code/Code-Agent/PTXBench/outputs/sparse24_supplement_20261130T090532Z/ptx_093400/comparison/cutlass_gemm.entry.ptx",
+    "tilelang_gemm.entry.ptx": "/data/lihongbin/code/Code-Agent/PTXBench/outputs/sparse24_supplement_20261130T090532Z/ptx_093400/comparison/tilelang_gemm.entry.ptx"
+  }
+}

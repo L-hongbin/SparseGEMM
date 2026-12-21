@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/fsx/lihongbin/sparse_gemm/eval38/score.py", line 236, in <module>
+    while not score():
+              ^^^^^^^
+  File "/fsx/lihongbin/sparse_gemm/eval38/score.py", line 173, in score
+    subprocess.run(
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['bash', 'omni.sh', 'nvfp4_weight24_xhigh_extra']' returned non-zero exit status 143.
+Retrying score Sun Dec 20 02:04:40 AM UTC 2026
+Finished score Sun Dec 20 02:22:10 AM UTC 2026

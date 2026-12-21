@@ -1,0 +1,65 @@
+{
+  "ifbench": {
+    "generated": 300,
+    "graded": 300,
+    "total": 300,
+    "correct": 105,
+    "score": 35.0,
+    "length": 13,
+    "empty": 15,
+    "missing_think_close": 218,
+    "mean_tokens": 12320,
+    "loose_correct": 110,
+    "loose_score": 36.667
+  },
+  "gpqa": {
+    "generated": 198,
+    "graded": 198,
+    "total": 198,
+    "correct": 37,
+    "score": 18.687,
+    "length": 57,
+    "empty": 58,
+    "missing_think_close": 125,
+    "mean_tokens": 30323,
+    "no_match": 126
+  },
+  "realworldqa": {
+    "generated": 765,
+    "graded": 765,
+    "total": 765,
+    "correct": 598,
+    "score": 78.17,
+    "length": 0,
+    "empty": 0,
+    "missing_think_close": 21,
+    "mean_tokens": 459
+  },
+  "erqa": {
+    "generated": 400,
+    "graded": 400,
+    "total": 400,
+    "correct": 205,
+    "score": 51.25,
+    "length": 0,
+    "empty": 0,
+    "missing_think_close": 57,
+    "mean_tokens": 2310
+  },
+  "lcb": {
+    "generated": 1055,
+    "total": 1055,
+    "length": 193,
+    "mean_tokens": 52015,
+    "graded": 1055,
+    "correct": 277,
+    "score": 26.256
+  },
+  "omni": {
+    "generated": 1355,
+    "total": 1355,
+    "length": 31,
+    "mean_tokens": 5891,
+    "score": 77.491
+  }
+}

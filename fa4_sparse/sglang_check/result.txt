@@ -1,0 +1,2 @@
+auto exit -9
+fp8_e4m3 exit -9

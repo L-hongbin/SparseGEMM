@@ -1,0 +1,7 @@
+{
+  "weight_conversion": 0.0755353,
+  "output_conversion": 0.0755074,
+  "pair_prune": 0.2348795,
+  "activation_quant_and_mma": 0.0912419,
+  "total": 0.2615549
+}

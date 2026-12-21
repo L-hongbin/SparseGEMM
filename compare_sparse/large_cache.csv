@@ -1,0 +1,6 @@
+batch,max_length,q_length,tritonm_bit_equal,fa4_bit_equal,between_max_rel_l2
+1,262143,1,True,True,0.035686
+1,131071,129,True,True,0.038546
+1,16384,16384,True,True,0.038491
+8,32677,1,True,True,0.034969
+64,4096,1,True,True,0.033409

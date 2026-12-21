@@ -1,0 +1,10 @@
+Fri Dec 18 06:36:06 2026 Starting 1 fp8_mlp_xhigh 0
+Fri Dec 18 06:36:06 2026 fp8_mlp_xhigh loading 82531
+Fri Dec 18 06:36:06 2026Fri Dec 18 06:36:06 2026  StartingStarting  02  bf16_mlp_xhighnvfp4_mlp_xhigh  00
+
+Fri Dec 18 06:36:06 2026 bf16_mlp_xhigh loading 82532
+Fri Dec 18 06:36:06 2026 nvfp4_mlp_xhigh loading 82533
+Fri Dec 18 07:31:52 2026 fp8_mlp_xhigh complete
+Fri Dec 18 07:44:47 2026 nvfp4_mlp_xhigh complete
+Fri Dec 18 08:34:13 2026 bf16_mlp_xhigh complete
+Fri Dec 18 08:34:52 2026 Completed

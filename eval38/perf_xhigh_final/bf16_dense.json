@@ -1,0 +1,64 @@
+{
+  "weights": "bf16",
+  "variant": "dense",
+  "reasoning_effort": "xhigh",
+  "batch": 64,
+  "prompt_tokens": 9006,
+  "length": 2048,
+  "rounds": [
+    {
+      "seconds": 32.7175238589989,
+      "tokens": 131072,
+      "tps": 4006.171144395723
+    },
+    {
+      "seconds": 32.86466371599818,
+      "tokens": 131072,
+      "tps": 3988.234936242342
+    },
+    {
+      "seconds": 32.96509749600955,
+      "tokens": 131072,
+      "tps": 3976.0840997320383
+    }
+  ],
+  "env": {
+    "CUDA_VISIBLE_DEVICES": "5",
+    "SGLANG_JIT_DEEPGEMM_PRECOMPILE": "0"
+  },
+  "cmd": [
+    "/opt/sglang/bin/python",
+    "-m",
+    "sglang.launch_server",
+    "--model-path",
+    "/fsx/lihongbin/model/Qwen3.8-27B",
+    "--chat-template",
+    "/fsx/lihongbin/model/Qwen3.8-27B/chat_template.jinja",
+    "--port",
+    "31205",
+    "--host",
+    "127.0.0.1",
+    "--served-model-name",
+    "q38",
+    "--max-running-requests",
+    "64",
+    "--cuda-graph-max-bs",
+    "64",
+    "--mem-fraction-static",
+    "0.86",
+    "--disable-radix-cache",
+    "--max-mamba-cache-size",
+    "80",
+    "--max-total-tokens",
+    "327680",
+    "--context-length",
+    "40960",
+    "--cuda-graph-bs",
+    "1",
+    "32",
+    "64",
+    "--disable-piecewise-cuda-graph"
+  ],
+  "log": "bf16_dense.1797658886770597864.log",
+  "tps": 3988.234936242342
+}

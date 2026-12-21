@@ -1,0 +1,4 @@
+128 torch.float8_e4m3fn descale False output torch.bfloat16 rel_l2 0.21655002236366272
+128 torch.float8_e4m3fn descale True output torch.bfloat16 rel_l2 0.21655002236366272
+128 torch.float8_e5m2 descale False output torch.bfloat16 rel_l2 0.05072711780667305
+128 torch.float8_e5m2 descale True output torch.bfloat16 rel_l2 0.05072711780667305

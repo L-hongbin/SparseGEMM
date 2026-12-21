@@ -1,0 +1,16 @@
+1 1 False 0.0
+1 129 False 0.0
+1 4097 False 0.0
+3 99 True 0.0
+147 147 True 0.0
+258 541 True 0.0
+replay 8 1 False 0.0
+replay 8 127 False 0.0
+replay 8 129 False 0.0
+replay 8 2051 False 0.0
+replay 8 4096 False 0.0
+replay 4 1 True 0.0
+replay 4 127 True 0.0
+replay 4 129 True 0.0028598280623555183
+replay 4 2051 True 0.026444951072335243
+replay 4 4096 True 0.0272759348154068

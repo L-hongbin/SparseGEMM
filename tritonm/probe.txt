@@ -1,0 +1,3 @@
+{'model_path': '/fsx/lihongbin/model/Qwen3.8-27B-FP8', 'kv_cache_dtype': 'fp8_e4m3', 'attention_backend': 'triton'}
+{"answer": "7", "usage": {"prompt_tokens": 25, "total_tokens": 27, "completion_tokens": 2, "prompt_tokens_details": null, "reasoning_tokens": 0}}
+{"answer": "7\nseven", "usage": {"prompt_tokens": 31, "total_tokens": 35, "completion_tokens": 4, "prompt_tokens_details": null, "reasoning_tokens": 0}}

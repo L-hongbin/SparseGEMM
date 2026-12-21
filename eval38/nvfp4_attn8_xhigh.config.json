@@ -1,0 +1,23 @@
+{
+  "model_path": "/fsx/lihongbin/model/Qwen3.8-27B-NVFP4",
+  "quantization": "modelopt_mixed",
+  "kv_cache_dtype": "fp8_e4m3",
+  "attention_backend": "trtllm_mha",
+  "page_size": 64,
+  "mamba_radix_cache_strategy": "extra_buffer",
+  "max_running_requests": 64,
+  "context_length": null,
+  "cuda_graph_backend_prefill": null,
+  "gpu": 2,
+  "pid": 5429,
+  "probe": "7",
+  "launches": {
+    "prefill": "Q38_FP8 prefill trtllm_paged_attention_context QKV=E4M3 D=256 q=(16384, 24, 256) k=(35740, 4, 64, 256) v=(35740, 4, 64, 256) out=torch.bfloat16",
+    "decode": "Q38_FP8 decode trtllm_paged_attention_decode QKV=E4M3 D=256 q=(64, 24, 256) k=(35740, 4, 64, 256) v=(35740, 4, 64, 256) out=torch.bfloat16"
+  },
+  "reasoning_effort": "xhigh",
+  "probe_prompt_tokens": {
+    "medium": 17,
+    "xhigh": 59
+  }
+}

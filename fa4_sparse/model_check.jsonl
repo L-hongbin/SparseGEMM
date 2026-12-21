@@ -1,0 +1,5 @@
+{"i": 75, "answer": "22776", "expected": "22776", "correct": true, "usage": {"prompt_tokens": 2573, "total_tokens": 2579, "completion_tokens": 6, "prompt_tokens_details": null, "reasoning_tokens": 0}, "seconds": 0.688}
+{"i": 0, "answer": "20001", "expected": "20001", "correct": true, "usage": {"prompt_tokens": 2572, "total_tokens": 2578, "completion_tokens": 6, "prompt_tokens_details": null, "reasoning_tokens": 0}, "seconds": 1.159}
+{"i": 13, "answer": "20482", "expected": "20482", "correct": true, "usage": {"prompt_tokens": 2573, "total_tokens": 2579, "completion_tokens": 6, "prompt_tokens_details": null, "reasoning_tokens": 0}, "seconds": 1.159}
+{"i": 116, "answer": "24293", "expected": "24293", "correct": true, "usage": {"prompt_tokens": 2574, "total_tokens": 2580, "completion_tokens": 6, "prompt_tokens_details": null, "reasoning_tokens": 0}, "seconds": 1.158}
+{"i": 189, "answer": "26994", "expected": "26994", "correct": true, "usage": {"prompt_tokens": 2574, "total_tokens": 2580, "completion_tokens": 6, "prompt_tokens_details": null, "reasoning_tokens": 0}, "seconds": 1.158}

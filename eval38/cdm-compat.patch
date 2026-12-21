@@ -1,0 +1,25 @@
+diff --git a/metrics/cdm/modules/visual_matcher.py b/metrics/cdm/modules/visual_matcher.py
+index 6945312..dae681e 100644
+--- a/metrics/cdm/modules/visual_matcher.py
++++ b/metrics/cdm/modules/visual_matcher.py
+@@ -21,6 +21,7 @@ class SimpleAffineTransform:
+         src_dists = np.linalg.norm(src - src_center, axis=1)
+         dst_dists = np.linalg.norm(dst - dst_center, axis=1)
+         self.scale = np.mean(dst_dists) / (np.mean(src_dists) + 1e-10)
++        return True
+ 
+     def inverse(self):
+         inverse_transform = AffineTransform(-self.translation, 1.0/self.scale)
+diff --git a/metrics/cdm_metric.py b/metrics/cdm_metric.py
+index a690150..a6119c5 100644
+--- a/metrics/cdm_metric.py
++++ b/metrics/cdm_metric.py
+@@ -126,7 +126,7 @@ class CDM:
+                     min_samples=self.min_samples, 
+                     residual_threshold=self.residual_threshold, 
+                     max_trials=self.max_trials, 
+-                    random_state=42
++                    rng=42
+                 )
+                 if inliers_1 is not None and inliers_1.any():
+                     inliers = self.update_inliers(inliers, inliers_1)

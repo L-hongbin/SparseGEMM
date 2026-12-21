@@ -1,0 +1,20 @@
+{
+  "bf16_weight24_xhigh_extra": {
+    "lcb": {
+      "generated": 1055,
+      "total": 1055,
+      "length": 193,
+      "mean_tokens": 52015,
+      "graded": 1055,
+      "correct": 277,
+      "score": 26.256
+    },
+    "omni": {
+      "generated": 1355,
+      "total": 1355,
+      "length": 31,
+      "mean_tokens": 5891,
+      "score": 77.491
+    }
+  }
+}

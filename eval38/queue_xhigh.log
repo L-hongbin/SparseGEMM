@@ -1,0 +1,23 @@
+Fri Dec 18 02:22:14 2026 GPU 0 bf16_xhigh attempt 1
+Fri Dec 18 02:22:14 2026 bf16_xhigh loading 5426
+Fri Dec 18 02:22:14 2026 GPU 1 fp8_attn8_xhigh attempt 1
+Fri Dec 18 02:22:14 2026 GPU 3 fp8_tritonm_xhigh attempt 1
+Fri Dec 18 02:22:14 2026 GPU 2 nvfp4_attn8_xhigh attempt 1
+Fri Dec 18 02:22:14 2026 fp8_attn8_xhigh loading 5427
+Fri Dec 18 02:22:14 2026 fp8_tritonm_xhigh loading 5428
+Fri Dec 18 02:22:14 2026 nvfp4_attn8_xhigh loading 5429
+Fri Dec 18 02:58:03 2026 nvfp4_attn8_xhigh generated
+Fri Dec 18 02:58:04 2026 GPU 2 nvfp4_tritonm_xhigh attempt 1
+Fri Dec 18 02:58:04 2026 nvfp4_tritonm_xhigh loading 25979
+Fri Dec 18 03:05:22 2026 fp8_attn8_xhigh generated
+Fri Dec 18 03:05:22 2026 GPU 1 fp8_fa4_sparse_xhigh attempt 1
+Fri Dec 18 03:05:22 2026 fp8_fa4_sparse_xhigh loading 28211
+Fri Dec 18 03:27:32 2026 fp8_tritonm_xhigh generated
+Fri Dec 18 03:27:32 2026 GPU 3 nvfp4_fa4_sparse_xhigh attempt 1
+Fri Dec 18 03:27:32 2026 nvfp4_fa4_sparse_xhigh loading 34365
+Fri Dec 18 03:44:56 2026 bf16_xhigh generated
+Fri Dec 18 03:56:25 2026 nvfp4_tritonm_xhigh generated
+Fri Dec 18 04:00:24 2026 fp8_fa4_sparse_xhigh generated
+Fri Dec 18 04:18:40 2026 nvfp4_fa4_sparse_xhigh generated
+Fri Dec 18 04:18:40 2026 Generation finished, failed groups []
+Fri Dec 18 04:19:06 2026 Completed

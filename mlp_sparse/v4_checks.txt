@@ -1,0 +1,60 @@
+B200 GPU 5, V4 against legacy BF16
+BF16 V4 vs legacy exact matches 277 of 277 including every size 1..257 and dispatch boundaries
+
+V4 BF16 CUDA profiler, gate_up_proj excluded
+bf16 16 single 1 CUDA kernel
+bf16 128 single 1 CUDA kernel
+bf16 256 cluster96 1 CUDA kernel
+bf16 512 cluster160 1 CUDA kernel
+bf16 640 cluster 1 CUDA kernel
+bf16 1024 cluster160 1 CUDA kernel
+bf16 2048 cluster192 1 CUDA kernel
+
+Checkpoint layer 32 with synthetic gate/up inputs, V4 vs V3
+bf16 1 single max_rel_l2 0.0 last_mismatch_pct 0.0
+bf16 64 single max_rel_l2 0.0 last_mismatch_pct 0.0
+bf16 128 single max_rel_l2 0.0 last_mismatch_pct 0.0
+bf16 385 cluster160 max_rel_l2 0.0 last_mismatch_pct 0.0
+bf16 769 cluster160 max_rel_l2 0.0 last_mismatch_pct 0.0
+bf16 1024 cluster160 max_rel_l2 0.0 last_mismatch_pct 0.0
+bf16 4096 cluster max_rel_l2 0.0 last_mismatch_pct 0.0
+bf16 64 single 1 CUDA kernel
+bf16 512 cluster 1 CUDA kernel
+fp8 1 single max_rel_l2 0.0 last_mismatch_pct 0.0
+fp8 1 split max_rel_l2 0.0 last_mismatch_pct 0.0
+fp8 64 single max_rel_l2 0.0 last_mismatch_pct 0.0
+fp8 64 split max_rel_l2 0.0 last_mismatch_pct 0.0
+fp8 128 single max_rel_l2 0.0 last_mismatch_pct 0.0
+fp8 128 split max_rel_l2 0.0 last_mismatch_pct 0.0
+fp8 385 cluster max_rel_l2 0.0 last_mismatch_pct 0.0
+fp8 769 single max_rel_l2 0.0 last_mismatch_pct 0.0
+fp8 1024 cluster max_rel_l2 0.0 last_mismatch_pct 0.0
+fp8 4096 cluster max_rel_l2 0.0 last_mismatch_pct 0.0
+fp8 64 single 1 CUDA kernel
+fp8 512 cluster 1 CUDA kernel
+fp8 64 split 1 CUDA kernel
+nvfp4 1 single max_rel_l2 0.0 last_mismatch_pct 0.0
+nvfp4 1 split max_rel_l2 0.0 last_mismatch_pct 0.0
+nvfp4 64 single max_rel_l2 0.0 last_mismatch_pct 0.0
+nvfp4 64 split max_rel_l2 0.0 last_mismatch_pct 0.0
+nvfp4 128 single max_rel_l2 0.0 last_mismatch_pct 0.0
+nvfp4 385 cluster max_rel_l2 0.0 last_mismatch_pct 0.0
+nvfp4 769 single max_rel_l2 0.0 last_mismatch_pct 0.0
+nvfp4 1024 cluster max_rel_l2 0.0 last_mismatch_pct 0.0
+nvfp4 4096 cluster max_rel_l2 0.0 last_mismatch_pct 0.0
+nvfp4 64 single 1 CUDA kernel
+nvfp4 512 cluster 1 CUDA kernel
+nvfp4 64 split 1 CUDA kernel
+
+BF16 TP1 SGLang, MLP_SPARSE_IMPL=fused, MLP_SPARSE_MIN_TOKENS=1, MLP_SPARSE_SPLIT_K=1
+Decode graph max batch 4, piecewise prefill graphs disabled.
+answer '7' tokens 25
+answer '7' tokens 196
+answer '7' tokens 382
+answer '7' tokens 604
+answer '7' tokens 1133
+BF16 fused layers 64 mode single
+BF16 fused layers 64 mode cluster96
+BF16 fused layers 64 mode cluster160
+BF16 fused layers 64 mode cluster192
+BF16 fused layers 64 mode cluster

@@ -1,0 +1,298 @@
+{
+  "metadata": {
+    "gpu": "NVIDIA H100 PCIe",
+    "shape_mnk": [
+      4096,
+      4096,
+      4096
+    ],
+    "seed": 2026,
+    "torch": "2.13.0+cu130",
+    "torch_git": "cf30153c4c131c8164ee7798e5022d810682e2cb",
+    "cusparselt_runtime_version": 1000,
+    "cutlass_version": 490,
+    "tilelang": "0.1.16",
+    "dtype": "FP16 inputs/outputs, FP32 accumulation",
+    "cuda": "13.0",
+    "timing": "CUDA events, 5 calls per graph, rotated case order, median of rounds",
+    "iterations": 20,
+    "repeats": 5,
+    "notes": "Plans/JIT/allocation/B-layout preparation excluded, unlocked clocks. Default algorithms, no search. CUTLASS/TileLang use external cuSPARSELt STRIP. Equal-magnitude ties may produce different valid STRIP results in torch.",
+    "cutlass_config": {
+      "tile": [
+        128,
+        128,
+        128
+      ],
+      "cluster": [
+        1,
+        2,
+        1
+      ]
+    },
+    "tilelang_config": {
+      "tile": [
+        128,
+        128,
+        128
+      ],
+      "stages": 3,
+      "threads": 128
+    },
+    "tilelang_variant_changes": {
+      "C: T.Tensor((M, N), accum_dtype),": "C: T.Tensor((M, N), T.float16),",
+      "C_shared = T.alloc_shared((block_M, block_N), accum_dtype)": "C_shared = T.alloc_shared((block_M, block_N), T.float16)"
+    },
+    "sha256": {
+      "/data/lihongbin/code/Code-Agent/PTXBench/scripts/benchmark_sparse24_pipeline.py": "d313e1e0e10f518cb787a14d7c6ef04b54eefe5e6acdbef6e817fceed0cd34c9",
+      "/data/lihongbin/code/Code-Agent/PTXBench/outputs/sparse24_supplement_20261130T090532Z/main/sparse24_library_bridge.so": "82480f066062fcaa12624aa46b3a9056a9e82f17bb44a458c39452decf73d969",
+      "/data/lihongbin/code/Code-Agent/PTXBench/outputs/sparse24_supplement_20261130T090532Z/dependencies/tilelang_sparse_utils.py": "dddb897d1c2f59df134da71d85e2f9a2991528bea070413aeea45884caf6c748",
+      "/data/lihongbin/code/Code-Agent/PTXBench/outputs/sparse24_supplement_20261130T090532Z/dependencies/tilelang_gemm_example.py": "1f3d75f6b53d03505a58dd27ef210a8c05c3f6d2ba26028b762e7674d8a9b72d",
+      "/data/lihongbin/code/Code-Agent/PTXBench/outputs/sparse24_supplement_20261130T090532Z/pipeline_4096/tilelang_gemm_fp16_output.py": "3f381123814fa5649ee2ad50fd9ddcf6e4c76c21df4c541164126369889e7a64"
+    }
+  },
+  "validation": {
+    "cusparselt": {
+      "passed": true,
+      "max_abs_error": 0.0019450187683105469,
+      "atol": 0.002,
+      "rtol": 0.002
+    },
+    "cutlass": {
+      "passed": true,
+      "max_abs_error": 0.0019450187683105469,
+      "atol": 0.002,
+      "rtol": 0.002
+    },
+    "tilelang": {
+      "passed": true,
+      "max_abs_error": 0.0019450187683105469,
+      "atol": 0.002,
+      "rtol": 0.002
+    },
+    "torch": {
+      "passed": true,
+      "max_abs_error": 0.0019450187683105469,
+      "atol": 0.002,
+      "rtol": 0.002
+    },
+    "cusparselt_pipeline": {
+      "passed": true,
+      "max_abs_error": 0.0019450187683105469,
+      "atol": 0.002,
+      "rtol": 0.002
+    },
+    "cutlass_pipeline": {
+      "passed": true,
+      "max_abs_error": 0.0019450187683105469,
+      "atol": 0.002,
+      "rtol": 0.002
+    },
+    "tilelang_pipeline": {
+      "passed": true,
+      "max_abs_error": 0.0019450187683105469,
+      "atol": 0.002,
+      "rtol": 0.002
+    },
+    "torch_pipeline": {
+      "passed": true,
+      "max_abs_error": 0.0019450187683105469,
+      "atol": 0.002,
+      "rtol": 0.002
+    },
+    "cusparselt_after_timing": {
+      "passed": true,
+      "max_abs_error": 0.0019450187683105469,
+      "atol": 0.002,
+      "rtol": 0.002
+    },
+    "cutlass_after_timing": {
+      "passed": true,
+      "max_abs_error": 0.0019450187683105469,
+      "atol": 0.002,
+      "rtol": 0.002
+    },
+    "tilelang_after_timing": {
+      "passed": true,
+      "max_abs_error": 0.0019450187683105469,
+      "atol": 0.002,
+      "rtol": 0.002
+    },
+    "torch_after_timing": {
+      "passed": true,
+      "max_abs_error": 0.0019450187683105469,
+      "atol": 0.002,
+      "rtol": 0.002
+    }
+  },
+  "results": [
+    {
+      "case": "cusparselt_prune",
+      "task": "prune",
+      "median_ms": 0.04097087860107422,
+      "samples_ms": [
+        0.04178592205047608,
+        0.04068448066711426,
+        0.04105696201324463,
+        0.039419839382171626,
+        0.04097087860107422
+      ]
+    },
+    {
+      "case": "torch_prune",
+      "task": "prune",
+      "median_ms": 0.07229504108428955,
+      "samples_ms": [
+        0.0731705617904663,
+        0.07185791969299317,
+        0.07230912208557129,
+        0.07156832218170166,
+        0.07229504108428955
+      ]
+    },
+    {
+      "case": "cusparselt_compress",
+      "task": "compress",
+      "median_ms": 0.5031548690795898,
+      "samples_ms": [
+        0.48934272766113285,
+        0.501091194152832,
+        0.5031548690795898,
+        0.5041247940063476,
+        0.5057007980346679
+      ]
+    },
+    {
+      "case": "cutlass_compress",
+      "task": "compress",
+      "median_ms": 0.20207199096679687,
+      "samples_ms": [
+        0.20065759658813476,
+        0.2100556755065918,
+        0.20207199096679687,
+        0.2134079933166504,
+        0.20200672149658203
+      ]
+    },
+    {
+      "case": "tilelang_compress",
+      "task": "compress",
+      "median_ms": 0.07350016117095948,
+      "samples_ms": [
+        0.06913440227508545,
+        0.07434207916259765,
+        0.07304287910461425,
+        0.07375999927520752,
+        0.07350016117095948
+      ]
+    },
+    {
+      "case": "torch_compress",
+      "task": "compress",
+      "median_ms": 0.5068352127075195,
+      "samples_ms": [
+        0.4897257614135742,
+        0.6013798522949219,
+        0.5041414260864258,
+        0.6210857772827149,
+        0.5068352127075195
+      ]
+    },
+    {
+      "case": "cusparselt_gemm",
+      "task": "gemm",
+      "median_ms": 0.1934102439880371,
+      "samples_ms": [
+        0.18983583450317382,
+        0.22153696060180664,
+        0.1934102439880371,
+        0.21667455673217773,
+        0.19253536224365236
+      ]
+    },
+    {
+      "case": "cutlass_gemm",
+      "task": "gemm",
+      "median_ms": 0.2819798469543457,
+      "samples_ms": [
+        0.275703353881836,
+        0.2819798469543457,
+        0.282391357421875,
+        0.29115488052368166,
+        0.2747983932495117
+      ]
+    },
+    {
+      "case": "tilelang_gemm",
+      "task": "gemm",
+      "median_ms": 0.28571487426757813,
+      "samples_ms": [
+        0.28571487426757813,
+        0.24596607208251955,
+        0.2959238433837891,
+        0.25711904525756835,
+        0.2898387145996094
+      ]
+    },
+    {
+      "case": "torch_gemm",
+      "task": "gemm",
+      "median_ms": 0.21840192794799806,
+      "samples_ms": [
+        0.21840192794799806,
+        0.18907167434692382,
+        0.22214303970336916,
+        0.19240896224975584,
+        0.22173023223876953
+      ]
+    },
+    {
+      "case": "cusparselt_pipeline",
+      "task": "prune_compress_gemm",
+      "median_ms": 0.8111158752441406,
+      "samples_ms": [
+        0.8111158752441406,
+        0.7541046142578125,
+        0.837204132080078,
+        0.768564453125,
+        0.8470607757568359
+      ]
+    },
+    {
+      "case": "cutlass_pipeline",
+      "task": "prune_compress_gemm",
+      "median_ms": 0.523732795715332,
+      "samples_ms": [
+        0.5111215972900391,
+        0.5486492919921875,
+        0.523732795715332,
+        0.5564096069335938,
+        0.5226895904541016
+      ]
+    },
+    {
+      "case": "tilelang_pipeline",
+      "task": "prune_compress_gemm",
+      "median_ms": 0.3494294357299805,
+      "samples_ms": [
+        0.3494294357299805,
+        0.3363926315307617,
+        0.3602080154418945,
+        0.3487091064453125,
+        0.36033790588378906
+      ]
+    },
+    {
+      "case": "torch_pipeline",
+      "task": "prune_compress_gemm",
+      "median_ms": 1.0173165130615236,
+      "samples_ms": [
+        1.0173165130615236,
+        0.9886991882324219,
+        1.0322319793701173,
+        0.9946268463134766,
+        1.0294496154785155
+      ]
+    }
+  ]
+}

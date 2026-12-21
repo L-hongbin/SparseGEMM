@@ -1,0 +1,56 @@
+import os, subprocess as sp, time, signal, select, requests, json, fcntl
+from pathlib import Path
+os.chdir(Path(__file__).resolve().parent)
+lock = open('.kv8.lock','w')
+fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+def watch(pid, command):
+    fd = os.pidfd_open(pid)
+    assert command in Path(f'/proc/{pid}/cmdline').read_bytes().replace(b'\0',b' ')
+    poll = select.poll()
+    poll.register(fd, select.POLLIN)
+    return fd, poll
+
+def check(model):
+    for f in Path('/tmp/q38/inputs').glob('*.json'):
+        for i in range(len(json.loads(f.read_text()))):
+            assert Path('results',model,f.stem,f'{i}.json').is_file(), (model,f.stem,i)
+
+def start(cmd, log):
+    return sp.Popen(cmd, stdout=open(log,'a'), stderr=sp.STDOUT)
+
+server, stopped = watch(126691,b'sglang.launch_server --model-path /fsx/lihongbin/model/Qwen3.8-27B-FP8 --port 31201 ')
+_, finished = watch(15833,b'python run.py 1 ')
+print('Waiting for GPU 1 baseline',flush=True)
+finished.poll()
+check('fp8')
+print('Baseline complete',flush=True)
+if not stopped.poll(0):
+    signal.pidfd_send_signal(server, signal.SIGTERM)
+    assert stopped.poll(180000)
+time.sleep(10)
+proc = start(['bash','serve.sh','1','fp8_kv8'],'launch_kv8.log')
+try:
+    for _ in range(240):
+        assert proc.poll() is None
+        try:
+            r = requests.get('http://127.0.0.1:31201/server_info',timeout=5)
+            if r.ok:
+                info=r.json()
+                assert info['kv_cache_dtype']=='fp8_e4m3' and info['model_path'].endswith('/Qwen3.8-27B-FP8')
+                Path('kv8_config.json').write_text(json.dumps({k:info.get(k) for k in ('model_path','kv_cache_dtype','attention_backend','max_running_requests')},indent=2))
+                break
+        except requests.RequestException:
+            pass
+        time.sleep(5)
+    else:
+        raise TimeoutError()
+    print('FP8 cache verified, starting evaluation',flush=True)
+    scorers=[start(['env','CUDA_VISIBLE_DEVICES=','/tmp/ve38/bin/python','score.py','fp8_kv8',mode],mode+'_kv8.log') for mode in ('lcb','score')]
+    assert start(['python','run.py','1','fp8_kv8'],'run_kv8.log').wait()==0
+    check('fp8_kv8')
+finally:
+    proc.terminate()
+    proc.wait()
+for p in scorers:
+    assert p.wait()==0
+print('Done',flush=True)

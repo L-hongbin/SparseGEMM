@@ -1,0 +1,10 @@
+auto
+[2026-12-17 14:52:33] Load weight end. elapsed=42.59 s, type=Qwen3_5ForConditionalGeneration, quant=fp8, fmt=e4m3, avail mem=148.46 GB, mem usage=29.10 GB.
+[2026-12-17 14:52:34] KV Cache is allocated. dtype: torch.bfloat16, #tokens: 590208, K size: 18.02 GB, V size: 18.02 GB
+  File "/sgl-workspace/sglang/python/sglang/srt/layers/attention/flashattention_backend.py", line 2130, in forward_decode
+AssertionError: SM100 forward with head_dim=256 does not support seqused_q/seqused_k
+fp8_e4m3
+[2026-12-17 14:53:15] Load weight end. elapsed=15.07 s, type=Qwen3_5ForConditionalGeneration, quant=fp8, fmt=e4m3, avail mem=148.46 GB, mem usage=29.10 GB.
+[2026-12-17 14:53:16] KV Cache is allocated. dtype: torch.float8_e4m3fn, #tokens: 1180544, K size: 18.02 GB, V size: 18.02 GB
+  File "/sgl-workspace/sglang/python/sglang/srt/layers/attention/flashattention_backend.py", line 2130, in forward_decode
+AssertionError: SM100 forward with head_dim=256 does not support seqused_q/seqused_k

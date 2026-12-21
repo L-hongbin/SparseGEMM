@@ -1,0 +1,4 @@
+256 torch.float8_e4m3fn descale False output torch.bfloat16 rel_l2 0.02243218757212162
+256 torch.float8_e4m3fn descale True AssertionError SM100 forward with head_dim=256 does not support descale_tensors
+256 torch.float8_e5m2 descale False output torch.bfloat16 rel_l2 0.04487471282482147
+256 torch.float8_e5m2 descale True AssertionError SM100 forward with head_dim=256 does not support descale_tensors

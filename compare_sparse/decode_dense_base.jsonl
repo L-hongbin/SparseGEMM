@@ -1,0 +1,4 @@
+{"backend": "dense", "mode": "base", "case": "uniform4k", "median_tps": 5000.11, "runs": [{"tps": 5000.11, "cache_pct": 99.98}, {"tps": 4997.85, "cache_pct": 99.98}, {"tps": 5002.16, "cache_pct": 99.98}]}
+{"backend": "dense", "mode": "base", "case": "mix4k", "median_tps": 4894.11, "runs": [{"tps": 4899.55, "cache_pct": 99.98}, {"tps": 4894.11, "cache_pct": 99.98}, {"tps": 4892.51, "cache_pct": 99.98}]}
+{"backend": "dense", "mode": "base", "case": "tail4k", "median_tps": 4421.57, "runs": [{"tps": 4424.73, "cache_pct": 99.31}, {"tps": 4421.57, "cache_pct": 99.31}, {"tps": 4416.05, "cache_pct": 99.31}]}
+{"backend": "dense", "mode": "base", "case": "mix8k", "median_tps": 4410.18, "runs": [{"tps": 4401.87, "cache_pct": 99.99}, {"tps": 4410.18, "cache_pct": 99.99}, {"tps": 4412.8, "cache_pct": 99.99}]}

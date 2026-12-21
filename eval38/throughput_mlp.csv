@@ -1,0 +1,4 @@
+model,gpu_seconds,completion_tokens,tokens_per_gpu_second,dense_baseline_tps,change_pct
+bf16_mlp_xhigh,6898.0,9879892,1432.28,1569.72,-8.76
+fp8_mlp_xhigh,3189.0,10198385,3197.99,3403.31,-6.03
+nvfp4_mlp_xhigh,3931.0,13461820,3424.53,3937.7,-13.03

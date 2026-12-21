@@ -1,0 +1,10 @@
+Sun Dec 20 02:02:00 2026 fp8_weight24_xhigh_extra ifbench {'generated': 300, 'graded': 300, 'total': 300, 'correct': 116, 'score': 38.667, 'length': 11, 'empty': 12, 'missing_think_close': 216, 'mean_tokens': 11197, 'loose_correct': 123, 'loose_score': 41.0}
+ifbench {'n': 300, 'missing_think_close': 216, 'length': 11, 'stop_without_close': 205, 'empty': 12, 'gpus': {0: 146, 1: 154}}
+Sun Dec 20 02:02:02 2026 fp8_weight24_xhigh_extra gpqa {'generated': 198, 'graded': 198, 'total': 198, 'correct': 42, 'score': 21.212, 'length': 51, 'empty': 52, 'missing_think_close': 125, 'mean_tokens': 25890, 'no_match': 127}
+gpqa {'n': 198, 'missing_think_close': 125, 'length': 51, 'stop_without_close': 74, 'empty': 52, 'gpus': {1: 103, 0: 95}}
+Sun Dec 20 02:02:06 2026 fp8_weight24_xhigh_extra realworldqa {'generated': 765, 'graded': 765, 'total': 765, 'correct': 596, 'score': 77.908, 'length': 0, 'empty': 0, 'missing_think_close': 20, 'mean_tokens': 432}
+realworldqa {'n': 765, 'missing_think_close': 20, 'length': 0, 'stop_without_close': 20, 'empty': 0, 'gpus': {1: 392, 0: 373}}
+Sun Dec 20 02:02:08 2026 fp8_weight24_xhigh_extra erqa {'generated': 400, 'graded': 400, 'total': 400, 'correct': 174, 'score': 43.5, 'length': 0, 'empty': 1, 'missing_think_close': 80, 'mean_tokens': 2465}
+erqa {'n': 400, 'missing_think_close': 80, 'length': 0, 'stop_without_close': 80, 'empty': 1, 'gpus': {0: 180, 1: 220}}
+lcb {'n': 1055, 'missing_think_close': 771, 'length': 194, 'stop_without_close': 577, 'empty': 194, 'gpus': {1: 499, 0: 556}}
+omni {'n': 1355, 'missing_think_close': 136, 'length': 19, 'stop_without_close': 118, 'empty': 20, 'gpus': {0: 667, 1: 688}}

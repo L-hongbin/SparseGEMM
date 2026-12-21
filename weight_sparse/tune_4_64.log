@@ -1,0 +1,58 @@
+/opt/sglang/lib/python3.12/site-packages/flashinfer/data/cutlass/include/cutlass/gemm/collective/sm100_blockscaled_mma_array_warpspecialized_rcggemm.hpp(697): warning #2908-D: the implicit by-copy capture of "this" is deprecated
+          Tensor mSFB_tmp = observed_tma_load_sfb_->get_tma_tensor(shape(layout_SFB));
+                            ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/opt/sglang/lib/python3.12/site-packages/flashinfer/data/cutlass/include/cutlass/gemm/collective/sm100_blockscaled_sparse_mma_warpspecialized.hpp(905): warning #2908-D: the implicit by-copy capture of "this" is deprecated
+          Tensor mSFB_tmp = observed_tma_load_sfb_->get_tma_tensor(shape(layout_SFB_));
+                            ^
+
+/opt/sglang/lib/python3.12/site-packages/flashinfer/data/cutlass/include/cutlass/gemm/collective/sm100_blockscaled_mma_warpspecialized.hpp(721): warning #2908-D: the implicit by-copy capture of "this" is deprecated
+          Tensor mSFB_tmp = observed_tma_load_sfb_->get_tma_tensor(shape(layout_SFB_));
+                            ^
+
+/opt/sglang/lib/python3.12/site-packages/flashinfer/data/cutlass/include/cutlass/gemm/collective/sm100_blockscaled_mma_array_warpspecialized.hpp(730): warning #2908-D: the implicit by-copy capture of "this" is deprecated
+          Tensor mSFB_tmp = observed_tma_load_sfb_->get_tma_tensor(shape(layout_SFB));
+                            ^
+
+/opt/sglang/lib/python3.12/site-packages/flashinfer/data/cutlass/include/cutlass/gemm/collective/sm100_blockscaled_mma_mixed_tma_cpasync_warpspecialized.hpp(544): warning #2908-D: the implicit by-copy capture of "this" is deprecated
+          Tensor mSFB_tmp = observed_tma_load_sfb_->get_tma_tensor(shape(layout_SFB_));
+                            ^
+
+/opt/sglang/lib/python3.12/site-packages/flashinfer/data/cutlass/include/cutlass/gemm/collective/sm103_blockscaled_mma_warpspecialized.hpp(685): warning #2908-D: the implicit by-copy capture of "this" is deprecated
+          Tensor mSFB_tmp = observed_tma_load_sfb_->get_tma_tensor(shape(params.layout_SFB));
+                            ^
+
+/opt/sglang/lib/python3.12/site-packages/flashinfer/data/cutlass/include/cutlass/gemm/collective/sm103_blockscaled_mma_array_warpspecialized.hpp(813): warning #2908-D: the implicit by-copy capture of "this" is deprecated
+          Tensor mSFB_tmp = observed_tma_load_sfb_->get_tma_tensor(shape(layout_SFB));
+                            ^
+
+/opt/sglang/lib/python3.12/site-packages/flashinfer/data/cutlass/include/cutlass/gemm/kernel/sm100_static_tile_scheduler.hpp(53): warning #20012-D: __device__ annotation is ignored on a non-virtual function("StaticPersistentTileScheduler100") that is explicitly defaulted on its first declaration
+    __inline__ __attribute__((always_inline)) __attribute__((device)) __attribute__((host))
+                                                             ^
+
+/opt/sglang/lib/python3.12/site-packages/flashinfer/data/cutlass/include/cutlass/gemm/kernel/sm100_static_tile_scheduler.hpp(53): warning #20012-D: __host__ annotation is ignored on a non-virtual function("StaticPersistentTileScheduler100") that is explicitly defaulted on its first declaration
+    __inline__ __attribute__((always_inline)) __attribute__((device)) __attribute__((host))
+                                                                                     ^
+
+/opt/sglang/lib/python3.12/site-packages/flashinfer/data/cutlass/include/cutlass/gemm/collective/sm100_blockscaled_sparse_mma_warpspecialized.hpp(129): error: static assertion failed with "Cta N should be one of 128/192/256"
+    static_assert(shape<1>(CtaShape_MNK{}) == 192 or shape<1>(CtaShape_MNK{}) == 128 or shape<1>(CtaShape_MNK{}) == 256,
+    ^
+          detected during instantiation of class "cutlass::gemm::collective::CollectiveMma<cutlass::gemm::MainloopSm100TmaUmmaWarpSpecializedBlockScaledSparse<Stages, SchedulerPipelineStageCount, AccumulatorPipelineStageCount, ClusterShape, ArchTag_>, TileShape_, ElementPairA_, LayoutPairA_, ElementPairB_, StridePairB_, TiledMma_, GmemTiledCopyPairA_, SmemLayoutAtomPairA_, SmemCopyAtomA_, TransformA_, GmemTiledCopyPairB_, SmemLayoutAtomPairB_, SmemCopyAtomB_, TransformB_> [with Stages=5, SchedulerPipelineStageCount=2, AccumulatorPipelineStageCount=2, ArchTag_=Arch, ClusterShape=Cluster, TileShape_=WeightTile, ElementPairA_=cute::tuple<cutlass::float_e2m1_t, cutlass::float_ue4m3_t>, LayoutPairA_=cute::tuple<cute::Layout<cute::tuple<int32_t, cute::tuple<cute::_2, int32_t>, int32_t>, cute::tuple<int64_t, cute::tuple<cute::_1, cute::_2>, int64_t>>, cute::Layout<cute::tuple<cute::tuple<cute::C<128>, int32_t>, cute::tuple<cute::_256, int32_t>, int32_t>, cute::tuple<cute::tuple<cute::_256, cute::C<32768>>, cute::tuple<cute::C<1>, int64_t>, int64_t>>, cute::Layout<cute::tuple<cute::tuple<cute::tuple<cute::_32, cute::_4>, int>, cute::tuple<cute::tuple<cute::_32, cute::_4>, int>, cute::tuple<cute::_1, int>>, cute::tuple<cute::tuple<cute::tuple<cute::_16, cute::_4>, int>, cute::tuple<cute::tuple<cute::C<0>, cute::C<1>>, cute::C<512>>, cute::tuple<cute::_0, int32_t>>>>, ElementPairB_=cute::tuple<cutlass::float_e2m1_t, cutlass::float_ue4m3_t>, StridePairB_=cute::tuple<cute::tuple<int64_t, cute::C<1>, int64_t>, cute::Layout<cute::tuple<cute::tuple<cute::tuple<cute::_32, cute::_4>, int>, cute::tuple<cute::tuple<cute::_32, cute::_4>, int>, cute::tuple<cute::_1, int>>, cute::tuple<cute::tuple<cute::tuple<cute::_16, cute::_4>, int>, cute::tuple<cute::tuple<cute::C<0>, cute::C<1>>, cute::C<512>>, cute::tuple<cute::_0, int32_t>>>>, TiledMma_=cute::TiledMMA<cute::MMA_Atom<cute::SM100_MMA_MXF4NVF4_SS_SPARSE<cutlass::float_e2m1_t, cutlass::float_e2m1_t, float, cutlass::float_ue4m3_t, 128, 64, 32, cute::UMMA::Major::K, cute::UMMA::Major::K, cute::UMMA::ScaleIn::One, cute::UMMA::ScaleIn::One>>, cute::Layout<cute::tuple<cute::_1, cute::_1, cute::_1>, cute::tuple<cute::_0, cute::_0, cute::C<0>>>, cute::tuple<cute::Underscore, cute::Underscore, cute::Underscore>>, GmemTiledCopyPairA_=cute::tuple<cute::SM90_TMA_LOAD, cute::SM90_TMA_LOAD>, SmemLayoutAtomPairA_=cute::tuple<cute::ComposedLayout<cute::Swizzle<3, 4, 3>, cute::smem_sparse_ptr_flag_bits<4, 8>, cute::Layout<cute::tuple<cute::tuple<cute::_1, cute::_8>, cute::tuple<cute::_4, cute::_128>>, cute::tuple<cute::tuple<cute::_0, cute::C<512>>, cute::tuple<cute::_1, cute::_4>>>>, cute::Layout<cute::tuple<cute::tuple<cute::tuple<cute::tuple<cute::_32, cute::_4>, cute::C<1>>, cute::tuple<cute::_32, cute::_4>>, cute::_1, cute::tuple<cute::_1, cute::_4>>, cute::tuple<cute::tuple<cute::tuple<cute::tuple<cute::_16, cute::_4>, cute::C<512>>, cute::tuple<cute::C<0>, cute::C<1>>>, cute::_0, cute::tuple<cute::C<4>, cute::C<512>>>>>, SmemCopyAtomA_=void, TransformA_=cute::identity, GmemTiledCopyPairB_=cute::tuple<cute::SM90_TMA_LOAD, cute::SM90_TMA_LOAD>, SmemLayoutAtomPairB_=cute::tuple<cute::ComposedLayout<cute::Swizzle<3, 4, 3>, cute::smem_ptr_flag_bits<4>, cute::Layout<cute::tuple<cute::_8, cute::_256>, cute::tuple<cute::_256, cute::_1>>>, cute::Layout<cute::tuple<cute::tuple<cute::tuple<cute::tuple<cute::_32, cute::_4>, cute::C<1>>, cute::tuple<cute::_32, cute::_4>>, cute::_1, cute::tuple<cute::_1, cute::_4>>, cute::tuple<cute::tuple<cute::tuple<cute::tuple<cute::_16, cute::_4>, cute::C<512>>, cute::tuple<cute::C<0>, cute::C<1>>>, cute::_0, cute::tuple<cute::C<4>, cute::C<512>>>>>, SmemCopyAtomB_=void, TransformB_=cute::identity]" at line 37 of /fsx/lihongbin/sparse_gemm/weight_sparse/wgemm_tuned.cu
+
+1 error detected in the compilation of "/fsx/lihongbin/sparse_gemm/weight_sparse/wgemm_tuned.cu".
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/fsx/lihongbin/sparse_gemm/weight_sparse/compile_tuned.py", line 16, in <module>
+    print(kernel(*map(int,sys.argv[1:])))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/fsx/lihongbin/sparse_gemm/weight_sparse/compile_tuned.py", line 9, in kernel
+    path=build(Path(__file__).with_name("wgemm_tuned.cu"),bits,["-arch=sm_100a",f"-DTILE_N={tile}"])
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/fsx/lihongbin/sparse_gemm/mlp_sparse/native.py", line 53, in build
+    subprocess.run(
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['nvcc', '--shared', '-Xcompiler=-fPIC', '-std=c++20', '-arch=sm_100a', '-DTILE_N=64', '-O3', '--expt-relaxed-constexpr', '-DBITS=4', '-I/opt/sglang/lib/python3.12/site-packages/flashinfer/data/cutlass/include', '-I/opt/sglang/lib/python3.12/site-packages/flashinfer/data/cutlass/tools/util/include', '/fsx/lihongbin/sparse_gemm/weight_sparse/wgemm_tuned.cu', '-o', '/root/.cache/q38_mlp_sparse/sm100a_4_1de3e78e98339cda_77a7658691d7.tmp.so']' returned non-zero exit status 2.

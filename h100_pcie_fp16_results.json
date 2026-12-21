@@ -1,0 +1,1023 @@
+{
+  "metadata": {
+    "cutlass_root": "/data/lihongbin/whls/sgl-kernel-vendor/repo-cutlass",
+    "cutlass_commit": "57e3cfb47a2d9e0d46eb6335c3dc411498efa198",
+    "cutlass62_source_sha256": "5fe9a1044ca7c82f1f8eb28d9ac220d24da25e02ee1dc4da71c44f0458cb6bf8",
+    "cutlass62_variant_sha256": "84d0c654f5965558081da15dd202d9e08fcf84a341a02c7289e2a9ae467e3075",
+    "common_source_sha256": "af25049c03709d5c4fffe70077a80950a37ebebc8795822af6e734cbef52367a",
+    "variant_change": "ElementC=float -> cutlass::half_t; no other changes",
+    "native_build": [
+      "nvcc",
+      "-O3",
+      "-std=c++17",
+      "--expt-relaxed-constexpr",
+      "-arch=sm_90a",
+      "-lineinfo",
+      "-I/data/lihongbin/whls/sgl-kernel-vendor/repo-cutlass/include",
+      "-I/data/lihongbin/whls/sgl-kernel-vendor/repo-cutlass/tools/util/include",
+      "-I/data/lihongbin/whls/sgl-kernel-vendor/repo-cutlass/examples/common",
+      "/data/lihongbin/whls/sgl-kernel-vendor/repo-cutlass/examples/62_hopper_sparse_gemm/62_hopper_sparse_gemm.cu",
+      "-o",
+      "/data/lihongbin/code/Code-Agent/PTXBench/outputs/dense_sparse_autotune/62_hopper_sparse_gemm"
+    ],
+    "common_build": [
+      "nvcc",
+      "-O3",
+      "-std=c++17",
+      "--expt-relaxed-constexpr",
+      "-arch=sm_90a",
+      "-lineinfo",
+      "-I/data/lihongbin/whls/sgl-kernel-vendor/repo-cutlass/include",
+      "-I/data/lihongbin/whls/sgl-kernel-vendor/repo-cutlass/tools/util/include",
+      "-I/data/lihongbin/whls/sgl-kernel-vendor/repo-cutlass/examples/common",
+      "-I/data/lihongbin/code/Code-Agent/PTXBench/outputs/dense_sparse_autotune/official_sparse_samples",
+      "-I/opt/sglang/lib/python3.12/site-packages/nvidia/cusparselt/include",
+      "/data/lihongbin/code/Code-Agent/PTXBench/scripts/compare_cusparselt_cutlass62.cu",
+      "-L/opt/sglang/lib/python3.12/site-packages/nvidia/cusparselt/lib",
+      "-l:libcusparseLt.so.0",
+      "-Xlinker",
+      "-rpath",
+      "-Xlinker",
+      "/opt/sglang/lib/python3.12/site-packages/nvidia/cusparselt/lib",
+      "-lcublas",
+      "-lcublasLt",
+      "-o",
+      "/data/lihongbin/code/Code-Agent/PTXBench/outputs/dense_sparse_autotune/compare_cusparselt_cutlass62"
+    ],
+    "skip_build": true,
+    "skip_native": true,
+    "gpu_state": "name, power.limit [W], clocks.max.sm [MHz], temperature.gpu\nNVIDIA H100 PCIe, 350.00 W, 1755 MHz, 34\n",
+    "nvcc_version": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2025 NVIDIA Corporation\nBuilt on Wed_Aug_20_01:58:59_PM_PDT_2025\nCuda compilation tools, release 13.0, V13.0.88\nBuild cuda_13.0.r13.0/compiler.36424714_0\n",
+    "notes": "Clocks are not locked. Native timings include original per-call initialize; common timings initialize all plans once. Sparse TFLOPS count 2MNK."
+  },
+  "reports": [
+    {
+      "shape": "4096x4096x4096",
+      "native_cutlass62": null,
+      "common": {
+        "gpu": "NVIDIA H100 PCIe",
+        "m": 4096,
+        "n": 4096,
+        "k": 4096,
+        "cusparselt_version": 801,
+        "cublas_version": 130101,
+        "input_dtype": "float16",
+        "output_dtype": "float16",
+        "accumulator": "float32",
+        "layout": "A_row_B_col_C_col",
+        "identical_inputs": true,
+        "reference_atol": 0.002,
+        "reference_rtol": 0.002,
+        "iterations": 30,
+        "repeats": 5,
+        "warmup": 20,
+        "dense_peak_tflops": 756,
+        "sparse_peak_effective_tflops": 1513,
+        "cusparselt_compression_ms": 1.852178,
+        "cusparselt_search_ms": 618.032429,
+        "workspace_limit_bytes": 268435456,
+        "cusparselt_default_workspace_bytes": 2097599,
+        "cusparselt_search_workspace_bytes": 2097599,
+        "cublaslt_search_ms": 115.833574,
+        "cublaslt_candidates_requested": 64,
+        "cublaslt_candidates_returned": 8,
+        "cublaslt_candidates_validated": 8,
+        "cublaslt_selected_index": 3,
+        "cublaslt_search_rounds": 3,
+        "cublaslt_search_iterations": 5,
+        "dense_candidates": [
+          {
+            "index": 0,
+            "algo_id": 66,
+            "tile_id": 248,
+            "stages_id": 35,
+            "split_k": 1,
+            "workspace_bytes": 4,
+            "search_ms": [
+              0.2430336028,
+              0.2423104048,
+              0.2429568022
+            ]
+          },
+          {
+            "index": 1,
+            "algo_id": 66,
+            "tile_id": 23,
+            "stages_id": 35,
+            "split_k": 1,
+            "workspace_bytes": 4,
+            "search_ms": [
+              0.2398591936,
+              0.2401024103,
+              0.2406527996
+            ]
+          },
+          {
+            "index": 2,
+            "algo_id": 66,
+            "tile_id": 24,
+            "stages_id": 35,
+            "split_k": 1,
+            "workspace_bytes": 4,
+            "search_ms": [
+              0.2380415946,
+              0.2387968004,
+              0.2380608022
+            ]
+          },
+          {
+            "index": 3,
+            "algo_id": 66,
+            "tile_id": 20,
+            "stages_id": 35,
+            "split_k": 1,
+            "workspace_bytes": 4,
+            "search_ms": [
+              0.2181375921,
+              0.2156287879,
+              0.2160640061
+            ]
+          },
+          {
+            "index": 4,
+            "algo_id": 66,
+            "tile_id": 201,
+            "stages_id": 35,
+            "split_k": 1,
+            "workspace_bytes": 4,
+            "search_ms": [
+              0.2240639925,
+              0.2239871919,
+              0.2245312035
+            ]
+          },
+          {
+            "index": 5,
+            "algo_id": 66,
+            "tile_id": 209,
+            "stages_id": 35,
+            "split_k": 1,
+            "workspace_bytes": 4,
+            "search_ms": [
+              0.2607552111,
+              0.2602751851,
+              0.2613375783
+            ]
+          },
+          {
+            "index": 6,
+            "algo_id": 66,
+            "tile_id": 29,
+            "stages_id": 35,
+            "split_k": 1,
+            "workspace_bytes": 4,
+            "search_ms": [
+              0.2326080054,
+              0.2326976061,
+              0.2330368012
+            ]
+          },
+          {
+            "index": 7,
+            "algo_id": 66,
+            "tile_id": 32,
+            "stages_id": 35,
+            "split_k": 1,
+            "workspace_bytes": 4,
+            "search_ms": [
+              0.2543551922,
+              0.2484416068,
+              0.2485055923
+            ]
+          }
+        ],
+        "results": [
+          {
+            "case": "cublas_dense",
+            "median_ms": 0.2727466524,
+            "dense_equiv_tflops": 503.9070224,
+            "matched_peak_util_pct": 66.65436805,
+            "max_abs_error": 2,
+            "repeat_ms": [
+              0.2727466524,
+              0.279322654,
+              0.2699093223,
+              0.2794122696,
+              0.2725493312
+            ]
+          },
+          {
+            "case": "cublaslt_heuristic",
+            "median_ms": 0.2726240158,
+            "dense_equiv_tflops": 504.1336988,
+            "matched_peak_util_pct": 66.68435169,
+            "max_abs_error": 2,
+            "repeat_ms": [
+              0.2678464055,
+              0.277873069,
+              0.2703808248,
+              0.2726240158,
+              0.2726602554
+            ]
+          },
+          {
+            "case": "cublaslt_search",
+            "median_ms": 0.235182941,
+            "dense_equiv_tflops": 584.3916779,
+            "matched_peak_util_pct": 77.30048649,
+            "max_abs_error": 2,
+            "repeat_ms": [
+              0.2302933335,
+              0.2375199944,
+              0.2407104075,
+              0.235182941,
+              0.2351018637
+            ]
+          },
+          {
+            "case": "cutlass62_dense_fp16_output",
+            "median_ms": 0.3647295833,
+            "dense_equiv_tflops": 376.824255,
+            "matched_peak_util_pct": 49.84447817,
+            "max_abs_error": 2,
+            "repeat_ms": [
+              0.3711722791,
+              0.3647295833,
+              0.3686794639,
+              0.3585706651,
+              0.3625258803
+            ]
+          },
+          {
+            "case": "cutlass62_sparse_fp16_output",
+            "median_ms": 0.2425770611,
+            "dense_equiv_tflops": 566.5785251,
+            "matched_peak_util_pct": 37.4473579,
+            "max_abs_error": 2,
+            "repeat_ms": [
+              0.2425770611,
+              0.2393973321,
+              0.2427264005,
+              0.2403530627,
+              0.2453493327
+            ]
+          },
+          {
+            "case": "cusparselt_default",
+            "median_ms": 0.4374282658,
+            "dense_equiv_tflops": 314.1976964,
+            "matched_peak_util_pct": 20.76653645,
+            "max_abs_error": 2,
+            "repeat_ms": [
+              0.4399082959,
+              0.4374282658,
+              0.4339338541,
+              0.4368000031,
+              0.4391733408
+            ]
+          },
+          {
+            "case": "cusparselt_search",
+            "median_ms": 0.1904074699,
+            "dense_equiv_tflops": 721.8149244,
+            "matched_peak_util_pct": 47.7075297,
+            "max_abs_error": 2,
+            "repeat_ms": [
+              0.1934890598,
+              0.1904074699,
+              0.1884725392,
+              0.1930965334,
+              0.185764268
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "shape": "8192x8192x8192",
+      "native_cutlass62": null,
+      "common": {
+        "gpu": "NVIDIA H100 PCIe",
+        "m": 8192,
+        "n": 8192,
+        "k": 8192,
+        "cusparselt_version": 801,
+        "cublas_version": 130101,
+        "input_dtype": "float16",
+        "output_dtype": "float16",
+        "accumulator": "float32",
+        "layout": "A_row_B_col_C_col",
+        "identical_inputs": true,
+        "reference_atol": 0.002,
+        "reference_rtol": 0.002,
+        "iterations": 30,
+        "repeats": 5,
+        "warmup": 20,
+        "dense_peak_tflops": 756,
+        "sparse_peak_effective_tflops": 1513,
+        "cusparselt_compression_ms": 3.297453,
+        "cusparselt_search_ms": 2718.463235,
+        "workspace_limit_bytes": 268435456,
+        "cusparselt_default_workspace_bytes": 8389055,
+        "cusparselt_search_workspace_bytes": 8389055,
+        "cublaslt_search_ms": 380.508249,
+        "cublaslt_candidates_requested": 64,
+        "cublaslt_candidates_returned": 8,
+        "cublaslt_candidates_validated": 8,
+        "cublaslt_selected_index": 0,
+        "cublaslt_search_rounds": 3,
+        "cublaslt_search_iterations": 5,
+        "dense_candidates": [
+          {
+            "index": 0,
+            "algo_id": 66,
+            "tile_id": 23,
+            "stages_id": 35,
+            "split_k": 1,
+            "workspace_bytes": 4,
+            "search_ms": [
+              1.685574293,
+              2.03760004,
+              2.043168068
+            ]
+          },
+          {
+            "index": 1,
+            "algo_id": 66,
+            "tile_id": 24,
+            "stages_id": 35,
+            "split_k": 1,
+            "workspace_bytes": 4,
+            "search_ms": [
+              1.646220803,
+              2.07867527,
+              2.04013443
+            ]
+          },
+          {
+            "index": 2,
+            "algo_id": 66,
+            "tile_id": 248,
+            "stages_id": 35,
+            "split_k": 1,
+            "workspace_bytes": 4,
+            "search_ms": [
+              1.77564168,
+              2.176512003,
+              2.14396143
+            ]
+          },
+          {
+            "index": 3,
+            "algo_id": 66,
+            "tile_id": 209,
+            "stages_id": 35,
+            "split_k": 1,
+            "workspace_bytes": 4,
+            "search_ms": [
+              2.082867146,
+              2.180633545,
+              2.166227102
+            ]
+          },
+          {
+            "index": 4,
+            "algo_id": 66,
+            "tile_id": 197,
+            "stages_id": 35,
+            "split_k": 1,
+            "workspace_bytes": 4,
+            "search_ms": [
+              2.010694265,
+              2.054175854,
+              2.044787169
+            ]
+          },
+          {
+            "index": 5,
+            "algo_id": 66,
+            "tile_id": 32,
+            "stages_id": 35,
+            "split_k": 1,
+            "workspace_bytes": 4,
+            "search_ms": [
+              2.219027042,
+              2.159071922,
+              2.157567978
+            ]
+          },
+          {
+            "index": 6,
+            "algo_id": 66,
+            "tile_id": 31,
+            "stages_id": 35,
+            "split_k": 1,
+            "workspace_bytes": 4,
+            "search_ms": [
+              2.203577518,
+              2.153484821,
+              2.153638363
+            ]
+          },
+          {
+            "index": 7,
+            "algo_id": 66,
+            "tile_id": 201,
+            "stages_id": 35,
+            "split_k": 1,
+            "workspace_bytes": 4,
+            "search_ms": [
+              2.095033646,
+              2.078745604,
+              2.072870493
+            ]
+          }
+        ],
+        "results": [
+          {
+            "case": "cublas_dense",
+            "median_ms": 2.068226099,
+            "dense_equiv_tflops": 531.6206136,
+            "matched_peak_util_pct": 70.32018698,
+            "max_abs_error": 2,
+            "repeat_ms": [
+              2.017401695,
+              2.078522682,
+              2.055721521,
+              2.094066143,
+              2.068226099
+            ]
+          },
+          {
+            "case": "cublaslt_heuristic",
+            "median_ms": 2.049635172,
+            "dense_equiv_tflops": 536.4426035,
+            "matched_peak_util_pct": 70.95801633,
+            "max_abs_error": 2,
+            "repeat_ms": [
+              2.046589851,
+              2.080566406,
+              2.040933371,
+              2.052306175,
+              2.049635172
+            ]
+          },
+          {
+            "case": "cublaslt_search",
+            "median_ms": 2.045596838,
+            "dense_equiv_tflops": 537.5016266,
+            "matched_peak_util_pct": 71.09809876,
+            "max_abs_error": 2,
+            "repeat_ms": [
+              2.054164171,
+              2.045596838,
+              2.06643939,
+              2.04079771,
+              2.041241646
+            ]
+          },
+          {
+            "case": "cutlass62_dense_fp16_output",
+            "median_ms": 3.053536892,
+            "dense_equiv_tflops": 360.0780559,
+            "matched_peak_util_pct": 47.62937248,
+            "max_abs_error": 2,
+            "repeat_ms": [
+              3.310146093,
+              3.048321009,
+              3.05253005,
+              3.053536892,
+              3.063125372
+            ]
+          },
+          {
+            "case": "cutlass62_sparse_fp16_output",
+            "median_ms": 3.810905695,
+            "dense_equiv_tflops": 288.5171442,
+            "matched_peak_util_pct": 19.06920979,
+            "max_abs_error": 2,
+            "repeat_ms": [
+              3.894142866,
+              3.590711355,
+              3.913711071,
+              3.810905695,
+              3.656873465
+            ]
+          },
+          {
+            "case": "cusparselt_default",
+            "median_ms": 3.213956118,
+            "dense_equiv_tflops": 342.1053641,
+            "matched_peak_util_pct": 22.61106174,
+            "max_abs_error": 2,
+            "repeat_ms": [
+              3.208585501,
+              3.229467869,
+              3.238124847,
+              3.212950468,
+              3.213956118
+            ]
+          },
+          {
+            "case": "cusparselt_search",
+            "median_ms": 1.190397859,
+            "dense_equiv_tflops": 923.6505424,
+            "matched_peak_util_pct": 61.04762342,
+            "max_abs_error": 2,
+            "repeat_ms": [
+              1.185990453,
+              1.163585067,
+              1.192084193,
+              1.194208026,
+              1.190397859
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "shape": "16384x16384x16384",
+      "native_cutlass62": null,
+      "common": {
+        "gpu": "NVIDIA H100 PCIe",
+        "m": 16384,
+        "n": 16384,
+        "k": 16384,
+        "cusparselt_version": 801,
+        "cublas_version": 130101,
+        "input_dtype": "float16",
+        "output_dtype": "float16",
+        "accumulator": "float32",
+        "layout": "A_row_B_col_C_col",
+        "identical_inputs": true,
+        "reference_atol": 0.002,
+        "reference_rtol": 0.002,
+        "iterations": 30,
+        "repeats": 5,
+        "warmup": 20,
+        "dense_peak_tflops": 756,
+        "sparse_peak_effective_tflops": 1513,
+        "cusparselt_compression_ms": 9.952864,
+        "cusparselt_search_ms": 23095.76865,
+        "workspace_limit_bytes": 268435456,
+        "cusparselt_default_workspace_bytes": 33554879,
+        "cusparselt_search_workspace_bytes": 33554879,
+        "cublaslt_search_ms": 2566.028166,
+        "cublaslt_candidates_requested": 64,
+        "cublaslt_candidates_returned": 8,
+        "cublaslt_candidates_validated": 8,
+        "cublaslt_selected_index": 1,
+        "cublaslt_search_rounds": 3,
+        "cublaslt_search_iterations": 5,
+        "dense_candidates": [
+          {
+            "index": 0,
+            "algo_id": 66,
+            "tile_id": 209,
+            "stages_id": 35,
+            "split_k": 1,
+            "workspace_bytes": 4,
+            "search_ms": [
+              15.76584339,
+              16.98213196,
+              16.77619171
+            ]
+          },
+          {
+            "index": 1,
+            "algo_id": 66,
+            "tile_id": 23,
+            "stages_id": 35,
+            "split_k": 1,
+            "workspace_bytes": 4,
+            "search_ms": [
+              15.69048309,
+              17.34574699,
+              16.18987656
+            ]
+          },
+          {
+            "index": 2,
+            "algo_id": 66,
+            "tile_id": 24,
+            "stages_id": 35,
+            "split_k": 1,
+            "workspace_bytes": 4,
+            "search_ms": [
+              16.18087006,
+              17.58102417,
+              16.4477253
+            ]
+          },
+          {
+            "index": 3,
+            "algo_id": 66,
+            "tile_id": 248,
+            "stages_id": 35,
+            "split_k": 1,
+            "workspace_bytes": 4,
+            "search_ms": [
+              16.92531967,
+              17.01662064,
+              17.07214737
+            ]
+          },
+          {
+            "index": 4,
+            "algo_id": 66,
+            "tile_id": 32,
+            "stages_id": 35,
+            "split_k": 1,
+            "workspace_bytes": 4,
+            "search_ms": [
+              17.73451614,
+              16.36717415,
+              17.70969009
+            ]
+          },
+          {
+            "index": 5,
+            "algo_id": 66,
+            "tile_id": 31,
+            "stages_id": 35,
+            "split_k": 1,
+            "workspace_bytes": 4,
+            "search_ms": [
+              17.44572067,
+              16.79834938,
+              17.66892815
+            ]
+          },
+          {
+            "index": 6,
+            "algo_id": 66,
+            "tile_id": 201,
+            "stages_id": 35,
+            "split_k": 1,
+            "workspace_bytes": 4,
+            "search_ms": [
+              18.52033806,
+              16.44920349,
+              18.15413857
+            ]
+          },
+          {
+            "index": 7,
+            "algo_id": 66,
+            "tile_id": 197,
+            "stages_id": 35,
+            "split_k": 1,
+            "workspace_bytes": 4,
+            "search_ms": [
+              17.94188881,
+              16.69102859,
+              18.17531586
+            ]
+          }
+        ],
+        "results": [
+          {
+            "case": "cublas_dense",
+            "median_ms": 17.33326149,
+            "dense_equiv_tflops": 507.4690085,
+            "matched_peak_util_pct": 67.12553022,
+            "max_abs_error": 4,
+            "repeat_ms": [
+              17.23630524,
+              17.18034172,
+              17.35981178,
+              17.39936447,
+              17.33326149
+            ]
+          },
+          {
+            "case": "cublaslt_heuristic",
+            "median_ms": 16.7633419,
+            "dense_equiv_tflops": 524.7219243,
+            "matched_peak_util_pct": 69.40766195,
+            "max_abs_error": 4,
+            "repeat_ms": [
+              16.91328049,
+              17.53975868,
+              16.68505287,
+              16.74059677,
+              16.7633419
+            ]
+          },
+          {
+            "case": "cublaslt_search",
+            "median_ms": 16.99778175,
+            "dense_equiv_tflops": 517.4847606,
+            "matched_peak_util_pct": 68.45036516,
+            "max_abs_error": 4,
+            "repeat_ms": [
+              16.99778175,
+              16.5181179,
+              16.5245533,
+              17.18958282,
+              17.18344688
+            ]
+          },
+          {
+            "case": "cutlass62_dense_fp16_output",
+            "median_ms": 42.57175446,
+            "dense_equiv_tflops": 206.6180531,
+            "matched_peak_util_pct": 27.3304303,
+            "max_abs_error": 4,
+            "repeat_ms": [
+              42.48365402,
+              42.57175446,
+              42.45936203,
+              42.61265945,
+              42.61827087
+            ]
+          },
+          {
+            "case": "cutlass62_sparse_fp16_output",
+            "median_ms": 37.58718491,
+            "dense_equiv_tflops": 234.018404,
+            "matched_peak_util_pct": 15.46717806,
+            "max_abs_error": 4,
+            "repeat_ms": [
+              37.61463547,
+              37.58718491,
+              37.66377258,
+              37.51964951,
+              37.50544357
+            ]
+          },
+          {
+            "case": "cusparselt_default",
+            "median_ms": 26.00008965,
+            "dense_equiv_tflops": 338.3101036,
+            "matched_peak_util_pct": 22.36021835,
+            "max_abs_error": 4,
+            "repeat_ms": [
+              26.11878014,
+              26.03217125,
+              26.00008965,
+              25.96515274,
+              25.92943764
+            ]
+          },
+          {
+            "case": "cusparselt_search",
+            "median_ms": 11.11973286,
+            "dense_equiv_tflops": 791.0345631,
+            "matched_peak_util_pct": 52.28252235,
+            "max_abs_error": 4,
+            "repeat_ms": [
+              11.18332863,
+              11.11294556,
+              10.94559193,
+              11.11973286,
+              11.18940163
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "shape": "5120x4096x16384",
+      "native_cutlass62": null,
+      "common": {
+        "gpu": "NVIDIA H100 PCIe",
+        "m": 5120,
+        "n": 4096,
+        "k": 16384,
+        "cusparselt_version": 801,
+        "cublas_version": 130101,
+        "input_dtype": "float16",
+        "output_dtype": "float16",
+        "accumulator": "float32",
+        "layout": "A_row_B_col_C_col",
+        "identical_inputs": true,
+        "reference_atol": 0.002,
+        "reference_rtol": 0.002,
+        "iterations": 30,
+        "repeats": 5,
+        "warmup": 20,
+        "dense_peak_tflops": 756,
+        "sparse_peak_effective_tflops": 1513,
+        "cusparselt_compression_ms": 3.221479,
+        "cusparselt_search_ms": 1668.242639,
+        "workspace_limit_bytes": 268435456,
+        "cusparselt_default_workspace_bytes": 17302207,
+        "cusparselt_search_workspace_bytes": 10486207,
+        "cublaslt_search_ms": 269.209749,
+        "cublaslt_candidates_requested": 64,
+        "cublaslt_candidates_returned": 8,
+        "cublaslt_candidates_validated": 8,
+        "cublaslt_selected_index": 5,
+        "cublaslt_search_rounds": 3,
+        "cublaslt_search_iterations": 5,
+        "dense_candidates": [
+          {
+            "index": 0,
+            "algo_id": 66,
+            "tile_id": 23,
+            "stages_id": 35,
+            "split_k": 1,
+            "workspace_bytes": 4,
+            "search_ms": [
+              1.103686452,
+              1.378175974,
+              1.36943996
+            ]
+          },
+          {
+            "index": 1,
+            "algo_id": 66,
+            "tile_id": 24,
+            "stages_id": 35,
+            "split_k": 1,
+            "workspace_bytes": 4,
+            "search_ms": [
+              1.080364823,
+              1.338201642,
+              1.368198395
+            ]
+          },
+          {
+            "index": 2,
+            "algo_id": 66,
+            "tile_id": 248,
+            "stages_id": 35,
+            "split_k": 1,
+            "workspace_bytes": 4,
+            "search_ms": [
+              1.135238409,
+              1.329439998,
+              1.446483254
+            ]
+          },
+          {
+            "index": 3,
+            "algo_id": 66,
+            "tile_id": 31,
+            "stages_id": 35,
+            "split_k": 1,
+            "workspace_bytes": 4,
+            "search_ms": [
+              1.127084851,
+              1.326835155,
+              1.397152066
+            ]
+          },
+          {
+            "index": 4,
+            "algo_id": 66,
+            "tile_id": 32,
+            "stages_id": 35,
+            "split_k": 1,
+            "workspace_bytes": 4,
+            "search_ms": [
+              1.24817276,
+              1.401721597,
+              1.40082562
+            ]
+          },
+          {
+            "index": 5,
+            "algo_id": 66,
+            "tile_id": 197,
+            "stages_id": 35,
+            "split_k": 1,
+            "workspace_bytes": 4,
+            "search_ms": [
+              1.217990398,
+              1.347827196,
+              1.324358344
+            ]
+          },
+          {
+            "index": 6,
+            "algo_id": 66,
+            "tile_id": 495,
+            "stages_id": 35,
+            "split_k": 1,
+            "workspace_bytes": 4,
+            "search_ms": [
+              1.309836745,
+              1.417868853,
+              1.398502469
+            ]
+          },
+          {
+            "index": 7,
+            "algo_id": 66,
+            "tile_id": 201,
+            "stages_id": 35,
+            "split_k": 1,
+            "workspace_bytes": 4,
+            "search_ms": [
+              1.332185507,
+              1.405779123,
+              1.385414362
+            ]
+          }
+        ],
+        "results": [
+          {
+            "case": "cublas_dense",
+            "median_ms": 1.304155707,
+            "dense_equiv_tflops": 526.9269333,
+            "matched_peak_util_pct": 69.6993298,
+            "max_abs_error": 4,
+            "repeat_ms": [
+              1.264888525,
+              1.304155707,
+              1.266551495,
+              1.317897558,
+              1.387992501
+            ]
+          },
+          {
+            "case": "cublaslt_heuristic",
+            "median_ms": 1.365991473,
+            "dense_equiv_tflops": 503.0739802,
+            "matched_peak_util_pct": 66.54417728,
+            "max_abs_error": 4,
+            "repeat_ms": [
+              1.360485315,
+              1.334198356,
+              1.365991473,
+              1.376299739,
+              1.448294401
+            ]
+          },
+          {
+            "case": "cublaslt_search",
+            "median_ms": 1.355524302,
+            "dense_equiv_tflops": 506.9586481,
+            "matched_peak_util_pct": 67.05802223,
+            "max_abs_error": 4,
+            "repeat_ms": [
+              1.330439448,
+              1.355524302,
+              1.373471975,
+              1.346343517,
+              1.356236815
+            ]
+          },
+          {
+            "case": "cutlass62_dense_fp16_output",
+            "median_ms": 1.999690652,
+            "dense_equiv_tflops": 343.6505375,
+            "matched_peak_util_pct": 45.4564203,
+            "max_abs_error": 4,
+            "repeat_ms": [
+              1.97004807,
+              2.081955194,
+              2.023557186,
+              1.963945627,
+              1.999690652
+            ]
+          },
+          {
+            "case": "cutlass62_sparse_fp16_output",
+            "median_ms": 1.544706106,
+            "dense_equiv_tflops": 444.8708817,
+            "matched_peak_util_pct": 29.40323078,
+            "max_abs_error": 4,
+            "repeat_ms": [
+              1.50649488,
+              1.593631029,
+              1.542805314,
+              1.544706106,
+              1.5576545
+            ]
+          },
+          {
+            "case": "cusparselt_default",
+            "median_ms": 2.403430462,
+            "dense_equiv_tflops": 285.9224672,
+            "matched_peak_util_pct": 18.89771759,
+            "max_abs_error": 4,
+            "repeat_ms": [
+              2.365510225,
+              2.488349915,
+              2.402896166,
+              2.403430462,
+              2.445633173
+            ]
+          },
+          {
+            "case": "cusparselt_search",
+            "median_ms": 0.7469972968,
+            "dense_equiv_tflops": 919.9427766,
+            "matched_peak_util_pct": 60.8025629,
+            "max_abs_error": 4,
+            "repeat_ms": [
+              0.7399402857,
+              0.7406047583,
+              0.7469972968,
+              0.7540576458,
+              0.7572320104
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

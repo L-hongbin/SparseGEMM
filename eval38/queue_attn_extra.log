@@ -1,0 +1,13 @@
+Sat Dec 19 05:39:29 2026 GPU 2 nvfp4_tritonm_xhigh_extra attempt 1
+Sat Dec 19 05:39:29 2026 nvfp4_tritonm_xhigh_extra loading 716586
+Sat Dec 19 05:39:29 2026 GPU 3 nvfp4_fa4_sparse_xhigh_extra attempt 1
+Sat Dec 19 05:39:29 2026 nvfp4_fa4_sparse_xhigh_extra loading 716587
+Sat Dec 19 05:39:29 2026 GPU 1 fp8_fa4_sparse_xhigh_extra attempt 1
+Sat Dec 19 05:39:29 2026 GPU 0 fp8_tritonm_xhigh_extra attempt 1
+Sat Dec 19 05:39:29 2026 fp8_fa4_sparse_xhigh_extra loading 716588
+Sat Dec 19 05:39:29 2026 fp8_tritonm_xhigh_extra loading 716589
+Sat Dec 19 08:51:35 2026 nvfp4_fa4_sparse_xhigh_extra generated
+Sat Dec 19 09:08:06 2026 fp8_fa4_sparse_xhigh_extra generated
+Sat Dec 19 09:24:29 2026 nvfp4_tritonm_xhigh_extra generated
+Sat Dec 19 09:57:14 2026 fp8_tritonm_xhigh_extra generated
+Sat Dec 19 09:57:14 2026 All four generations complete

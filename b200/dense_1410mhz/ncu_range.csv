@@ -1,0 +1,16 @@
+precision,calls,metric,unit,value
+bf16,32,gpu__time_duration.sum,ns,170630784
+bf16,32,sm__cycles_elapsed.avg.per_second,hz,1406161209.03
+bf16,32,sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed,%,96.76
+bf16,32,sm__throughput.avg.pct_of_peak_sustained_elapsed,%,97.14
+bf16,32,dram__throughput.avg.pct_of_peak_sustained_elapsed,%,18.69
+fp8,32,gpu__time_duration.sum,ns,10908736
+fp8,32,sm__cycles_elapsed.avg.per_second,hz,1392651874.16
+fp8,32,sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed,%,95.51
+fp8,32,sm__throughput.avg.pct_of_peak_sustained_elapsed,%,95.63
+fp8,32,dram__throughput.avg.pct_of_peak_sustained_elapsed,%,14.81
+fp4,32,gpu__time_duration.sum,ns,6095968
+fp4,32,sm__cycles_elapsed.avg.per_second,hz,1375256219.42
+fp4,32,sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed,%,86.54
+fp4,32,sm__throughput.avg.pct_of_peak_sustained_elapsed,%,88.40
+fp4,32,dram__throughput.avg.pct_of_peak_sustained_elapsed,%,15.51

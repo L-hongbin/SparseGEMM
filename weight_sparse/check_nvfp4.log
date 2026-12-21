@@ -1,0 +1,15 @@
+Sat Dec 19 13:26:12 2026 192 1618 Counter({2: 2139068971, 1: 23937, 0: 2132})
+nvfp4 0 1 ('gate', 'up') 3.375414598849602e-05
+nvfp4 0 64 ('gate', 'up') 5.541713107959367e-05
+nvfp4 0 257 ('gate', 'up') 5.15251413162332e-05
+nvfp4 0 1 ('down',) 0.0
+nvfp4 0 64 ('down',) 4.2090756323887035e-05
+nvfp4 0 257 ('down',) 8.048536983551458e-05
+Sat Dec 19 13:26:23 2026 verified 8
+Sat Dec 19 13:26:24 2026 verified 16
+Sat Dec 19 13:26:24 2026 verified 24
+Sat Dec 19 13:26:25 2026 verified 32
+Sat Dec 19 13:26:26 2026 verified 40
+Sat Dec 19 13:26:27 2026 verified 48
+Sat Dec 19 13:26:28 2026 verified 56
+Sat Dec 19 13:26:28 2026 verified 64

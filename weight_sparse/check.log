@@ -1,0 +1,5 @@
+verified 192 changed, 1007 unchanged, groups by nnz Counter({2: 4278190080, 0: 0, 1: 0})
+USDT:2026-12-19 09:47:01 1008866:1008866 SyncActivityProfilerHandler.cpp:52] profiler_start
+USDT:2026-12-19 09:47:01 1008866:1008866 SyncActivityProfilerHandler.cpp:59] profiler_stop
+cslt calls 6 GPU kernels [('void at::native::vectorized_elementwise_kernel<8, at::native::FillFunctor<c10::BFloat16>, std::array<char', 4), ('Memcpy DtoD (Device -> Device)', 4), ('cutlass3x_sm100_sptensorop_s256x64x32spgemm_bf16_bf16_f32_bf16_bf16_256x64x64_0_tnn_align16_2sm_bias_bf16', 6), ('void at::native::vectorized_elementwise_kernel<8, at::native::(anonymous namespace)::silu_kernel(at::Tens', 1), ('void at::native::vectorized_elementwise_kernel<8, at::native::BinaryFunctor<c10::BFloat16, c10::BFloat16,', 1), ('void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::(anonymous nam', 2), ('void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<', 2)]
+max relative L2 0.0003210276481695473

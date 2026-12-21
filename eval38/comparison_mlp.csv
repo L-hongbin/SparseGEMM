@@ -1,0 +1,16 @@
+model,task,metric,dense_mlp_pct,sparse_mlp_pct,delta_pp,generated,total,limit_hits,mean_completion_tokens
+bf16_mlp_xhigh,ifbench,strict,80.667,82.333,1.666,300,300,3,10555
+bf16_mlp_xhigh,ifbench,loose,84.667,85.0,0.333,300,300,3,10555
+bf16_mlp_xhigh,gpqa,accuracy,88.384,85.354,-3.03,198,198,17,17910
+bf16_mlp_xhigh,realworldqa,accuracy,83.268,83.529,0.261,765,765,0,1344
+bf16_mlp_xhigh,erqa,accuracy,65.25,66.75,1.5,400,400,0,5347
+fp8_mlp_xhigh,ifbench,strict,79.333,81.667,2.334,300,300,4,11192
+fp8_mlp_xhigh,ifbench,loose,82.667,83.667,1.0,300,300,4,11192
+fp8_mlp_xhigh,gpqa,accuracy,88.384,84.343,-4.041,198,198,18,18822
+fp8_mlp_xhigh,realworldqa,accuracy,83.399,83.66,0.261,765,765,0,1215
+fp8_mlp_xhigh,erqa,accuracy,64.0,65.25,1.25,400,400,0,5462
+nvfp4_mlp_xhigh,ifbench,strict,80.0,77.333,-2.667,300,300,9,13481
+nvfp4_mlp_xhigh,ifbench,loose,83.333,80.667,-2.666,300,300,9,13481
+nvfp4_mlp_xhigh,gpqa,accuracy,86.364,79.798,-6.566,198,198,30,24835
+nvfp4_mlp_xhigh,realworldqa,accuracy,82.876,82.484,-0.392,765,765,0,1994
+nvfp4_mlp_xhigh,erqa,accuracy,64.25,64.0,-0.25,400,400,0,7438

@@ -1,0 +1,5 @@
+batch,input,output,tritonm_ttft_ms,fa4_sparse_ttft_ms,tritonm_tpot_ms,fa4_sparse_tpot_ms,tritonm_elapsed_ms,fa4_sparse_elapsed_ms,tritonm_output_tps,fa4_sparse_output_tps,fa4_vs_tritonm_tps_percent
+1,1024,64,56.156,57.052,7.167,7.278,507.655,515.404,126.07,124.174,-1.5
+1,4096,64,150.406,135.837,7.601,7.916,629.121,633.375,101.729,101.046,-0.67
+8,1024,64,264.49,256.633,8.346,8.3,789.99,779.63,648.109,656.722,1.33
+8,4096,64,971.702,880.251,11.472,11.218,1695.613,1587.038,301.956,322.614,6.84

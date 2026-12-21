@@ -1,0 +1,18 @@
+Using FP8 KV cache but no scaling factors provided. Defaulting to scaling factors of 1.0.
+KV Cache is allocated. dtype: torch.float8_e4m3fn, #tokens: 1180567, K size: 18.01 GB, V size: 18.01 GB
+tritonm sparse decode torch.Size([8, 24, 256]) torch.float8_e4m3fn page 1 scales 1.0 1.0
+tritonm sparse prefill torch.Size([122, 24, 256]) torch.float8_e4m3fn
+Prefill batch, #new-seq: 1, #new-token: 122, #cached-token: 0, full token usage: 0.00, mamba usage: 0.02, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda grap
+POST /v1/chat/completions HTTP/1.1" 200 OK
+Prefill batch, #new-seq: 1, #new-token: 25, #cached-token: 0, full token usage: 0.00, mamba usage: 0.01, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph
+POST /v1/chat/completions HTTP/1.1" 200 OK
+Prefill batch, #new-seq: 1, #new-token: 31, #cached-token: 0, full token usage: 0.00, mamba usage: 0.01, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph
+POST /v1/chat/completions HTTP/1.1" 200 OK
+Prefill batch, #new-seq: 1, #new-token: 2573, #cached-token: 0, full token usage: 0.00, mamba usage: 0.02, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda gra
+POST /v1/chat/completions HTTP/1.1" 200 OK
+Prefill batch, #new-seq: 1, #new-token: 2572, #cached-token: 0, full token usage: 0.01, mamba usage: 0.06, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda gra
+Prefill batch, #new-seq: 3, #new-token: 7721, #cached-token: 0, full token usage: 0.00, mamba usage: 0.06, #running-req: 1, #queue-req: 0, #pending-token: 0, cuda gra
+POST /v1/chat/completions HTTP/1.1" 200 OK
+POST /v1/chat/completions HTTP/1.1" 200 OK
+POST /v1/chat/completions HTTP/1.1" 200 OK
+POST /v1/chat/completions HTTP/1.1" 200 OK

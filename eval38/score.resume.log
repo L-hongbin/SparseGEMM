@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/fsx/lihongbin/sparse_gemm/eval38/score.py", line 200, in <module>
+    
+  File "/fsx/lihongbin/sparse_gemm/eval38/score.py", line 152, in score
+    r"^\x60{3}(?:markdown|md)?\s*\n|\n\x60{3}$", "", d["answer"]
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['bash', 'omni.sh', 'nvfp4_mlp_xhigh_extra']' returned non-zero exit status 2.
+Fri Dec 18 02:22:20 PM UTC 2026
+Finished score Fri Dec 18 09:46:07 PM UTC 2026

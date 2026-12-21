@@ -1,0 +1,164 @@
+{
+  "bf16": {
+    "ifbench": {
+      "generated": 300,
+      "total": 300,
+      "length": 0,
+      "mean_tokens": 5661,
+      "graded": 300,
+      "correct": 188,
+      "score": 62.667
+    },
+    "gpqa": {
+      "generated": 198,
+      "total": 198,
+      "length": 0,
+      "mean_tokens": 5226,
+      "graded": 198,
+      "correct": 156,
+      "score": 78.788
+    },
+    "realworldqa": {
+      "generated": 765,
+      "total": 765,
+      "length": 0,
+      "mean_tokens": 248,
+      "graded": 765,
+      "correct": 626,
+      "score": 81.83
+    },
+    "erqa": {
+      "generated": 400,
+      "total": 400,
+      "length": 0,
+      "mean_tokens": 812,
+      "graded": 400,
+      "correct": 245,
+      "score": 61.25
+    },
+    "lcb": {
+      "generated": 1055,
+      "total": 1055,
+      "length": 4,
+      "mean_tokens": 15687,
+      "graded": 1055,
+      "correct": 951,
+      "score": 90.142
+    },
+    "omni": {
+      "generated": 1355,
+      "total": 1355,
+      "length": 0,
+      "mean_tokens": 1664,
+      "score": 91.259
+    }
+  },
+  "fp8": {
+    "ifbench": {
+      "generated": 300,
+      "total": 300,
+      "length": 0,
+      "mean_tokens": 5758,
+      "graded": 300,
+      "correct": 190,
+      "score": 63.333
+    },
+    "gpqa": {
+      "generated": 198,
+      "total": 198,
+      "length": 0,
+      "mean_tokens": 5794,
+      "graded": 198,
+      "correct": 163,
+      "score": 82.323
+    },
+    "realworldqa": {
+      "generated": 765,
+      "total": 765,
+      "length": 0,
+      "mean_tokens": 213,
+      "graded": 765,
+      "correct": 623,
+      "score": 81.438
+    },
+    "erqa": {
+      "generated": 400,
+      "total": 400,
+      "length": 0,
+      "mean_tokens": 877,
+      "graded": 400,
+      "correct": 253,
+      "score": 63.25
+    },
+    "lcb": {
+      "generated": 1055,
+      "total": 1055,
+      "length": 6,
+      "mean_tokens": 16216,
+      "graded": 1055,
+      "correct": 950,
+      "score": 90.047
+    },
+    "omni": {
+      "generated": 1355,
+      "total": 1355,
+      "length": 0,
+      "mean_tokens": 1659,
+      "score": 91.148
+    }
+  },
+  "nvfp4": {
+    "ifbench": {
+      "generated": 300,
+      "total": 300,
+      "length": 0,
+      "mean_tokens": 5291,
+      "graded": 300,
+      "correct": 193,
+      "score": 64.333
+    },
+    "gpqa": {
+      "generated": 198,
+      "total": 198,
+      "length": 0,
+      "mean_tokens": 4772,
+      "graded": 198,
+      "correct": 159,
+      "score": 80.303
+    },
+    "realworldqa": {
+      "generated": 765,
+      "total": 765,
+      "length": 0,
+      "mean_tokens": 220,
+      "graded": 765,
+      "correct": 619,
+      "score": 80.915
+    },
+    "erqa": {
+      "generated": 400,
+      "total": 400,
+      "length": 0,
+      "mean_tokens": 860,
+      "graded": 400,
+      "correct": 246,
+      "score": 61.5
+    },
+    "lcb": {
+      "generated": 1055,
+      "total": 1055,
+      "length": 7,
+      "mean_tokens": 14426,
+      "graded": 1055,
+      "correct": 932,
+      "score": 88.341
+    },
+    "omni": {
+      "generated": 1355,
+      "total": 1355,
+      "length": 0,
+      "mean_tokens": 1763,
+      "score": 90.883
+    }
+  }
+}

@@ -1,0 +1,23 @@
+# Python and local tool state
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Local runtime state
+*.pid
+*.lock
+*.tmp
+*.swp
+
+# Large generated evaluation artifacts
+eval38/grades/
+eval38/results/
+eval38/trace_*/
+weight_sparse/trace_*/
+
+# Local compiler and profiler output
+*.so
+*.o
+*.ptx
+*.cubin

@@ -1,0 +1,76 @@
+{
+  "weights": "fp8",
+  "variant": "fa4_sparse",
+  "reasoning_effort": "xhigh",
+  "batch": 64,
+  "prompt_tokens": 9006,
+  "length": 2048,
+  "rounds": [
+    {
+      "seconds": 25.681000979006058,
+      "tokens": 131072,
+      "tps": 5103.850901573111
+    },
+    {
+      "seconds": 25.764215240007616,
+      "tokens": 131072,
+      "tps": 5087.366286106266
+    },
+    {
+      "seconds": 25.821304446988506,
+      "tokens": 131072,
+      "tps": 5076.11845362393
+    }
+  ],
+  "env": {
+    "CUDA_VISIBLE_DEVICES": "5",
+    "SGLANG_JIT_DEEPGEMM_PRECOMPILE": "0",
+    "Q38_REQUIRE_SPARSE_FP8": "1",
+    "TRITONM_IMPL": "native",
+    "TRITONM_TUNE_DECODE": "1",
+    "FA4_SPARSE_SPLIT_KV": "auto",
+    "Q38_FA4_LOOKAHEAD": "1",
+    "Q38_BALANCED_DECODE": "1"
+  },
+  "cmd": [
+    "/opt/sglang/bin/python",
+    "-m",
+    "fa4_sparse.launch",
+    "--model-path",
+    "/fsx/lihongbin/model/Qwen3.8-27B-FP8",
+    "--chat-template",
+    "/fsx/lihongbin/model/Qwen3.8-27B/chat_template.jinja",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "31205",
+    "--served-model-name",
+    "q38",
+    "--attention-backend",
+    "fa4",
+    "--max-running-requests",
+    "64",
+    "--cuda-graph-max-bs",
+    "64",
+    "--mem-fraction-static",
+    "0.86",
+    "--page-size",
+    "128",
+    "--kv-cache-dtype",
+    "fp8_e4m3",
+    "--disable-radix-cache",
+    "--max-mamba-cache-size",
+    "80",
+    "--max-total-tokens",
+    "327680",
+    "--context-length",
+    "40960",
+    "--cuda-graph-bs",
+    "1",
+    "32",
+    "64",
+    "--disable-piecewise-cuda-graph"
+  ],
+  "log": "fp8_fa4_sparse.1797659619666577477.log",
+  "tps": 5087.366286106266
+}

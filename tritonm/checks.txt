@@ -1,0 +1,20 @@
+tritonm sparse decode torch.Size([10, 24, 256]) torch.float8_e4m3fn page 64 scales 0.75 1.25
+1 1 True 0.0
+2 1 True 0.001153
+3 1 True 0.001182
+4 1 True 0.001122
+31 2 True 0.001649
+32 2 True 0.001756
+33 2 True 0.001672
+63 3 True 0.001596
+64 4 True 0.001719
+65 1 True 0.001604
+17 2 False 0.021486
+67 3 False 0.021546
+129 1 False 0.022425
+511 4 False 0.024132
+4097 7 False 0.025347
+65535 8 False 0.026157
+4 mma.sp.sync.aligned.m16n8k64.row.col.f32.e4m3.e4m3.f32 {%r407,%r408,%r409,%r410}, {%r420,%r421,%r422,%r423}, {%r411,%r412,%r413,%r414}, {%r61,%r61,%r61,%r61}, %r415, 0;
+8 /*43a0*/                   HMMA.SP.16832.F32 R76, R68, R76, RZ, R95, 0x0 ;                      /* 0x00005f4c444c723c */
+registers 212 spills 0

@@ -1,0 +1,5 @@
+batch,input,output,fa4_sparse_ttft_ms,optimized_ttft_ms,fa4_sparse_tpot_ms,optimized_tpot_ms,fa4_sparse_elapsed_ms,optimized_elapsed_ms,fa4_sparse_output_tps,optimized_output_tps,optimized_vs_fa4_sparse_tps_percent
+1,1024,64,57.052,56.043,7.278,7.073,515.404,501.619,124.174,127.587,2.75
+1,4096,64,135.837,139.459,7.916,7.362,633.375,602.986,101.046,106.138,5.04
+8,1024,64,256.633,260.185,8.3,8.192,779.63,775.923,656.722,659.859,0.48
+8,4096,64,880.251,902.308,11.218,10.79,1587.038,1582.184,322.614,323.603,0.31

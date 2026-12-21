@@ -1,0 +1,25 @@
+cutlass___call____fa4_FlashAttentionForwardSm100_False_False_True_TrueFlashAttentionForwardSm100_object_at__Tensorgmemoi64i64i641_Tensorgmemoi64i64i641_Tensorgmemoi64i64i641_Tensor.sm_100a.cubin
+UR61
+0x8210494
+sparse_bit=1
+/*1a40*/                   UTCHMMA tmem[UR22], gdesc[UR4], tmem[UR25], tmem[UR60], idesc[UR61], UP0
+cutlass___call____fa4_FlashAttentionForwardSm100_False_True_True_TrueFlashAttentionForwardSm100_object_at__Tensorgmemoi64i64i641_Tensorgmemoi64i64i641_Tensorgmemoi64i64i641_Tensorg.sm_100a.cubin
+UR35
+0x8110494
+sparse_bit=1
+/*1940*/                   UTCQMMA tmem[UR11], gdesc[UR42], tmem[UR12], tmem[UR34], idesc[UR35], UP0
+cutlass___call____fa4_FlashAttentionForwardSm100_True_True_True_TrueFlashAttentionForwardSm100_object_at__Tensorgmemoi64i64i641_Tensorgmemoi64i64i641_Tensorgmemoi64i64i641_Tensorgm.sm_100a.cubin
+UR35
+0x8410494
+sparse_bit=1
+/*1a00*/                   UTCQMMA tmem[UR16], gdesc[UR20], tmem[UR17], tmem[UR34], idesc[UR35], UP0
+cutlass___call____fa4_FlashAttentionForwardSm100_False_False_True_TrueFlashAttentionForwardSm100_object_at__Tensorgmemoi64i64i641_Tensorgmemoi64i64i641_Tensorgmemoi64i64i641_Tensor.sm_100a.cubin
+UR45
+0x8110494
+sparse_bit=1
+/*1810*/                   UTCHMMA tmem[UR13], gdesc[UR56], tmem[UR14], tmem[UR44], idesc[UR45], UP0
+cutlass___call____fa4_FlashAttentionForwardSm100_True_False_True_TrueFlashAttentionForwardSm100_object_at__Tensorgmemoi64i64i641_Tensorgmemoi64i64i641_Tensorgmemoi64i64i641_Tensorg.sm_100a.cubin
+UR5
+0x8410494
+sparse_bit=1
+/*1a60*/                   UTCHMMA tmem[UR8], gdesc[UR12], tmem[UR7], tmem[UR4], idesc[UR5], UP0

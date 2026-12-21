@@ -1,0 +1,110 @@
+{
+  "fp8_attn8": {
+    "ifbench": {
+      "generated": 300,
+      "total": 300,
+      "length": 0,
+      "mean_tokens": 5702,
+      "graded": 300,
+      "correct": 191,
+      "score": 63.667
+    },
+    "gpqa": {
+      "generated": 198,
+      "total": 198,
+      "length": 0,
+      "mean_tokens": 4727,
+      "graded": 198,
+      "correct": 165,
+      "score": 83.333
+    },
+    "realworldqa": {
+      "generated": 765,
+      "total": 765,
+      "length": 0,
+      "mean_tokens": 215,
+      "graded": 765,
+      "correct": 630,
+      "score": 82.353
+    },
+    "erqa": {
+      "generated": 400,
+      "total": 400,
+      "length": 0,
+      "mean_tokens": 826,
+      "graded": 400,
+      "correct": 249,
+      "score": 62.25
+    },
+    "lcb": {
+      "generated": 1055,
+      "total": 1055,
+      "length": 8,
+      "mean_tokens": 16323,
+      "graded": 1055,
+      "correct": 949,
+      "score": 89.953
+    },
+    "omni": {
+      "generated": 1355,
+      "total": 1355,
+      "length": 0,
+      "mean_tokens": 1630,
+      "score": 91.278
+    }
+  },
+  "nvfp4_attn8": {
+    "ifbench": {
+      "generated": 300,
+      "total": 300,
+      "length": 0,
+      "mean_tokens": 5330,
+      "graded": 300,
+      "correct": 201,
+      "score": 67.0
+    },
+    "gpqa": {
+      "generated": 198,
+      "total": 198,
+      "length": 0,
+      "mean_tokens": 5049,
+      "graded": 198,
+      "correct": 157,
+      "score": 79.293
+    },
+    "realworldqa": {
+      "generated": 765,
+      "total": 765,
+      "length": 0,
+      "mean_tokens": 222,
+      "graded": 765,
+      "correct": 621,
+      "score": 81.176
+    },
+    "erqa": {
+      "generated": 400,
+      "total": 400,
+      "length": 0,
+      "mean_tokens": 848,
+      "graded": 400,
+      "correct": 249,
+      "score": 62.25
+    },
+    "lcb": {
+      "generated": 1055,
+      "total": 1055,
+      "length": 7,
+      "mean_tokens": 13751,
+      "graded": 1055,
+      "correct": 919,
+      "score": 87.109
+    },
+    "omni": {
+      "generated": 1355,
+      "total": 1355,
+      "length": 0,
+      "mean_tokens": 1795,
+      "score": 91.269
+    }
+  }
+}

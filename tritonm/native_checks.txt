@@ -1,0 +1,35 @@
+1 1 True 0.0
+2 1 True 0.001153
+3 1 True 0.001182
+4 1 True 0.001122
+31 2 True 0.001649
+32 2 True 0.001756
+33 2 True 0.001672
+63 3 True 0.001596
+64 4 True 0.001719
+65 1 True 0.001604
+17 2 False 0.021486
+67 3 False 0.021546
+129 1 False 0.022425
+511 4 False 0.024132
+4097 7 False 0.025347
+65535 8 False 0.026157
+/*1960*/                   UTCQMMA gdesc[UR16], gdesc[UR4], tmem[UR22], tmem[UR10], idesc[UR11], !UPT ;  /* 0x00ff0a04100075ea */
+/*1970*/                   UTCQMMA gdesc[UR24], gdesc[UR28], tmem[UR22], tmem[UR10], idesc[UR11], UPT ;  /* 0x00ff0a1c180075ea */
+/*1980*/                   UTCQMMA gdesc[UR52], gdesc[UR40], tmem[UR22], tmem[UR10], idesc[UR11], UPT ;  /* 0x00ff0a28340075ea */
+/*1990*/                   UTCQMMA gdesc[UR50], gdesc[UR38], tmem[UR22], tmem[UR10], idesc[UR11], UPT ;  /* 0x00ff0a26320075ea */
+/*19a0*/                   UTCQMMA gdesc[UR48], gdesc[UR36], tmem[UR22], tmem[UR10], idesc[UR11], UPT ;  /* 0x00ff0a24300075ea */
+/*19b0*/                   UTCQMMA gdesc[UR46], gdesc[UR34], tmem[UR22], tmem[UR10], idesc[UR11], UPT ;  /* 0x00ff0a222e0075ea */
+/*19c0*/                   UTCQMMA gdesc[UR44], gdesc[UR32], tmem[UR22], tmem[UR10], idesc[UR11], UPT ;  /* 0x00ff0a202c0075ea */
+/*19d0*/                   UTCQMMA gdesc[UR42], gdesc[UR30], tmem[UR22], tmem[UR10], idesc[UR11], UPT ;  /* 0x00ff0a1e2a0075ea */
+/*3c30*/                   UMOV UR15, 0x8410014 ;                                                        /* 0x08410014000f7882 */
+/*3c40*/                   UTCQMMA tmem[UR55], gdesc[UR4], tmem[UR56], tmem[UR14], idesc[UR15], !UPT ;   /* 0x00ff0e04370079ea */
+1 @%p83 tcgen05.mma.sp.cta_group::1.kind::f8f6f4 [%r661], [%r662], %rd148, [meta_addr], sparse_desc, %p82;
+9 /*1960*/                   UTCQMMA gdesc[UR16], gdesc[UR4], tmem[UR22], tmem[UR10], idesc[UR11], !UPT ;  /* 0x00ff0a04100075ea */
+registers 224 spills 0
+Verified 6 position pairs x 4 KV heads x 16 groups, identity V, shuffled slots.
+1 0 0.0
+17 3 0.015765104442834854
+64 65 0.022127745673060417
+129 127 0.022253835573792458
+257 0 0.01805759035050869

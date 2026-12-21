@@ -1,0 +1,7 @@
+Sat Dec 19 10:37:03 2026 pruned_dense 1023872
+Sat Dec 19 10:38:20 2026 pruned_dense 6.633684526402289
+Sat Dec 19 10:38:20 2026 pruned_sparse 1025167
+Sat Dec 19 10:39:38 2026 pruned_sparse 6.630482380204044
+Sat Dec 19 10:39:38 2026 original_dense 1026457
+Sat Dec 19 10:40:55 2026 original_dense 5.907808344486668
+{'pruned_dense': {'nll': 1.892160385339607, 'ppl': 6.633684526402289}, 'pruned_sparse': {'nll': 1.8916775587462749, 'ppl': 6.630482380204044, 'mean_abs_logprob_difference_vs_pruned_dense': 0.02036115036760321}, 'original_dense': {'nll': 1.7762749241440738, 'ppl': 5.907808344486668, 'mean_abs_logprob_difference_vs_pruned_dense': 0.40783627383948695}, 'num_scored_tokens': 16376}

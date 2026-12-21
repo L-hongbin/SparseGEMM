@@ -1,0 +1,5 @@
+batch,input,output,tritonm_ttft_ms,optimized_ttft_ms,tritonm_tpot_ms,optimized_tpot_ms,tritonm_elapsed_ms,optimized_elapsed_ms,tritonm_output_tps,optimized_output_tps,optimized_vs_tritonm_tps_percent
+1,1024,64,56.156,56.043,7.167,7.073,507.655,501.619,126.07,127.587,1.2
+1,4096,64,150.406,139.459,7.601,7.362,629.121,602.986,101.729,106.138,4.33
+8,1024,64,264.49,260.185,8.346,8.192,789.99,775.923,648.109,659.859,1.81
+8,4096,64,971.702,902.308,11.472,10.79,1695.613,1582.184,301.956,323.603,7.17

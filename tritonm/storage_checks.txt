@@ -1,0 +1,6 @@
+tritonm sparse decode torch.Size([2, 24, 256]) torch.float8_e4m3fn page 1 scales 0.75 1.25
+tritonm sparse prefill torch.Size([33, 24, 256]) torch.float8_e4m3fn
+Unaligned decode and prefill agree exactly with aligned storage.
+Verified E4M3 saturation and non-unit scaling.
+Unaligned decode and prefill agree exactly with aligned storage.
+Unaligned new BF16 KV also matches.

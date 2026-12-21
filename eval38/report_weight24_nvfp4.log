@@ -1,0 +1,1756 @@
+Sat Dec 19 20:54:49 2026 98 of 4073 0 of 6
+Sat Dec 19 20:54:49 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4069/4073，已评分 5/6 项 FP8 0/4073，已评分 0/6 项 NVFP4 98/4073，已评分 0/6 项
+Sat Dec 19 20:56:19 2026 121 of 4073 0 of 6
+Sat Dec 19 20:56:19 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4069/4073，已评分 5/6 项 FP8 0/4073，已评分 0/6 项 NVFP4 121/4073，已评分 0/6 项
+Sat Dec 19 20:57:49 2026 128 of 4073 0 of 6
+Sat Dec 19 20:57:50 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4070/4073，已评分 5/6 项 FP8 0/4073，已评分 0/6 项 NVFP4 128/4073，已评分 0/6 项
+Sat Dec 19 20:59:20 2026 146 of 4073 0 of 6
+Sat Dec 19 20:59:20 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4070/4073，已评分 5/6 项 FP8 32/4073，已评分 0/6 项 NVFP4 146/4073，已评分 0/6 项
+Sat Dec 19 21:00:50 2026 161 of 4073 0 of 6
+Sat Dec 19 21:00:50 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4070/4073，已评分 5/6 项 FP8 115/4073，已评分 0/6 项 NVFP4 161/4073，已评分 0/6 项
+Sat Dec 19 21:02:20 2026 169 of 4073 0 of 6
+Sat Dec 19 21:02:20 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4070/4073，已评分 5/6 项 FP8 166/4073，已评分 0/6 项 NVFP4 169/4073，已评分 0/6 项
+Sat Dec 19 21:03:51 2026 183 of 4073 0 of 6
+Sat Dec 19 21:03:51 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4070/4073，已评分 5/6 项 FP8 207/4073，已评分 0/6 项 NVFP4 183/4073，已评分 0/6 项
+Sat Dec 19 21:05:21 2026 199 of 4073 0 of 6
+Sat Dec 19 21:05:21 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4070/4073，已评分 5/6 项 FP8 225/4073，已评分 0/6 项 NVFP4 199/4073，已评分 0/6 项
+Sat Dec 19 21:06:51 2026 210 of 4073 0 of 6
+Sat Dec 19 21:06:51 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4071/4073，已评分 5/6 项 FP8 245/4073，已评分 0/6 项 NVFP4 210/4073，已评分 0/6 项
+Sat Dec 19 21:08:21 2026 215 of 4073 0 of 6
+Sat Dec 19 21:08:22 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4072/4073，已评分 5/6 项 FP8 267/4073，已评分 0/6 项 NVFP4 215/4073，已评分 0/6 项
+Sat Dec 19 21:09:52 2026 218 of 4073 0 of 6
+Sat Dec 19 21:09:52 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4072/4073，已评分 5/6 项 FP8 287/4073，已评分 0/6 项 NVFP4 218/4073，已评分 0/6 项
+Sat Dec 19 21:11:22 2026 244 of 4073 0 of 6
+Sat Dec 19 21:11:22 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 5/6 项 FP8 376/4073，已评分 0/6 项 NVFP4 244/4073，已评分 0/6 项
+Sat Dec 19 21:12:52 2026 270 of 4073 0 of 6
+Sat Dec 19 21:12:53 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 447/4073，已评分 0/6 项 NVFP4 270/4073，已评分 0/6 项
+Sat Dec 19 21:14:23 2026 325 of 4073 0 of 6
+Sat Dec 19 21:14:23 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 500/4073，已评分 0/6 项 NVFP4 325/4073，已评分 0/6 项
+Sat Dec 19 21:15:53 2026 365 of 4073 0 of 6
+Sat Dec 19 21:15:53 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 533/4073，已评分 0/6 项 NVFP4 365/4073，已评分 0/6 项
+Sat Dec 19 21:17:23 2026 400 of 4073 0 of 6
+Sat Dec 19 21:17:24 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 554/4073，已评分 0/6 项 NVFP4 400/4073，已评分 0/6 项
+Sat Dec 19 21:18:54 2026 438 of 4073 0 of 6
+Sat Dec 19 21:18:54 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 583/4073，已评分 0/6 项 NVFP4 438/4073，已评分 0/6 项
+Sat Dec 19 21:20:24 2026 452 of 4073 0 of 6
+Sat Dec 19 21:20:24 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 615/4073，已评分 0/6 项 NVFP4 452/4073，已评分 0/6 项
+Sat Dec 19 21:21:54 2026 461 of 4073 0 of 6
+Sat Dec 19 21:21:55 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 631/4073，已评分 0/6 项 NVFP4 461/4073，已评分 0/6 项
+Sat Dec 19 21:23:25 2026 472 of 4073 0 of 6
+Sat Dec 19 21:23:25 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 653/4073，已评分 0/6 项 NVFP4 472/4073，已评分 0/6 项
+Sat Dec 19 21:24:55 2026 484 of 4073 0 of 6
+Sat Dec 19 21:24:55 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 685/4073，已评分 0/6 项 NVFP4 484/4073，已评分 0/6 项
+Sat Dec 19 21:26:25 2026 491 of 4073 0 of 6
+Sat Dec 19 21:26:25 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 710/4073，已评分 0/6 项 NVFP4 491/4073，已评分 0/6 项
+Sat Dec 19 21:27:56 2026 503 of 4073 0 of 6
+Sat Dec 19 21:27:56 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 750/4073，已评分 0/6 项 NVFP4 503/4073，已评分 0/6 项
+Sat Dec 19 21:29:26 2026 509 of 4073 0 of 6
+Sat Dec 19 21:29:26 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 791/4073，已评分 0/6 项 NVFP4 509/4073，已评分 0/6 项
+Sat Dec 19 21:30:56 2026 523 of 4073 0 of 6
+Sat Dec 19 21:30:56 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 802/4073，已评分 0/6 项 NVFP4 523/4073，已评分 0/6 项
+Sat Dec 19 21:32:26 2026 539 of 4073 0 of 6
+Sat Dec 19 21:32:27 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 811/4073，已评分 0/6 项 NVFP4 539/4073，已评分 0/6 项
+Sat Dec 19 21:33:57 2026 590 of 4073 0 of 6
+Sat Dec 19 21:33:57 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 829/4073，已评分 0/6 项 NVFP4 590/4073，已评分 0/6 项
+Sat Dec 19 21:35:27 2026 621 of 4073 0 of 6
+Sat Dec 19 21:35:27 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 853/4073，已评分 0/6 项 NVFP4 621/4073，已评分 0/6 项
+Sat Dec 19 21:36:57 2026 649 of 4073 0 of 6
+Sat Dec 19 21:36:58 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 885/4073，已评分 0/6 项 NVFP4 649/4073，已评分 0/6 项
+Sat Dec 19 21:38:28 2026 685 of 4073 0 of 6
+Sat Dec 19 21:38:28 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 904/4073，已评分 0/6 项 NVFP4 685/4073，已评分 0/6 项
+Sat Dec 19 21:39:58 2026 711 of 4073 0 of 6
+Sat Dec 19 21:39:58 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 930/4073，已评分 0/6 项 NVFP4 711/4073，已评分 0/6 项
+Sat Dec 19 21:41:28 2026 731 of 4073 0 of 6
+Sat Dec 19 21:41:28 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 934/4073，已评分 0/6 项 NVFP4 731/4073，已评分 0/6 项
+Sat Dec 19 21:42:59 2026 745 of 4073 0 of 6
+Sat Dec 19 21:42:59 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 944/4073，已评分 0/6 项 NVFP4 745/4073，已评分 0/6 项
+Sat Dec 19 21:44:29 2026 762 of 4073 0 of 6
+Sat Dec 19 21:44:29 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 953/4073，已评分 0/6 项 NVFP4 762/4073，已评分 0/6 项
+Sat Dec 19 21:45:59 2026 783 of 4073 0 of 6
+Sat Dec 19 21:45:59 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 966/4073，已评分 0/6 项 NVFP4 783/4073，已评分 0/6 项
+Sat Dec 19 21:47:29 2026 793 of 4073 0 of 6
+Sat Dec 19 21:47:30 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 977/4073，已评分 0/6 项 NVFP4 793/4073，已评分 0/6 项
+Sat Dec 19 21:49:00 2026 818 of 4073 0 of 6
+Sat Dec 19 21:49:00 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1000/4073，已评分 0/6 项 NVFP4 818/4073，已评分 0/6 项
+Sat Dec 19 21:50:30 2026 825 of 4073 0 of 6
+Sat Dec 19 21:50:30 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1017/4073，已评分 0/6 项 NVFP4 825/4073，已评分 0/6 项
+Sat Dec 19 21:52:00 2026 837 of 4073 0 of 6
+Sat Dec 19 21:52:01 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1022/4073，已评分 0/6 项 NVFP4 837/4073，已评分 0/6 项
+Sat Dec 19 21:53:31 2026 843 of 4073 0 of 6
+Sat Dec 19 21:53:31 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1031/4073，已评分 0/6 项 NVFP4 843/4073，已评分 0/6 项
+Sat Dec 19 21:55:01 2026 870 of 4073 0 of 6
+Sat Dec 19 21:55:01 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1069/4073，已评分 0/6 项 NVFP4 870/4073，已评分 0/6 项
+Sat Dec 19 21:56:31 2026 916 of 4073 0 of 6
+Sat Dec 19 21:56:32 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1097/4073，已评分 0/6 项 NVFP4 916/4073，已评分 0/6 项
+Sat Dec 19 21:58:02 2026 937 of 4073 0 of 6
+Sat Dec 19 21:58:02 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1133/4073，已评分 0/6 项 NVFP4 937/4073，已评分 0/6 项
+Sat Dec 19 21:59:32 2026 973 of 4073 0 of 6
+Sat Dec 19 21:59:32 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1173/4073，已评分 0/6 项 NVFP4 973/4073，已评分 0/6 项
+Sat Dec 19 22:01:02 2026 1002 of 4073 0 of 6
+Sat Dec 19 22:01:02 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1214/4073，已评分 0/6 项 NVFP4 1002/4073，已评分 0/6 项
+Sat Dec 19 22:02:33 2026 1022 of 4073 0 of 6
+Sat Dec 19 22:02:33 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1246/4073，已评分 0/6 项 NVFP4 1022/4073，已评分 0/6 项
+Sat Dec 19 22:04:03 2026 1044 of 4073 0 of 6
+Sat Dec 19 22:04:03 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1258/4073，已评分 0/6 项 NVFP4 1044/4073，已评分 0/6 项
+Sat Dec 19 22:05:33 2026 1063 of 4073 0 of 6
+Sat Dec 19 22:05:33 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1271/4073，已评分 0/6 项 NVFP4 1063/4073，已评分 0/6 项
+Sat Dec 19 22:07:03 2026 1078 of 4073 0 of 6
+Sat Dec 19 22:07:04 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1294/4073，已评分 0/6 项 NVFP4 1078/4073，已评分 0/6 项
+Sat Dec 19 22:08:34 2026 1099 of 4073 0 of 6
+Sat Dec 19 22:08:34 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1315/4073，已评分 0/6 项 NVFP4 1099/4073，已评分 0/6 项
+Sat Dec 19 22:10:04 2026 1127 of 4073 0 of 6
+Sat Dec 19 22:10:04 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1333/4073，已评分 0/6 项 NVFP4 1127/4073，已评分 0/6 项
+Sat Dec 19 22:11:34 2026 1148 of 4073 0 of 6
+Sat Dec 19 22:11:35 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1343/4073，已评分 0/6 项 NVFP4 1148/4073，已评分 0/6 项
+Sat Dec 19 22:13:05 2026 1164 of 4073 0 of 6
+Sat Dec 19 22:13:05 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1370/4073，已评分 0/6 项 NVFP4 1164/4073，已评分 0/6 项
+Sat Dec 19 22:14:35 2026 1175 of 4073 0 of 6
+Sat Dec 19 22:14:35 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1397/4073，已评分 0/6 项 NVFP4 1175/4073，已评分 0/6 项
+Sat Dec 19 22:16:05 2026 1180 of 4073 0 of 6
+Sat Dec 19 22:16:06 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1423/4073，已评分 0/6 项 NVFP4 1180/4073，已评分 0/6 项
+Sat Dec 19 22:17:36 2026 1201 of 4073 0 of 6
+Sat Dec 19 22:17:36 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1447/4073，已评分 0/6 项 NVFP4 1201/4073，已评分 0/6 项
+Sat Dec 19 22:19:06 2026 1220 of 4073 0 of 6
+Sat Dec 19 22:19:06 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1459/4073，已评分 0/6 项 NVFP4 1220/4073，已评分 0/6 项
+Sat Dec 19 22:20:36 2026 1259 of 4073 0 of 6
+Sat Dec 19 22:20:36 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1468/4073，已评分 0/6 项 NVFP4 1259/4073，已评分 0/6 项
+Sat Dec 19 22:22:07 2026 1282 of 4073 0 of 6
+Sat Dec 19 22:22:07 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1509/4073，已评分 0/6 项 NVFP4 1282/4073，已评分 0/6 项
+Sat Dec 19 22:23:37 2026 1315 of 4073 0 of 6
+Sat Dec 19 22:23:37 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1532/4073，已评分 0/6 项 NVFP4 1315/4073，已评分 0/6 项
+Sat Dec 19 22:25:07 2026 1355 of 4073 0 of 6
+Sat Dec 19 22:25:07 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1550/4073，已评分 0/6 项 NVFP4 1355/4073，已评分 0/6 项
+Sat Dec 19 22:26:37 2026 1386 of 4073 0 of 6
+Sat Dec 19 22:26:38 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1569/4073，已评分 0/6 项 NVFP4 1386/4073，已评分 0/6 项
+Sat Dec 19 22:28:08 2026 1406 of 4073 0 of 6
+Sat Dec 19 22:28:08 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1579/4073，已评分 0/6 项 NVFP4 1406/4073，已评分 0/6 项
+Sat Dec 19 22:29:38 2026 1426 of 4073 0 of 6
+Sat Dec 19 22:29:38 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1592/4073，已评分 0/6 项 NVFP4 1426/4073，已评分 0/6 项
+Sat Dec 19 22:31:08 2026 1453 of 4073 0 of 6
+Sat Dec 19 22:31:09 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1598/4073，已评分 0/6 项 NVFP4 1453/4073，已评分 0/6 项
+Sat Dec 19 22:32:39 2026 1471 of 4073 0 of 6
+Sat Dec 19 22:32:39 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1599/4073，已评分 0/6 项 NVFP4 1471/4073，已评分 0/6 项
+Sat Dec 19 22:34:09 2026 1497 of 4073 0 of 6
+Sat Dec 19 22:34:09 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1609/4073，已评分 0/6 项 NVFP4 1497/4073，已评分 0/6 项
+Sat Dec 19 22:35:39 2026 1513 of 4073 0 of 6
+Sat Dec 19 22:35:40 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1617/4073，已评分 0/6 项 NVFP4 1513/4073，已评分 0/6 项
+Sat Dec 19 22:37:10 2026 1529 of 4073 0 of 6
+Sat Dec 19 22:37:10 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1629/4073，已评分 0/6 项 NVFP4 1529/4073，已评分 0/6 项
+Sat Dec 19 22:38:40 2026 1552 of 4073 0 of 6
+Sat Dec 19 22:38:40 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1635/4073，已评分 0/6 项 NVFP4 1552/4073，已评分 0/6 项
+Sat Dec 19 22:40:10 2026 1556 of 4073 0 of 6
+Sat Dec 19 22:40:10 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1642/4073，已评分 0/6 项 NVFP4 1556/4073，已评分 0/6 项
+Sat Dec 19 22:41:41 2026 1567 of 4073 0 of 6
+Sat Dec 19 22:41:41 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1666/4073，已评分 0/6 项 NVFP4 1567/4073，已评分 0/6 项
+Sat Dec 19 22:43:11 2026 1583 of 4073 0 of 6
+Sat Dec 19 22:43:11 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1686/4073，已评分 0/6 项 NVFP4 1583/4073，已评分 0/6 项
+Sat Dec 19 22:44:41 2026 1643 of 4073 0 of 6
+Sat Dec 19 22:44:41 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1719/4073，已评分 0/6 项 NVFP4 1643/4073，已评分 0/6 项
+Sat Dec 19 22:46:11 2026 1675 of 4073 0 of 6
+Sat Dec 19 22:46:12 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1758/4073，已评分 0/6 项 NVFP4 1675/4073，已评分 0/6 项
+Sat Dec 19 22:47:42 2026 1695 of 4073 0 of 6
+Sat Dec 19 22:47:42 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1812/4073，已评分 0/6 项 NVFP4 1695/4073，已评分 0/6 项
+Sat Dec 19 22:49:12 2026 1719 of 4073 0 of 6
+Sat Dec 19 22:49:12 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1857/4073，已评分 0/6 项 NVFP4 1719/4073，已评分 0/6 项
+Sat Dec 19 22:50:42 2026 1745 of 4073 0 of 6
+Sat Dec 19 22:50:43 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1890/4073，已评分 0/6 项 NVFP4 1745/4073，已评分 0/6 项
+Sat Dec 19 22:52:13 2026 1766 of 4073 0 of 6
+Sat Dec 19 22:52:13 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1926/4073，已评分 0/6 项 NVFP4 1766/4073，已评分 0/6 项
+Sat Dec 19 22:53:43 2026 1797 of 4073 0 of 6
+Sat Dec 19 22:53:43 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1948/4073，已评分 0/6 项 NVFP4 1797/4073，已评分 0/6 项
+Sat Dec 19 22:55:13 2026 1825 of 4073 0 of 6
+Sat Dec 19 22:55:14 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 1985/4073，已评分 0/6 项 NVFP4 1825/4073，已评分 0/6 项
+Sat Dec 19 22:56:44 2026 1852 of 4073 0 of 6
+Sat Dec 19 22:56:44 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2011/4073，已评分 0/6 项 NVFP4 1852/4073，已评分 0/6 项
+Sat Dec 19 22:58:14 2026 1869 of 4073 0 of 6
+Sat Dec 19 22:58:14 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2025/4073，已评分 0/6 项 NVFP4 1869/4073，已评分 0/6 项
+Sat Dec 19 22:59:44 2026 1887 of 4073 0 of 6
+Sat Dec 19 22:59:45 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2037/4073，已评分 0/6 项 NVFP4 1887/4073，已评分 0/6 项
+Sat Dec 19 23:01:15 2026 1905 of 4073 0 of 6
+Sat Dec 19 23:01:15 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2048/4073，已评分 0/6 项 NVFP4 1905/4073，已评分 0/6 项
+Sat Dec 19 23:02:45 2026 1914 of 4073 0 of 6
+Sat Dec 19 23:02:45 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2055/4073，已评分 0/6 项 NVFP4 1914/4073，已评分 0/6 项
+Sat Dec 19 23:04:15 2026 1922 of 4073 0 of 6
+Sat Dec 19 23:04:16 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2073/4073，已评分 0/6 项 NVFP4 1922/4073，已评分 0/6 项
+Sat Dec 19 23:05:46 2026 1951 of 4073 0 of 6
+Sat Dec 19 23:05:46 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2087/4073，已评分 0/6 项 NVFP4 1951/4073，已评分 0/6 项
+Sat Dec 19 23:07:16 2026 1966 of 4073 0 of 6
+Sat Dec 19 23:07:16 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2097/4073，已评分 0/6 项 NVFP4 1966/4073，已评分 0/6 项
+Sat Dec 19 23:08:46 2026 2002 of 4073 0 of 6
+Sat Dec 19 23:08:47 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2113/4073，已评分 0/6 项 NVFP4 2002/4073，已评分 0/6 项
+Sat Dec 19 23:10:17 2026 2030 of 4073 0 of 6
+Sat Dec 19 23:10:17 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2129/4073，已评分 0/6 项 NVFP4 2030/4073，已评分 0/6 项
+Sat Dec 19 23:11:47 2026 2038 of 4073 0 of 6
+Sat Dec 19 23:11:47 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2142/4073，已评分 0/6 项 NVFP4 2038/4073，已评分 0/6 项
+Sat Dec 19 23:13:17 2026 2066 of 4073 0 of 6
+Sat Dec 19 23:13:18 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2153/4073，已评分 0/6 项 NVFP4 2066/4073，已评分 0/6 项
+Sat Dec 19 23:14:48 2026 2081 of 4073 0 of 6
+Sat Dec 19 23:14:48 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2177/4073，已评分 0/6 项 NVFP4 2081/4073，已评分 0/6 项
+Sat Dec 19 23:16:18 2026 2102 of 4073 0 of 6
+Sat Dec 19 23:16:18 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2204/4073，已评分 0/6 项 NVFP4 2102/4073，已评分 0/6 项
+Sat Dec 19 23:17:48 2026 2117 of 4073 0 of 6
+Sat Dec 19 23:17:49 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2222/4073，已评分 0/6 项 NVFP4 2117/4073，已评分 0/6 项
+Sat Dec 19 23:19:19 2026 2134 of 4073 0 of 6
+Sat Dec 19 23:19:19 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2224/4073，已评分 0/6 项 NVFP4 2134/4073，已评分 0/6 项
+Sat Dec 19 23:20:49 2026 2150 of 4073 0 of 6
+Sat Dec 19 23:20:49 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2242/4073，已评分 0/6 项 NVFP4 2150/4073，已评分 0/6 项
+Sat Dec 19 23:22:19 2026 2164 of 4073 0 of 6
+Sat Dec 19 23:22:20 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2244/4073，已评分 0/6 项 NVFP4 2164/4073，已评分 0/6 项
+Sat Dec 19 23:23:50 2026 2173 of 4073 0 of 6
+Sat Dec 19 23:23:50 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2255/4073，已评分 0/6 项 NVFP4 2173/4073，已评分 0/6 项
+Sat Dec 19 23:25:20 2026 2175 of 4073 0 of 6
+Sat Dec 19 23:25:20 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2260/4073，已评分 0/6 项 NVFP4 2175/4073，已评分 0/6 项
+Sat Dec 19 23:26:50 2026 2178 of 4073 0 of 6
+Sat Dec 19 23:26:51 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2278/4073，已评分 0/6 项 NVFP4 2178/4073，已评分 0/6 项
+Sat Dec 19 23:28:21 2026 2195 of 4073 0 of 6
+Sat Dec 19 23:28:21 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2307/4073，已评分 0/6 项 NVFP4 2195/4073，已评分 0/6 项
+Sat Dec 19 23:29:51 2026 2217 of 4073 0 of 6
+Sat Dec 19 23:29:51 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2344/4073，已评分 0/6 项 NVFP4 2217/4073，已评分 0/6 项
+Sat Dec 19 23:31:21 2026 2251 of 4073 0 of 6
+Sat Dec 19 23:31:22 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2365/4073，已评分 0/6 项 NVFP4 2251/4073，已评分 0/6 项
+Sat Dec 19 23:32:52 2026 2275 of 4073 0 of 6
+Sat Dec 19 23:32:52 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2388/4073，已评分 0/6 项 NVFP4 2275/4073，已评分 0/6 项
+Sat Dec 19 23:34:22 2026 2299 of 4073 0 of 6
+Sat Dec 19 23:34:22 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2402/4073，已评分 0/6 项 NVFP4 2299/4073，已评分 0/6 项
+Sat Dec 19 23:35:52 2026 2326 of 4073 0 of 6
+Sat Dec 19 23:35:53 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2426/4073，已评分 0/6 项 NVFP4 2326/4073，已评分 0/6 项
+Sat Dec 19 23:37:23 2026 2342 of 4073 0 of 6
+Sat Dec 19 23:37:23 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2448/4073，已评分 0/6 项 NVFP4 2342/4073，已评分 0/6 项
+Sat Dec 19 23:38:53 2026 2359 of 4073 0 of 6
+Sat Dec 19 23:38:53 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2474/4073，已评分 0/6 项 NVFP4 2359/4073，已评分 0/6 项
+Sat Dec 19 23:40:23 2026 2373 of 4073 0 of 6
+Sat Dec 19 23:40:23 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2505/4073，已评分 0/6 项 NVFP4 2373/4073，已评分 0/6 项
+Sat Dec 19 23:41:54 2026 2392 of 4073 0 of 6
+Sat Dec 19 23:41:54 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2534/4073，已评分 0/6 项 NVFP4 2392/4073，已评分 0/6 项
+Sat Dec 19 23:43:24 2026 2415 of 4073 0 of 6
+Sat Dec 19 23:43:24 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2584/4073，已评分 0/6 项 NVFP4 2415/4073，已评分 0/6 项
+Sat Dec 19 23:44:54 2026 2433 of 4073 0 of 6
+Sat Dec 19 23:44:54 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2616/4073，已评分 0/6 项 NVFP4 2433/4073，已评分 0/6 项
+Sat Dec 19 23:46:24 2026 2458 of 4073 0 of 6
+Sat Dec 19 23:46:25 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2637/4073，已评分 0/6 项 NVFP4 2458/4073，已评分 0/6 项
+Sat Dec 19 23:47:55 2026 2473 of 4073 0 of 6
+Sat Dec 19 23:47:55 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2644/4073，已评分 0/6 项 NVFP4 2473/4073，已评分 0/6 项
+Sat Dec 19 23:49:25 2026 2480 of 4073 0 of 6
+Sat Dec 19 23:49:25 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2654/4073，已评分 0/6 项 NVFP4 2480/4073，已评分 0/6 项
+Sat Dec 19 23:50:55 2026 2506 of 4073 0 of 6
+Sat Dec 19 23:50:56 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2664/4073，已评分 0/6 项 NVFP4 2506/4073，已评分 0/6 项
+Sat Dec 19 23:52:26 2026 2510 of 4073 0 of 6
+Sat Dec 19 23:52:26 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2672/4073，已评分 0/6 项 NVFP4 2510/4073，已评分 0/6 项
+Sat Dec 19 23:53:56 2026 2522 of 4073 0 of 6
+Sat Dec 19 23:53:56 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2683/4073，已评分 0/6 项 NVFP4 2522/4073，已评分 0/6 项
+Sat Dec 19 23:55:26 2026 2539 of 4073 0 of 6
+Sat Dec 19 23:55:27 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2685/4073，已评分 0/6 项 NVFP4 2539/4073，已评分 0/6 项
+Sat Dec 19 23:56:57 2026 2571 of 4073 0 of 6
+Sat Dec 19 23:56:57 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2694/4073，已评分 0/6 项 NVFP4 2571/4073，已评分 0/6 项
+Sat Dec 19 23:58:27 2026 2604 of 4073 0 of 6
+Sat Dec 19 23:58:27 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2708/4073，已评分 0/6 项 NVFP4 2604/4073，已评分 0/6 项
+Sat Dec 19 23:59:57 2026 2634 of 4073 0 of 6
+Sat Dec 19 23:59:58 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2712/4073，已评分 0/6 项 NVFP4 2634/4073，已评分 0/6 项
+Sun Dec 20 00:01:28 2026 2647 of 4073 0 of 6
+Sun Dec 20 00:01:28 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2729/4073，已评分 0/6 项 NVFP4 2647/4073，已评分 0/6 项
+Sun Dec 20 00:02:58 2026 2675 of 4073 0 of 6
+Sun Dec 20 00:02:58 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2736/4073，已评分 0/6 项 NVFP4 2675/4073，已评分 0/6 项
+Sun Dec 20 00:04:28 2026 2697 of 4073 0 of 6
+Sun Dec 20 00:04:29 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2787/4073，已评分 0/6 项 NVFP4 2697/4073，已评分 0/6 项
+Sun Dec 20 00:05:59 2026 2720 of 4073 0 of 6
+Sun Dec 20 00:05:59 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2822/4073，已评分 0/6 项 NVFP4 2720/4073，已评分 0/6 项
+Sun Dec 20 00:07:29 2026 2731 of 4073 0 of 6
+Sun Dec 20 00:07:29 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2844/4073，已评分 0/6 项 NVFP4 2731/4073，已评分 0/6 项
+Sun Dec 20 00:08:59 2026 2741 of 4073 0 of 6
+Sun Dec 20 00:08:59 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2868/4073，已评分 0/6 项 NVFP4 2741/4073，已评分 0/6 项
+Sun Dec 20 00:10:29 2026 2745 of 4073 0 of 6
+Sun Dec 20 00:10:30 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2894/4073，已评分 0/6 项 NVFP4 2745/4073，已评分 0/6 项
+Sun Dec 20 00:12:00 2026 2759 of 4073 0 of 6
+Sun Dec 20 00:12:00 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2936/4073，已评分 0/6 项 NVFP4 2759/4073，已评分 0/6 项
+Sun Dec 20 00:13:30 2026 2783 of 4073 0 of 6
+Sun Dec 20 00:13:30 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2963/4073，已评分 0/6 项 NVFP4 2783/4073，已评分 0/6 项
+Sun Dec 20 00:15:00 2026 2807 of 4073 0 of 6
+Sun Dec 20 00:15:01 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2966/4073，已评分 0/6 项 NVFP4 2807/4073，已评分 0/6 项
+Sun Dec 20 00:16:31 2026 2827 of 4073 0 of 6
+Sun Dec 20 00:16:31 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2980/4073，已评分 0/6 项 NVFP4 2827/4073，已评分 0/6 项
+Sun Dec 20 00:18:01 2026 2854 of 4073 0 of 6
+Sun Dec 20 00:18:01 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 2999/4073，已评分 0/6 项 NVFP4 2854/4073，已评分 0/6 项
+Sun Dec 20 00:19:31 2026 2872 of 4073 0 of 6
+Sun Dec 20 00:19:32 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 3021/4073，已评分 0/6 项 NVFP4 2872/4073，已评分 0/6 项
+Sun Dec 20 00:21:02 2026 2903 of 4073 0 of 6
+Sun Dec 20 00:21:02 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 3042/4073，已评分 0/6 项 NVFP4 2903/4073，已评分 0/6 项
+Sun Dec 20 00:22:32 2026 2927 of 4073 0 of 6
+Sun Dec 20 00:22:32 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 3098/4073，已评分 0/6 项 NVFP4 2927/4073，已评分 0/6 项
+Sun Dec 20 00:24:02 2026 2946 of 4073 0 of 6
+Sun Dec 20 00:24:03 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 3123/4073，已评分 0/6 项 NVFP4 2946/4073，已评分 0/6 项
+Sun Dec 20 00:25:33 2026 2962 of 4073 0 of 6
+Sun Dec 20 00:25:33 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 3177/4073，已评分 0/6 项 NVFP4 2962/4073，已评分 0/6 项
+Sun Dec 20 00:27:03 2026 2988 of 4073 0 of 6
+Sun Dec 20 00:27:03 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 3211/4073，已评分 0/6 项 NVFP4 2988/4073，已评分 0/6 项
+Sun Dec 20 00:28:33 2026 3005 of 4073 0 of 6
+Sun Dec 20 00:28:34 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 3247/4073，已评分 0/6 项 NVFP4 3005/4073，已评分 0/6 项
+Sun Dec 20 00:30:04 2026 3013 of 4073 0 of 6
+Sun Dec 20 00:30:04 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 3272/4073，已评分 0/6 项 NVFP4 3013/4073，已评分 0/6 项
+Sun Dec 20 00:31:34 2026 3026 of 4073 0 of 6
+Sun Dec 20 00:31:34 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 3286/4073，已评分 0/6 项 NVFP4 3026/4073，已评分 0/6 项
+Sun Dec 20 00:33:04 2026 3039 of 4073 0 of 6
+Sun Dec 20 00:33:05 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 3301/4073，已评分 0/6 项 NVFP4 3039/4073，已评分 0/6 项
+Sun Dec 20 00:34:35 2026 3050 of 4073 0 of 6
+Sun Dec 20 00:34:35 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 3330/4073，已评分 0/6 项 NVFP4 3050/4073，已评分 0/6 项
+Sun Dec 20 00:36:05 2026 3070 of 4073 0 of 6
+Sun Dec 20 00:36:05 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 3345/4073，已评分 0/6 项 NVFP4 3070/4073，已评分 0/6 项
+Sun Dec 20 00:37:35 2026 3097 of 4073 0 of 6
+Sun Dec 20 00:37:35 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 3354/4073，已评分 0/6 项 NVFP4 3097/4073，已评分 0/6 项
+Sun Dec 20 00:39:06 2026 3108 of 4073 0 of 6
+Sun Dec 20 00:39:06 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 3365/4073，已评分 0/6 项 NVFP4 3108/4073，已评分 0/6 项
+Sun Dec 20 00:40:36 2026 3137 of 4073 0 of 6
+Sun Dec 20 00:40:36 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 3385/4073，已评分 0/6 项 NVFP4 3137/4073，已评分 0/6 项
+Sun Dec 20 00:42:06 2026 3146 of 4073 0 of 6
+Sun Dec 20 00:42:06 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 3402/4073，已评分 0/6 项 NVFP4 3146/4073，已评分 0/6 项
+Sun Dec 20 00:43:37 2026 3178 of 4073 0 of 6
+Sun Dec 20 00:43:37 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 3412/4073，已评分 0/6 项 NVFP4 3178/4073，已评分 0/6 项
+Sun Dec 20 00:45:07 2026 3204 of 4073 0 of 6
+Sun Dec 20 00:45:07 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 3419/4073，已评分 0/6 项 NVFP4 3204/4073，已评分 0/6 项
+Sun Dec 20 00:46:37 2026 3235 of 4073 0 of 6
+Sun Dec 20 00:46:37 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 3429/4073，已评分 0/6 项 NVFP4 3235/4073，已评分 0/6 项
+Sun Dec 20 00:48:07 2026 3263 of 4073 0 of 6
+Sun Dec 20 00:48:08 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 3438/4073，已评分 0/6 项 NVFP4 3263/4073，已评分 0/6 项
+Sun Dec 20 00:49:38 2026 3281 of 4073 0 of 6
+Sun Dec 20 00:49:38 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 3448/4073，已评分 0/6 项 NVFP4 3281/4073，已评分 0/6 项
+Sun Dec 20 00:51:08 2026 3293 of 4073 0 of 6
+Sun Dec 20 00:51:08 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 3454/4073，已评分 0/6 项 NVFP4 3293/4073，已评分 0/6 项
+Sun Dec 20 00:52:38 2026 3340 of 4073 0 of 6
+Sun Dec 20 00:52:39 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 3478/4073，已评分 0/6 项 NVFP4 3340/4073，已评分 0/6 项
+Sun Dec 20 00:54:09 2026 3364 of 4073 0 of 6
+Sun Dec 20 00:54:09 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 3515/4073，已评分 0/6 项 NVFP4 3364/4073，已评分 0/6 项
+Sun Dec 20 00:55:39 2026 3379 of 4073 0 of 6
+Sun Dec 20 00:55:39 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 3573/4073，已评分 0/6 项 NVFP4 3379/4073，已评分 0/6 项
+Sun Dec 20 00:57:09 2026 3403 of 4073 0 of 6
+Sun Dec 20 00:57:10 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 3638/4073，已评分 0/6 项 NVFP4 3403/4073，已评分 0/6 项
+Sun Dec 20 00:58:40 2026 3412 of 4073 0 of 6
+Sun Dec 20 00:58:40 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 3684/4073，已评分 0/6 项 NVFP4 3412/4073，已评分 0/6 项
+Sun Dec 20 01:00:10 2026 3432 of 4073 0 of 6
+Sun Dec 20 01:00:10 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 3708/4073，已评分 0/6 项 NVFP4 3432/4073，已评分 0/6 项
+Sun Dec 20 01:01:40 2026 3439 of 4073 0 of 6
+Sun Dec 20 01:01:41 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 3739/4073，已评分 0/6 项 NVFP4 3439/4073，已评分 0/6 项
+Sun Dec 20 01:03:11 2026 3449 of 4073 0 of 6
+Sun Dec 20 01:03:11 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 3756/4073，已评分 0/6 项 NVFP4 3449/4073，已评分 0/6 项
+Sun Dec 20 01:04:41 2026 3460 of 4073 0 of 6
+Sun Dec 20 01:04:41 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 3783/4073，已评分 0/6 项 NVFP4 3460/4073，已评分 0/6 项
+Sun Dec 20 01:06:11 2026 3467 of 4073 0 of 6
+Sun Dec 20 01:06:12 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 3804/4073，已评分 0/6 项 NVFP4 3467/4073，已评分 0/6 项
+Sun Dec 20 01:07:42 2026 3495 of 4073 0 of 6
+Sun Dec 20 01:07:42 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 3825/4073，已评分 0/6 项 NVFP4 3495/4073，已评分 0/6 项
+Sun Dec 20 01:09:12 2026 3532 of 4073 0 of 6
+Sun Dec 20 01:09:12 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 3856/4073，已评分 0/6 项 NVFP4 3532/4073，已评分 0/6 项
+Sun Dec 20 01:10:42 2026 3564 of 4073 0 of 6
+Sun Dec 20 01:10:43 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 3892/4073，已评分 0/6 项 NVFP4 3564/4073，已评分 0/6 项
+Sun Dec 20 01:12:13 2026 3593 of 4073 0 of 6
+Sun Dec 20 01:12:13 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 3915/4073，已评分 0/6 项 NVFP4 3593/4073，已评分 0/6 项
+Sun Dec 20 01:13:43 2026 3621 of 4073 0 of 6
+Sun Dec 20 01:13:43 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 3947/4073，已评分 1/6 项 NVFP4 3621/4073，已评分 0/6 项
+Sun Dec 20 01:15:13 2026 3639 of 4073 0 of 6
+Sun Dec 20 01:15:14 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 3958/4073，已评分 1/6 项 NVFP4 3639/4073，已评分 0/6 项
+Sun Dec 20 01:16:44 2026 3664 of 4073 0 of 6
+Sun Dec 20 01:16:44 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 3970/4073，已评分 1/6 项 NVFP4 3664/4073，已评分 0/6 项
+Sun Dec 20 01:18:14 2026 3686 of 4073 0 of 6
+Sun Dec 20 01:18:15 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 3972/4073，已评分 1/6 项 NVFP4 3686/4073，已评分 0/6 项
+Sun Dec 20 01:19:45 2026 3708 of 4073 0 of 6
+Sun Dec 20 01:19:45 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 3979/4073，已评分 1/6 项 NVFP4 3708/4073，已评分 0/6 项
+Sun Dec 20 01:21:15 2026 3736 of 4073 0 of 6
+Sun Dec 20 01:21:16 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 3994/4073，已评分 1/6 项 NVFP4 3736/4073，已评分 0/6 项
+Sun Dec 20 01:22:46 2026 3746 of 4073 0 of 6
+Sun Dec 20 01:22:46 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 4002/4073，已评分 2/6 项 NVFP4 3746/4073，已评分 0/6 项
+Sun Dec 20 01:24:17 2026 3755 of 4073 0 of 6
+Sun Dec 20 01:24:17 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 4008/4073，已评分 2/6 项 NVFP4 3755/4073，已评分 0/6 项
+Sun Dec 20 01:25:47 2026 3780 of 4073 0 of 6
+Sun Dec 20 01:25:47 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 4014/4073，已评分 2/6 项 NVFP4 3780/4073，已评分 0/6 项
+Sun Dec 20 01:27:17 2026 3794 of 4073 0 of 6
+Sun Dec 20 01:27:17 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 4018/4073，已评分 2/6 项 NVFP4 3794/4073，已评分 0/6 项
+Sun Dec 20 01:28:47 2026 3803 of 4073 0 of 6
+Sun Dec 20 01:28:48 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 4020/4073，已评分 2/6 项 NVFP4 3803/4073，已评分 0/6 项
+Sun Dec 20 01:30:18 2026 3817 of 4073 0 of 6
+Sun Dec 20 01:30:18 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 4024/4073，已评分 2/6 项 NVFP4 3817/4073，已评分 0/6 项
+Sun Dec 20 01:31:48 2026 3832 of 4073 0 of 6
+Sun Dec 20 01:31:48 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 4024/4073，已评分 2/6 项 NVFP4 3832/4073，已评分 0/6 项
+Sun Dec 20 01:33:18 2026 3890 of 4073 0 of 6
+Sun Dec 20 01:33:19 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 4027/4073，已评分 3/6 项 NVFP4 3890/4073，已评分 0/6 项
+Sun Dec 20 01:34:49 2026 3922 of 4073 0 of 6
+Sun Dec 20 01:34:49 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 4032/4073，已评分 4/6 项 NVFP4 3922/4073，已评分 0/6 项
+Sun Dec 20 01:36:19 2026 3949 of 4073 0 of 6
+Sun Dec 20 01:36:19 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 4033/4073，已评分 4/6 项 NVFP4 3949/4073，已评分 0/6 项
+Sun Dec 20 01:37:49 2026 3970 of 4073 0 of 6
+Sun Dec 20 01:37:50 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 4036/4073，已评分 4/6 项 NVFP4 3970/4073，已评分 0/6 项
+Sun Dec 20 01:39:20 2026 3977 of 4073 0 of 6
+Sun Dec 20 01:39:20 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 4040/4073，已评分 5/6 项 NVFP4 3977/4073，已评分 0/6 项
+Sun Dec 20 01:40:52 2026 nvfp4_weight24_xhigh_extra realworldqa {'generated': 765, 'graded': 765, 'total': 765, 'correct': 466, 'score': 60.915, 'length': 5, 'empty': 94, 'missing_think_close': 23, 'mean_tokens': 1016}
+Sun Dec 20 01:40:52 2026 3988 of 4073 1 of 6
+Sun Dec 20 01:40:52 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 4042/4073，已评分 5/6 项 NVFP4 3988/4073，已评分 1/6 项
+Sun Dec 20 01:42:22 2026 3997 of 4073 1 of 6
+Sun Dec 20 01:42:23 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 4046/4073，已评分 5/6 项 NVFP4 3997/4073，已评分 1/6 项
+Sun Dec 20 01:43:53 2026 4006 of 4073 1 of 6
+Sun Dec 20 01:43:53 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 4050/4073，已评分 5/6 项 NVFP4 4006/4073，已评分 1/6 项
+Sun Dec 20 01:45:24 2026 nvfp4_weight24_xhigh_extra erqa {'generated': 400, 'graded': 400, 'total': 400, 'correct': 121, 'score': 30.25, 'length': 7, 'empty': 116, 'missing_think_close': 53, 'mean_tokens': 3249}
+Sun Dec 20 01:45:24 2026 4014 of 4073 2 of 6
+Sun Dec 20 01:45:25 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 4054/4073，已评分 5/6 项 NVFP4 4014/4073，已评分 2/6 项
+Sun Dec 20 01:46:55 2026 4016 of 4073 2 of 6
+Sun Dec 20 01:46:55 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 4057/4073，已评分 5/6 项 NVFP4 4016/4073，已评分 2/6 项
+Sun Dec 20 01:48:25 2026 4021 of 4073 2 of 6
+Sun Dec 20 01:48:25 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 4060/4073，已评分 5/6 项 NVFP4 4021/4073，已评分 2/6 项
+Sun Dec 20 01:49:55 2026 4024 of 4073 2 of 6
+Sun Dec 20 01:49:56 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 4065/4073，已评分 5/6 项 NVFP4 4024/4073，已评分 2/6 项
+Sun Dec 20 01:51:26 2026 4028 of 4073 2 of 6
+Sun Dec 20 01:51:26 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 4066/4073，已评分 5/6 项 NVFP4 4028/4073，已评分 2/6 项
+Sun Dec 20 01:52:56 2026 4042 of 4073 2 of 6
+Sun Dec 20 01:52:57 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 4068/4073，已评分 5/6 项 NVFP4 4042/4073，已评分 2/6 项
+Sun Dec 20 01:54:53 2026 nvfp4_weight24_xhigh_extra ifbench {'generated': 300, 'graded': 300, 'total': 300, 'correct': 34, 'score': 11.333, 'length': 90, 'empty': 147, 'missing_think_close': 180, 'mean_tokens': 27463, 'loose_correct': 39, 'loose_score': 13.0}
+Sun Dec 20 01:54:53 2026 4053 of 4073 3 of 6
+Sun Dec 20 01:54:53 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 4069/4073，已评分 5/6 项 NVFP4 4053/4073，已评分 3/6 项
+Sun Dec 20 01:56:24 2026 nvfp4_weight24_xhigh_extra gpqa {'generated': 198, 'graded': 198, 'total': 198, 'correct': 8, 'score': 4.04, 'length': 78, 'empty': 128, 'missing_think_close': 108, 'mean_tokens': 34548, 'no_match': 161}
+Sun Dec 20 01:56:24 2026 4057 of 4073 4 of 6
+Sun Dec 20 01:56:24 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 4071/4073，已评分 5/6 项 NVFP4 4057/4073，已评分 4/6 项
+Sun Dec 20 01:57:54 2026 4060 of 4073 4 of 6
+Sun Dec 20 01:57:55 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 4071/4073，已评分 5/6 项 NVFP4 4060/4073，已评分 4/6 项
+Sun Dec 20 01:59:25 2026 4062 of 4073 4 of 6
+Sun Dec 20 01:59:25 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 4072/4073，已评分 5/6 项 NVFP4 4062/4073，已评分 4/6 项
+Sun Dec 20 02:00:55 2026 4065 of 4073 4 of 6
+Sun Dec 20 02:00:55 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 4073/4073，已评分 5/6 项 NVFP4 4065/4073，已评分 4/6 项
+Sun Dec 20 02:02:25 2026 4065 of 4073 4 of 6
+Sun Dec 20 02:02:26 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 4073/4073，已评分 6/6 项 NVFP4 4065/4073，已评分 4/6 项
+Sun Dec 20 02:03:56 2026 4069 of 4073 4 of 6
+Sun Dec 20 02:03:56 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 4073/4073，已评分 6/6 项 NVFP4 4069/4073，已评分 4/6 项
+Sun Dec 20 02:05:26 2026 4073 of 4073 4 of 6
+Sun Dec 20 02:05:26 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 4073/4073，已评分 6/6 项 NVFP4 4073/4073，已评分 4/6 项
+Sun Dec 20 02:06:56 2026 4073 of 4073 4 of 6
+Sun Dec 20 02:06:57 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 4073/4073，已评分 6/6 项 NVFP4 4073/4073，已评分 4/6 项
+Sun Dec 20 02:08:27 2026 4073 of 4073 4 of 6
+Sun Dec 20 02:08:27 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 4073/4073，已评分 6/6 项 NVFP4 4073/4073，已评分 4/6 项
+Sun Dec 20 02:09:57 2026 4073 of 4073 4 of 6
+Sun Dec 20 02:09:57 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 4073/4073，已评分 6/6 项 NVFP4 4073/4073，已评分 4/6 项
+Sun Dec 20 02:11:27 2026 4073 of 4073 4 of 6
+Sun Dec 20 02:11:28 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 4073/4073，已评分 6/6 项 NVFP4 4073/4073，已评分 4/6 项
+Sun Dec 20 02:12:58 2026 4073 of 4073 4 of 6
+Sun Dec 20 02:12:58 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 4073/4073，已评分 6/6 项 NVFP4 4073/4073，已评分 4/6 项
+Sun Dec 20 02:14:28 2026 4073 of 4073 4 of 6
+Sun Dec 20 02:14:28 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 4073/4073，已评分 6/6 项 NVFP4 4073/4073，已评分 4/6 项
+Sun Dec 20 02:15:58 2026 4073 of 4073 4 of 6
+Sun Dec 20 02:15:59 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 4073/4073，已评分 6/6 项 NVFP4 4073/4073，已评分 4/6 项
+Sun Dec 20 02:17:29 2026 4073 of 4073 4 of 6
+Sun Dec 20 02:17:29 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 4073/4073，已评分 6/6 项 NVFP4 4073/4073，已评分 4/6 项
+Sun Dec 20 02:18:59 2026 4073 of 4073 4 of 6
+Sun Dec 20 02:18:59 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 4073/4073，已评分 6/6 项 NVFP4 4073/4073，已评分 4/6 项
+Sun Dec 20 02:20:29 2026 4073 of 4073 4 of 6
+Sun Dec 20 02:20:29 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 4073/4073，已评分 6/6 项 NVFP4 4073/4073，已评分 4/6 项
+Sun Dec 20 02:22:02 2026 4073 of 4073 5 of 6
+Sun Dec 20 02:22:02 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 4073/4073，已评分 6/6 项 NVFP4 4073/4073，已评分 5/6 项
+Sun Dec 20 02:23:33 2026 4073 of 4073 6 of 6
+Sun Dec 20 02:23:34 2026 9640 of 9640 generated, 8 of 8 scored, 10 of 10 performance tests
+fp8_tritonm_xhigh_extra lcb 1055/1055 score 90.047 omni 1355/1355 score 90.995 LCB graded 1055
+fp8_fa4_sparse_xhigh_extra lcb 1055/1055 score 90.427 omni 1355/1355 score 90.169 LCB graded 1055
+nvfp4_tritonm_xhigh_extra lcb 1055/1055 score 88.815 omni 1355/1355 score 91.517 LCB graded 1055
+nvfp4_fa4_sparse_xhigh_extra lcb 1055/1055 score 89.953 omni 1355/1355 score 90.734 LCB graded 1055
+Attention scores and original performance measurements complete
+Weight sparsity: BF16 4073/4073，已评分 6/6 项 FP8 4073/4073，已评分 6/6 项 NVFP4 4073/4073，已评分 6/6 项

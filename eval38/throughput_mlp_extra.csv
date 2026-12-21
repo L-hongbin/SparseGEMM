@@ -1,0 +1,4 @@
+model,gpu_seconds,completion_tokens,tokens_per_gpu_second
+bf16_mlp_xhigh_extra,40233.0,24620636,611.95
+nvfp4_mlp_xhigh_extra,12908.0,31367695,2430.1
+fp8_attn8_xhigh_extra,8163.0,20750461,2542.01

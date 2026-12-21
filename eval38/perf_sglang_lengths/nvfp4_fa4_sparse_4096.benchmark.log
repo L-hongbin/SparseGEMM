@@ -1,0 +1,23 @@
+[2026-12-21 05:18:32] FlashInfer TRTLLM MoE is enabled. --disable-shared-experts-fusion is automatically set.
+max_running_requests_per_dp=64
+dp_size=1
+skip_max_running_requests_threshold=64
+skip_token_capacity_threshold=inf
+#Input tokens: 576384
+#Output tokens: 262144
+batch size: 64
+input_len: 9006
+output_len: 4096
+latency: 92.02 s
+input throughput: 8265.71 tok/s
+output throughput: 11760.98 tok/s
+last_ttft: 69.73 s
+last generation throughput: 182.34 tok/s
+
+Results are saved to /fsx/lihongbin/sparse_gemm/eval38/perf_sglang_lengths/nvfp4_fa4_sparse_4096.jsonl
+
+Input lens: [9006]. Output lens: [4096].
+|   batch size |   input len |   latency (s) |   input throughput (tok/s) |   output throughput (tok/s) | acc length   |   ITL (ms) |   input cost ($/1M) |   output cost ($/1M) | cache hit rate   |
+|--------------|-------------|---------------|----------------------------|-----------------------------|--------------|------------|---------------------|----------------------|------------------|
+|           64 |        9006 |         92.02 |                    8265.71 |                       11761 | n/a          |       5.44 |                0.19 |                 0.09 | n/a              |
+

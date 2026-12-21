@@ -1,0 +1,12 @@
+Mon Dec 21 03:49:13 2026 reuse /fsx/lihongbin/sparse_gemm/eval38/perf_sglang_lengths/bf16_dense_4096.jsonl
+Mon Dec 21 03:49:13 2026 reuse /fsx/lihongbin/sparse_gemm/eval38/perf_sglang_lengths/bf16_dense_8192.jsonl
+Mon Dec 21 03:49:13 2026 reuse /fsx/lihongbin/sparse_gemm/eval38/perf_sglang_lengths/bf16_dense_16384.jsonl
+Mon Dec 21 03:49:13 2026 reuse /fsx/lihongbin/sparse_gemm/eval38/perf_sglang_lengths/bf16_mlp_4096.jsonl
+Mon Dec 21 03:49:13 2026 reuse /fsx/lihongbin/sparse_gemm/eval38/perf_sglang_lengths/bf16_mlp_8192.jsonl
+Mon Dec 21 03:49:13 2026 reuse /fsx/lihongbin/sparse_gemm/eval38/perf_sglang_lengths/bf16_mlp_16384.jsonl
+Mon Dec 21 03:49:13 2026 starting bf16 weight 4096 1647458
+Mon Dec 21 03:53:17 2026 {'run_name': 'default', 'batch_size': 64, 'input_len': 9006, 'output_len': 4096, 'latency': 146.7347, 'input_throughput': 5316.84, 'output_throughput': 6839.6, 'overall_throughput': 5714.58, 'last_ttft': 108.4073, 'last_gen_throughput': 106.62, 'acc_length': -1.0, 'total_output_tokens': 262144, 'num_early_stopped': 0, 'steady_state_output_throughput': None, 'steady_state_window_s': None, 'cache_hit_rate': None, 'kind': 'bf16', 'variant': 'weight', 'length': 4096, 'batch': 64, 'input_tokens': 576384}
+Mon Dec 21 03:53:20 2026 starting bf16 weight 8192 1651144
+Mon Dec 21 03:59:13 2026 {'run_name': 'default', 'batch_size': 64, 'input_len': 9006, 'output_len': 8192, 'latency': 276.3567, 'input_throughput': 2887.76, 'output_throughput': 6830.11, 'overall_throughput': 3982.79, 'last_ttft': 199.5954, 'last_gen_throughput': 106.17, 'acc_length': -1.0, 'total_output_tokens': 524288, 'num_early_stopped': 0, 'steady_state_output_throughput': None, 'steady_state_window_s': None, 'cache_hit_rate': None, 'kind': 'bf16', 'variant': 'weight', 'length': 8192, 'batch': 64, 'input_tokens': 576384}
+Mon Dec 21 03:59:19 2026 starting bf16 weight 16384 1655045
+Mon Dec 21 04:10:18 2026 {'run_name': 'default', 'batch_size': 64, 'input_len': 9006, 'output_len': 16384, 'latency': 582.8177, 'input_throughput': 1475.65, 'output_throughput': 5455.04, 'overall_throughput': 2788.11, 'last_ttft': 390.5962, 'last_gen_throughput': 545.97, 'acc_length': -1.0, 'total_output_tokens': 1048576, 'num_early_stopped': 0, 'steady_state_output_throughput': None, 'steady_state_window_s': None, 'cache_hit_rate': None, 'kind': 'bf16', 'variant': 'weight', 'length': 16384, 'batch': 64, 'input_tokens': 576384}

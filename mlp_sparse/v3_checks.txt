@@ -1,0 +1,42 @@
+bf16 1 single max_rel_l2 0.0 last_mismatch_pct 0.0
+bf16 64 single max_rel_l2 0.0 last_mismatch_pct 0.0
+bf16 128 single max_rel_l2 0.0 last_mismatch_pct 0.0
+bf16 385 cluster max_rel_l2 0.0 last_mismatch_pct 0.0
+bf16 769 cluster max_rel_l2 0.0 last_mismatch_pct 0.0
+bf16 1024 cluster max_rel_l2 0.0 last_mismatch_pct 0.0
+bf16 4096 cluster max_rel_l2 0.0 last_mismatch_pct 0.0
+bf16 64 single 1 CUDA kernel
+bf16 512 cluster 1 CUDA kernel
+fp8 1 single max_rel_l2 0.0 last_mismatch_pct 0.0
+fp8 1 split max_rel_l2 0.0 last_mismatch_pct 0.0
+fp8 64 single max_rel_l2 0.0 last_mismatch_pct 0.0
+fp8 64 split max_rel_l2 0.0 last_mismatch_pct 0.0
+fp8 128 single max_rel_l2 0.0 last_mismatch_pct 0.0
+fp8 128 split max_rel_l2 0.0 last_mismatch_pct 0.0
+fp8 385 cluster max_rel_l2 0.0 last_mismatch_pct 0.0
+fp8 769 single max_rel_l2 0.0 last_mismatch_pct 0.0
+fp8 1024 cluster max_rel_l2 0.0 last_mismatch_pct 0.0
+fp8 4096 cluster max_rel_l2 0.0 last_mismatch_pct 0.0
+fp8 64 single 1 CUDA kernel
+fp8 512 cluster 1 CUDA kernel
+fp8 64 split 1 CUDA kernel
+nvfp4 1 single max_rel_l2 0.0 last_mismatch_pct 0.0
+nvfp4 1 split max_rel_l2 0.0 last_mismatch_pct 0.0
+nvfp4 64 single max_rel_l2 0.0 last_mismatch_pct 0.0
+nvfp4 64 split max_rel_l2 0.0 last_mismatch_pct 0.0
+nvfp4 128 single max_rel_l2 0.0 last_mismatch_pct 0.0
+nvfp4 385 cluster max_rel_l2 0.0 last_mismatch_pct 0.0
+nvfp4 769 single max_rel_l2 0.0 last_mismatch_pct 0.0
+nvfp4 1024 cluster max_rel_l2 0.0 last_mismatch_pct 0.0
+nvfp4 4096 cluster max_rel_l2 0.0 last_mismatch_pct 0.0
+nvfp4 64 single 1 CUDA kernel
+nvfp4 512 cluster 1 CUDA kernel
+nvfp4 64 split 1 CUDA kernel
+
+GPU 5, B200. FP8 SGLang TP1 smoke test on V3.
+MLP_SPARSE_IMPL=fused MLP_SPARSE_MIN_TOKENS=1 MLP_SPARSE_SPLIT_K=2
+Decode graph batch sizes 1, 2, 4. Piecewise prefill graphs disabled.
+answer '7' tokens 25
+answer '7' tokens 604
+FP8 fused layers 64 mode split
+FP8 fused layers 64 mode cluster

@@ -1,0 +1,17 @@
+{
+  "pruned_dense": {
+    "nll": 1.892160385339607,
+    "ppl": 6.633684526402289
+  },
+  "pruned_sparse": {
+    "nll": 1.8916775587462749,
+    "ppl": 6.630482380204044,
+    "mean_abs_logprob_difference_vs_pruned_dense": 0.02036115036760321
+  },
+  "original_dense": {
+    "nll": 1.7762749241440738,
+    "ppl": 5.907808344486668,
+    "mean_abs_logprob_difference_vs_pruned_dense": 0.40783627383948695
+  },
+  "num_scored_tokens": 16376
+}

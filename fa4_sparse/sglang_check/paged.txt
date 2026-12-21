@@ -1,0 +1,4 @@
+torch.bfloat16 1 AssertionError SM100 forward with head_dim=256 does not support seqused_q/seqused_k
+torch.bfloat16 32 AssertionError SM100 forward with head_dim=256 does not support seqused_q/seqused_k
+torch.float8_e4m3fn 1 AssertionError SM100 forward with head_dim=256 does not support seqused_q/seqused_k
+torch.float8_e4m3fn 32 AssertionError SM100 forward with head_dim=256 does not support seqused_q/seqused_k

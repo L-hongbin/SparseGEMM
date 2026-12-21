@@ -1,0 +1,17 @@
+[2026-12-17 15:02:41] KV Cache is allocated. dtype: torch.float8_e4m3fn, #tokens: 1180567, K size: 18.01 GB, V size: 18.01 GB
+fa4_sparse decode 1 torch.Size([1, 1, 24, 256]) torch.Size([1, 1, 4, 256]) torch.float8_e4m3fn 1.0 1.0
+fa4_sparse decode 16 torch.Size([1, 1, 24, 256]) torch.Size([1, 1, 4, 256]) torch.float8_e4m3fn 1.0 1.0
+fa4_sparse decode 32 torch.Size([1, 1, 24, 256]) torch.Size([1, 1, 4, 256]) torch.float8_e4m3fn 1.0 1.0
+fa4_sparse decode 64 torch.Size([1, 1, 24, 256]) torch.Size([1, 1, 4, 256]) torch.float8_e4m3fn 1.0 1.0
+fa4_sparse decode 128 torch.Size([1, 1, 24, 256]) torch.Size([1, 1, 4, 256]) torch.float8_e4m3fn 1.0 1.0
+fa4_sparse prefill 1 torch.Size([1, 122, 24, 256]) torch.Size([1, 122, 4, 256]) torch.float8_e4m3fn 1.0 1.0
+fa4_sparse prefill 16 torch.Size([1, 122, 24, 256]) torch.Size([1, 122, 4, 256]) torch.float8_e4m3fn 1.0 1.0
+[2026-12-17 15:02:52] Prefill batch, #new-seq: 1, #new-token: 122, #cached-token: 0, full token usage: 0.00, mamba usage: 0.02, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, in
+fa4_sparse prefill 32 torch.Size([1, 25, 24, 256]) torch.Size([1, 25, 4, 256]) torch.float8_e4m3fn 1.0 1.0
+[2026-12-17 15:02:54] Prefill batch, #new-seq: 1, #new-token: 25, #cached-token: 0, full token usage: 0.00, mamba usage: 0.01, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, inp
+[2026-12-17 15:02:54] Prefill batch, #new-seq: 1, #new-token: 31, #cached-token: 0, full token usage: 0.00, mamba usage: 0.01, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, inp
+fa4_sparse prefill 64 torch.Size([1, 2573, 24, 256]) torch.Size([1, 2573, 4, 256]) torch.float8_e4m3fn 1.0 1.0
+[2026-12-17 15:03:13] Prefill batch, #new-seq: 1, #new-token: 2573, #cached-token: 0, full token usage: 0.00, mamba usage: 0.02, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, i
+fa4_sparse prefill 128 torch.Size([1, 2574, 24, 256]) torch.Size([1, 2574, 4, 256]) torch.float8_e4m3fn 1.0 1.0
+[2026-12-17 15:03:13] Prefill batch, #new-seq: 1, #new-token: 2572, #cached-token: 0, full token usage: 0.01, mamba usage: 0.06, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, i
+[2026-12-17 15:03:14] Prefill batch, #new-seq: 3, #new-token: 7721, #cached-token: 0, full token usage: 0.00, mamba usage: 0.06, #running-req: 1, #queue-req: 0, #pending-token: 0, cuda graph: False, i

@@ -1,0 +1,945 @@
+{
+  "metadata": {
+    "gpu": "NVIDIA H100 PCIe",
+    "compute_capability": [
+      9,
+      0
+    ],
+    "torch": "2.13.0+cu130",
+    "torch_git": "cf30153c4c131c8164ee7798e5022d810682e2cb",
+    "torch_cusparselt_build_version": 801,
+    "cusparselt_runtime_version": 1000,
+    "cutlass_version": 490,
+    "tilelang": "0.1.16",
+    "cuda": "13.0",
+    "dtype": "float16",
+    "seed": 2026,
+    "iterations": 20,
+    "repeats": 5,
+    "graph_calls": 5,
+    "timing": "CUDA events around graph replay, rotated case order, median of rounds",
+    "scope": "2:4 pruning/compression only; GEMM used only for validation outside timing",
+    "notes": "Hot buffers, unlocked clocks; allocation/compilation/plan creation excluded. PyTorch native greedy tile is a different task from STRIP/TILE.",
+    "build": [
+      "nvcc",
+      "-O3",
+      "-std=c++17",
+      "--expt-relaxed-constexpr",
+      "-arch=sm_90a",
+      "-lineinfo",
+      "--shared",
+      "-Xcompiler",
+      "-fPIC",
+      "-I/data/lihongbin/code/Code-Agent/PTXBench/outputs/sparse24_supplement_20261130T090532Z/dependencies/cutlass-4.9.0dev/include",
+      "-I/data/lihongbin/code/Code-Agent/PTXBench/outputs/sparse24_supplement_20261130T090532Z/dependencies/cutlass-4.9.0dev/tools/util/include",
+      "-I/data/lihongbin/code/Code-Agent/PTXBench/outputs/sparse24_supplement_20261130T090532Z/deps/nvidia/cu13/include",
+      "/data/lihongbin/code/Code-Agent/PTXBench/scripts/sparse24_library_bridge.cu",
+      "-L/data/lihongbin/code/Code-Agent/PTXBench/outputs/sparse24_supplement_20261130T090532Z/deps/nvidia/cu13/lib",
+      "-l:libcusparseLt.so.0",
+      "-Xlinker",
+      "-rpath",
+      "-Xlinker",
+      "/data/lihongbin/code/Code-Agent/PTXBench/outputs/sparse24_supplement_20261130T090532Z/deps/nvidia/cu13/lib",
+      "-o",
+      "/data/lihongbin/code/Code-Agent/PTXBench/outputs/sparse24_supplement_20261130T090532Z/main/sparse24_library_bridge.so"
+    ],
+    "sha256": {
+      "/data/lihongbin/code/Code-Agent/PTXBench/scripts/benchmark_sparse24_preprocess.py": "df6efb966fac2ee182f5f070dfa4439df848af518626c965f2d4d77904098f61",
+      "/data/lihongbin/code/Code-Agent/PTXBench/scripts/sparse24_library_bridge.cu": "3244b3e7e400152a89420bfa32d8af9e4973c83acddef565236da1cecd90afd1",
+      "/data/lihongbin/code/Code-Agent/PTXBench/outputs/sparse24_supplement_20261130T090532Z/dependencies/tilelang_sparse_utils.py": "dddb897d1c2f59df134da71d85e2f9a2991528bea070413aeea45884caf6c748"
+    },
+    "loaded_cusparselt_libraries": [
+      "/data/lihongbin/code/Code-Agent/PTXBench/outputs/sparse24_supplement_20261130T090532Z/deps/nvidia/cu13/lib/libcusparseLt.so.0"
+    ]
+  },
+  "reports": [
+    {
+      "shape": "4096x4096",
+      "validation": {
+        "cusparselt_strip": {
+          "passed": true
+        },
+        "cusparselt_tile": {
+          "passed": true
+        },
+        "cusparselt_compress": {
+          "passed": true,
+          "max_abs_error": 0.0018110275268554688,
+          "atol": 0.002,
+          "rtol": 0.002
+        },
+        "cutlass_compress": {
+          "passed": true,
+          "max_abs_error": 0.0018110275268554688,
+          "atol": 0.002,
+          "rtol": 0.002
+        },
+        "torch_topk_strip": {
+          "passed": true
+        },
+        "torch_compile_strip": {
+          "passed": true
+        },
+        "torch_cslt_compress": {
+          "passed": true,
+          "max_abs_error": 0.0018110275268554688,
+          "atol": 0.002,
+          "rtol": 0.002
+        },
+        "torch_python_cutlass_compress": {
+          "passed": true
+        },
+        "torch_native_cusparselt_format_probe": {
+          "passed": false,
+          "probe_shape": [
+            128,
+            128
+          ],
+          "max_abs_error": 0.7055675387382507,
+          "recompressed_control": {
+            "passed": true,
+            "max_abs_error": 0.00024008750915527344,
+            "atol": 0.002,
+            "rtol": 0.002
+          },
+          "timed": false
+        },
+        "tilelang_compress": {
+          "passed": true
+        },
+        "torch_native_greedy_bidirectional": {
+          "passed": true,
+          "nonzero_fraction": 0.490140438079834
+        }
+      },
+      "results": [
+        {
+          "case": "cusparselt_strip",
+          "task": "strip_prune",
+          "median_ms": 0.04030272006988526,
+          "samples_ms": [
+            0.04030272006988526,
+            0.040318078994750976,
+            0.040290241241455076,
+            0.04036831855773926,
+            0.04012703895568848
+          ]
+        },
+        {
+          "case": "cusparselt_tile",
+          "task": "tile_prune",
+          "median_ms": 0.04008768081665039,
+          "samples_ms": [
+            0.039967679977416994,
+            0.03800928115844727,
+            0.040179839134216314,
+            0.04016831874847412,
+            0.04008768081665039
+          ]
+        },
+        {
+          "case": "torch_topk_strip",
+          "task": "strip_prune",
+          "median_ms": 5.9724658203125,
+          "samples_ms": [
+            5.972530517578125,
+            5.966790771484375,
+            5.966876220703125,
+            5.9724658203125,
+            5.973406372070313
+          ]
+        },
+        {
+          "case": "torch_compile_strip",
+          "task": "strip_prune",
+          "median_ms": 0.07032639980316162,
+          "samples_ms": [
+            0.07030848026275635,
+            0.07035327911376953,
+            0.07038879871368409,
+            0.0703056001663208,
+            0.07032639980316162
+          ]
+        },
+        {
+          "case": "cusparselt_compress",
+          "task": "compress_same_input",
+          "median_ms": 0.4868531036376953,
+          "samples_ms": [
+            0.4868531036376953,
+            0.4863097763061523,
+            0.48595584869384767,
+            0.48719425201416017,
+            0.4887430572509766
+          ]
+        },
+        {
+          "case": "cutlass_compress",
+          "task": "compress_same_input",
+          "median_ms": 0.19840160369873047,
+          "samples_ms": [
+            0.1982956886291504,
+            0.19840160369873047,
+            0.19833599090576173,
+            0.1985139274597168,
+            0.1984662437438965
+          ]
+        },
+        {
+          "case": "tilelang_compress",
+          "task": "compress_same_input",
+          "median_ms": 0.07238143920898438,
+          "samples_ms": [
+            0.0720959997177124,
+            0.07238143920898438,
+            0.072358717918396,
+            0.07277152061462402,
+            0.0729091215133667
+          ]
+        },
+        {
+          "case": "torch_cslt_compress",
+          "task": "compress_same_input",
+          "median_ms": 0.49631294250488284,
+          "samples_ms": [
+            0.4955411148071289,
+            0.4964806365966797,
+            0.49482753753662106,
+            0.49631294250488284,
+            0.4985449600219726
+          ]
+        },
+        {
+          "case": "torch_python_cutlass_compress",
+          "task": "compress_same_input",
+          "median_ms": 0.7528339385986328,
+          "samples_ms": [
+            0.7526758575439454,
+            0.752833251953125,
+            0.7528339385986328,
+            0.7536182403564453,
+            0.7534822082519531
+          ]
+        },
+        {
+          "case": "cusparselt_strip_compress",
+          "task": "strip_prune_compress",
+          "median_ms": 0.520159683227539,
+          "samples_ms": [
+            0.520159683227539,
+            0.5199564743041992,
+            0.5185951995849609,
+            0.5215283203125,
+            0.5204492950439453
+          ]
+        },
+        {
+          "case": "cusparselt_tile_compress",
+          "task": "tile_prune_compress",
+          "median_ms": 0.5273440170288086,
+          "samples_ms": [
+            0.5232092666625976,
+            0.5273440170288086,
+            0.5281539154052735,
+            0.5275142288208008,
+            0.5266447830200195
+          ]
+        },
+        {
+          "case": "torch_compile_cslt",
+          "task": "strip_prune_compress",
+          "median_ms": 0.7983824157714844,
+          "samples_ms": [
+            0.7977299499511719,
+            0.7983824157714844,
+            0.800118408203125,
+            0.7942633819580078,
+            0.8004831695556641
+          ]
+        },
+        {
+          "case": "torch_native_greedy_bidirectional",
+          "task": "greedy_tile_bidirectional_pack_mask",
+          "median_ms": 0.08864416122436523,
+          "samples_ms": [
+            0.0886899185180664,
+            0.08853407859802245,
+            0.08870944023132324,
+            0.08861215591430664,
+            0.08864416122436523
+          ]
+        }
+      ],
+      "packed_bytes": {
+        "cusparselt": 18874368,
+        "cutlass": 18874368
+      }
+    },
+    {
+      "shape": "8192x8192",
+      "validation": {
+        "cusparselt_strip": {
+          "passed": true
+        },
+        "cusparselt_tile": {
+          "passed": true
+        },
+        "cusparselt_compress": {
+          "passed": true,
+          "max_abs_error": 0.001971721649169922,
+          "atol": 0.002,
+          "rtol": 0.002
+        },
+        "cutlass_compress": {
+          "passed": true,
+          "max_abs_error": 0.001971721649169922,
+          "atol": 0.002,
+          "rtol": 0.002
+        },
+        "torch_topk_strip": {
+          "passed": true
+        },
+        "torch_compile_strip": {
+          "passed": true
+        },
+        "torch_cslt_compress": {
+          "passed": true,
+          "max_abs_error": 0.001971721649169922,
+          "atol": 0.002,
+          "rtol": 0.002
+        },
+        "torch_python_cutlass_compress": {
+          "passed": true
+        },
+        "torch_native_cusparselt_format_probe": {
+          "passed": false,
+          "probe_shape": [
+            128,
+            128
+          ],
+          "max_abs_error": 0.7609126567840576,
+          "recompressed_control": {
+            "passed": true,
+            "max_abs_error": 0.00024271011352539062,
+            "atol": 0.002,
+            "rtol": 0.002
+          },
+          "timed": false
+        },
+        "tilelang_compress": {
+          "passed": true
+        },
+        "torch_native_greedy_bidirectional": {
+          "passed": true,
+          "nonzero_fraction": 0.4901141822338104
+        }
+      },
+      "results": [
+        {
+          "case": "cusparselt_strip",
+          "task": "strip_prune",
+          "median_ms": 0.15354496002197265,
+          "samples_ms": [
+            0.15350175857543946,
+            0.15348928451538085,
+            0.15354496002197265,
+            0.15359680175781248,
+            0.15359935760498047
+          ]
+        },
+        {
+          "case": "cusparselt_tile",
+          "task": "tile_prune",
+          "median_ms": 0.15145567893981932,
+          "samples_ms": [
+            0.15133919715881347,
+            0.1515676784515381,
+            0.15145567893981932,
+            0.15148159980773926,
+            0.15139488220214842
+          ]
+        },
+        {
+          "case": "torch_topk_strip",
+          "task": "strip_prune",
+          "median_ms": 23.73642333984375,
+          "samples_ms": [
+            23.735917968749998,
+            23.73642333984375,
+            23.740302734375,
+            23.73641845703125,
+            23.7367919921875
+          ]
+        },
+        {
+          "case": "torch_compile_strip",
+          "task": "strip_prune",
+          "median_ms": 0.27493215560913087,
+          "samples_ms": [
+            0.2749839973449707,
+            0.27493215560913087,
+            0.2750351905822754,
+            0.27488544464111325,
+            0.274849910736084
+          ]
+        },
+        {
+          "case": "cusparselt_compress",
+          "task": "compress_same_input",
+          "median_ms": 2.017705230712891,
+          "samples_ms": [
+            2.017705230712891,
+            2.015094146728516,
+            2.019529571533203,
+            2.0155599975585936,
+            2.0190438842773437
+          ]
+        },
+        {
+          "case": "cutlass_compress",
+          "task": "compress_same_input",
+          "median_ms": 0.7186573028564454,
+          "samples_ms": [
+            0.7184371185302735,
+            0.7187593841552735,
+            0.7186617279052735,
+            0.7186211395263672,
+            0.7186573028564454
+          ]
+        },
+        {
+          "case": "tilelang_compress",
+          "task": "compress_same_input",
+          "median_ms": 0.261598072052002,
+          "samples_ms": [
+            0.26153823852539065,
+            0.261598072052002,
+            0.2616016006469727,
+            0.26163679122924804,
+            0.2614467239379883
+          ]
+        },
+        {
+          "case": "torch_cslt_compress",
+          "task": "compress_same_input",
+          "median_ms": 2.0585903930664062,
+          "samples_ms": [
+            2.0674284362792967,
+            2.057005157470703,
+            2.0585903930664062,
+            2.054482879638672,
+            2.0648403930664063
+          ]
+        },
+        {
+          "case": "torch_python_cutlass_compress",
+          "task": "compress_same_input",
+          "median_ms": 3.647646789550781,
+          "samples_ms": [
+            3.651724548339844,
+            3.647646789550781,
+            3.647821044921875,
+            3.6472476196289065,
+            3.646335144042969
+          ]
+        },
+        {
+          "case": "cusparselt_strip_compress",
+          "task": "strip_prune_compress",
+          "median_ms": 2.164361267089844,
+          "samples_ms": [
+            2.1658665466308595,
+            2.164361267089844,
+            2.171049346923828,
+            2.1627027893066404,
+            2.1638758850097655
+          ]
+        },
+        {
+          "case": "cusparselt_tile_compress",
+          "task": "tile_prune_compress",
+          "median_ms": 2.169489288330078,
+          "samples_ms": [
+            2.169489288330078,
+            2.1694837951660153,
+            2.1676364135742188,
+            2.171397399902344,
+            2.1733868408203127
+          ]
+        },
+        {
+          "case": "torch_compile_cslt",
+          "task": "strip_prune_compress",
+          "median_ms": 2.6045196533203123,
+          "samples_ms": [
+            2.597984619140625,
+            2.597861328125,
+            2.60583740234375,
+            2.6049597167968748,
+            2.6045196533203123
+          ]
+        },
+        {
+          "case": "torch_native_greedy_bidirectional",
+          "task": "greedy_tile_bidirectional_pack_mask",
+          "median_ms": 0.33524864196777343,
+          "samples_ms": [
+            0.33511585235595703,
+            0.33525375366210936,
+            0.335412483215332,
+            0.3352025604248047,
+            0.33524864196777343
+          ]
+        }
+      ],
+      "packed_bytes": {
+        "cusparselt": 75497472,
+        "cutlass": 75497472
+      }
+    },
+    {
+      "shape": "16384x16384",
+      "validation": {
+        "cusparselt_strip": {
+          "passed": true
+        },
+        "cusparselt_tile": {
+          "passed": true
+        },
+        "cusparselt_compress": {
+          "passed": true,
+          "max_abs_error": 0.0037622451782226562,
+          "atol": 0.002,
+          "rtol": 0.002
+        },
+        "cutlass_compress": {
+          "passed": true,
+          "max_abs_error": 0.0037622451782226562,
+          "atol": 0.002,
+          "rtol": 0.002
+        },
+        "torch_topk_strip": {
+          "passed": true
+        },
+        "torch_compile_strip": {
+          "passed": true
+        },
+        "torch_cslt_compress": {
+          "passed": true,
+          "max_abs_error": 0.0037622451782226562,
+          "atol": 0.002,
+          "rtol": 0.002
+        },
+        "torch_python_cutlass_compress": {
+          "passed": true
+        },
+        "torch_native_cusparselt_format_probe": {
+          "passed": false,
+          "probe_shape": [
+            128,
+            128
+          ],
+          "max_abs_error": 0.7372794151306152,
+          "recompressed_control": {
+            "passed": true,
+            "max_abs_error": 0.00023806095123291016,
+            "atol": 0.002,
+            "rtol": 0.002
+          },
+          "timed": false
+        },
+        "tilelang_compress": {
+          "passed": true
+        },
+        "torch_native_greedy_bidirectional": {
+          "passed": true,
+          "nonzero_fraction": 0.49012771993875504
+        }
+      },
+      "results": [
+        {
+          "case": "cusparselt_strip",
+          "task": "strip_prune",
+          "median_ms": 0.5912966537475586,
+          "samples_ms": [
+            0.5911843109130859,
+            0.5911113739013671,
+            0.5912966537475586,
+            0.5929270553588867,
+            0.5915654373168946
+          ]
+        },
+        {
+          "case": "cusparselt_tile",
+          "task": "tile_prune",
+          "median_ms": 0.5963062286376953,
+          "samples_ms": [
+            0.5963062286376953,
+            0.5915155029296875,
+            0.6027542495727539,
+            0.5938150405883789,
+            0.6071043014526367
+          ]
+        },
+        {
+          "case": "torch_topk_strip",
+          "task": "strip_prune",
+          "median_ms": 95.62275390625,
+          "samples_ms": [
+            94.905673828125,
+            95.013330078125,
+            95.62275390625,
+            95.630517578125,
+            95.634677734375
+          ]
+        },
+        {
+          "case": "torch_compile_strip",
+          "task": "strip_prune",
+          "median_ms": 1.1017276763916015,
+          "samples_ms": [
+            1.0934432220458983,
+            1.0931858825683594,
+            1.1022428894042968,
+            1.1017276763916015,
+            1.101759033203125
+          ]
+        },
+        {
+          "case": "cusparselt_compress",
+          "task": "compress_same_input",
+          "median_ms": 9.301405029296875,
+          "samples_ms": [
+            9.362215576171874,
+            9.355162963867187,
+            9.2943212890625,
+            9.301405029296875,
+            9.297368164062501
+          ]
+        },
+        {
+          "case": "cutlass_compress",
+          "task": "compress_same_input",
+          "median_ms": 2.74438232421875,
+          "samples_ms": [
+            2.7238003540039064,
+            2.7238150024414063,
+            2.744483642578125,
+            2.7445657348632815,
+            2.74438232421875
+          ]
+        },
+        {
+          "case": "tilelang_compress",
+          "task": "compress_same_input",
+          "median_ms": 1.0200387573242187,
+          "samples_ms": [
+            1.0265958404541016,
+            1.028267822265625,
+            1.0184595489501953,
+            1.0200387573242187,
+            1.018152313232422
+          ]
+        },
+        {
+          "case": "torch_cslt_compress",
+          "task": "compress_same_input",
+          "median_ms": 9.36733642578125,
+          "samples_ms": [
+            9.424349365234374,
+            9.4140771484375,
+            9.36481689453125,
+            9.361991577148437,
+            9.36733642578125
+          ]
+        },
+        {
+          "case": "torch_python_cutlass_compress",
+          "task": "compress_same_input",
+          "median_ms": 14.52373046875,
+          "samples_ms": [
+            14.529238281249999,
+            14.528134765625001,
+            14.523310546875,
+            14.5213720703125,
+            14.52373046875
+          ]
+        },
+        {
+          "case": "cusparselt_strip_compress",
+          "task": "strip_prune_compress",
+          "median_ms": 9.926790771484374,
+          "samples_ms": [
+            9.984884643554688,
+            9.970036621093751,
+            9.926790771484374,
+            9.918357543945312,
+            9.918527221679687
+          ]
+        },
+        {
+          "case": "cusparselt_tile_compress",
+          "task": "tile_prune_compress",
+          "median_ms": 9.914904174804686,
+          "samples_ms": [
+            9.971176147460938,
+            9.964859619140626,
+            9.912351074218751,
+            9.914649047851563,
+            9.914904174804686
+          ]
+        },
+        {
+          "case": "torch_compile_cslt",
+          "task": "strip_prune_compress",
+          "median_ms": 10.6902783203125,
+          "samples_ms": [
+            10.731129150390625,
+            10.720523681640625,
+            10.681126708984376,
+            10.674713134765625,
+            10.6902783203125
+          ]
+        },
+        {
+          "case": "torch_native_greedy_bidirectional",
+          "task": "greedy_tile_bidirectional_pack_mask",
+          "median_ms": 1.3402940368652343,
+          "samples_ms": [
+            1.3263459777832032,
+            1.3467225646972656,
+            1.3373414611816405,
+            1.3836703491210938,
+            1.3402940368652343
+          ]
+        }
+      ],
+      "packed_bytes": {
+        "cusparselt": 301989888,
+        "cutlass": 301989888
+      }
+    },
+    {
+      "shape": "5120x16384",
+      "validation": {
+        "cusparselt_strip": {
+          "passed": true
+        },
+        "cusparselt_tile": {
+          "passed": true
+        },
+        "cusparselt_compress": {
+          "passed": true,
+          "max_abs_error": 0.0037097930908203125,
+          "atol": 0.002,
+          "rtol": 0.002
+        },
+        "cutlass_compress": {
+          "passed": true,
+          "max_abs_error": 0.0037097930908203125,
+          "atol": 0.002,
+          "rtol": 0.002
+        },
+        "torch_topk_strip": {
+          "passed": true
+        },
+        "torch_compile_strip": {
+          "passed": true
+        },
+        "torch_cslt_compress": {
+          "passed": true,
+          "max_abs_error": 0.0037097930908203125,
+          "atol": 0.002,
+          "rtol": 0.002
+        },
+        "torch_python_cutlass_compress": {
+          "passed": true
+        },
+        "torch_native_cusparselt_format_probe": {
+          "passed": false,
+          "probe_shape": [
+            128,
+            128
+          ],
+          "max_abs_error": 0.7652154564857483,
+          "recompressed_control": {
+            "passed": true,
+            "max_abs_error": 0.0002357959747314453,
+            "atol": 0.002,
+            "rtol": 0.002
+          },
+          "timed": false
+        },
+        "tilelang_compress": {
+          "passed": true
+        },
+        "torch_native_greedy_bidirectional": {
+          "passed": true,
+          "nonzero_fraction": 0.4901351809501648
+        }
+      },
+      "results": [
+        {
+          "case": "cusparselt_strip",
+          "task": "strip_prune",
+          "median_ms": 0.19028768539428711,
+          "samples_ms": [
+            0.19025056838989257,
+            0.19029727935791016,
+            0.19018400192260743,
+            0.19059551239013672,
+            0.19028768539428711
+          ]
+        },
+        {
+          "case": "cusparselt_tile",
+          "task": "tile_prune",
+          "median_ms": 0.1887548828125,
+          "samples_ms": [
+            0.1887548828125,
+            0.18739328384399415,
+            0.18984256744384767,
+            0.18737760543823243,
+            0.18983680725097657
+          ]
+        },
+        {
+          "case": "torch_topk_strip",
+          "task": "strip_prune",
+          "median_ms": 29.949091796875003,
+          "samples_ms": [
+            29.949091796875003,
+            29.897905273437498,
+            29.934067382812497,
+            29.95780029296875,
+            29.9642041015625
+          ]
+        },
+        {
+          "case": "torch_compile_strip",
+          "task": "strip_prune",
+          "median_ms": 0.3458268737792969,
+          "samples_ms": [
+            0.34584449768066405,
+            0.34584129333496094,
+            0.34579841613769535,
+            0.3458268737792969,
+            0.3458047866821289
+          ]
+        },
+        {
+          "case": "cusparselt_compress",
+          "task": "compress_same_input",
+          "median_ms": 2.6907867431640624,
+          "samples_ms": [
+            2.690599365234375,
+            2.6907867431640624,
+            2.6931466674804687,
+            2.6852593994140626,
+            2.692755126953125
+          ]
+        },
+        {
+          "case": "cutlass_compress",
+          "task": "compress_same_input",
+          "median_ms": 0.8772828674316406,
+          "samples_ms": [
+            0.8772415924072267,
+            0.8772259521484376,
+            0.8772828674316406,
+            0.8773423767089843,
+            0.8773785400390626
+          ]
+        },
+        {
+          "case": "tilelang_compress",
+          "task": "compress_same_input",
+          "median_ms": 0.3242697525024414,
+          "samples_ms": [
+            0.32434112548828126,
+            0.3242697525024414,
+            0.3241727828979492,
+            0.324288330078125,
+            0.32410945892333987
+          ]
+        },
+        {
+          "case": "torch_cslt_compress",
+          "task": "compress_same_input",
+          "median_ms": 2.67674560546875,
+          "samples_ms": [
+            2.6751849365234373,
+            2.6775415039062502,
+            2.677869567871094,
+            2.6750781249999998,
+            2.67674560546875
+          ]
+        },
+        {
+          "case": "torch_python_cutlass_compress",
+          "task": "compress_same_input",
+          "median_ms": 4.5996679687499995,
+          "samples_ms": [
+            4.599342651367188,
+            4.598367614746094,
+            4.599690246582031,
+            4.5999780273437505,
+            4.5996679687499995
+          ]
+        },
+        {
+          "case": "cusparselt_strip_compress",
+          "task": "strip_prune_compress",
+          "median_ms": 2.859022216796875,
+          "samples_ms": [
+            2.859022216796875,
+            2.8652377319335938,
+            2.858455810546875,
+            2.860625610351563,
+            2.8582339477539063
+          ]
+        },
+        {
+          "case": "cusparselt_tile_compress",
+          "task": "tile_prune_compress",
+          "median_ms": 2.861896667480469,
+          "samples_ms": [
+            2.8568234252929687,
+            2.861896667480469,
+            2.8638040161132814,
+            2.8607974243164063,
+            2.8643154907226562
+          ]
+        },
+        {
+          "case": "torch_compile_cslt",
+          "task": "strip_prune_compress",
+          "median_ms": 3.289262390136719,
+          "samples_ms": [
+            3.289262390136719,
+            3.2961328125000002,
+            3.2838357543945316,
+            3.2959268188476565,
+            3.2816732788085936
+          ]
+        },
+        {
+          "case": "torch_native_greedy_bidirectional",
+          "task": "greedy_tile_bidirectional_pack_mask",
+          "median_ms": 0.4204579162597656,
+          "samples_ms": [
+            0.4204579162597656,
+            0.43372863769531256,
+            0.4202268981933594,
+            0.4475414276123047,
+            0.4202755355834961
+          ]
+        }
+      ],
+      "packed_bytes": {
+        "cusparselt": 94371840,
+        "cutlass": 94371840
+      }
+    }
+  ]
+}

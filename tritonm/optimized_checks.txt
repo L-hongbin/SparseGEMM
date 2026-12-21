@@ -1,0 +1,51 @@
+test
+tritonm sparse decode torch.Size([10, 24, 256]) torch.float8_e4m3fn page 64 scales 0.75 1.25
+1 1 True 0.0
+2 1 True 0.001153
+3 1 True 0.001182
+4 1 True 0.001122
+31 2 True 0.001649
+32 2 True 0.001756
+33 2 True 0.001672
+63 3 True 0.001596
+64 4 True 0.001719
+65 1 True 0.001604
+17 2 False 0.021486
+67 3 False 0.021546
+129 1 False 0.022425
+511 4 False 0.024132
+4097 7 False 0.025347
+65535 8 False 0.026157
+/*1cb0*/                   UTCQMMA gdesc[UR12], gdesc[UR4], tmem[UR17], tmem[UR56], idesc[UR57], !UPT ;  /* 0x00ff38040c0075ea */
+/*1cc0*/                   UTCQMMA gdesc[UR20], gdesc[UR22], tmem[UR17], tmem[UR56], idesc[UR57], UPT ;  /* 0x00ff3816140075ea */
+/*1cd0*/                   UTCQMMA gdesc[UR26], gdesc[UR38], tmem[UR17], tmem[UR56], idesc[UR57], UPT ;  /* 0x00ff38261a0075ea */
+/*1ce0*/                   UTCQMMA gdesc[UR28], gdesc[UR40], tmem[UR17], tmem[UR56], idesc[UR57], UPT ;  /* 0x00ff38281c0075ea */
+/*1cf0*/                   UTCQMMA gdesc[UR30], gdesc[UR42], tmem[UR17], tmem[UR56], idesc[UR57], UPT ;  /* 0x00ff382a1e0075ea */
+/*1d00*/                   UTCQMMA gdesc[UR32], gdesc[UR44], tmem[UR17], tmem[UR56], idesc[UR57], UPT ;  /* 0x00ff382c200075ea */
+/*1d10*/                   UTCQMMA gdesc[UR34], gdesc[UR46], tmem[UR17], tmem[UR56], idesc[UR57], UPT ;  /* 0x00ff382e220075ea */
+/*1d20*/                   UTCQMMA gdesc[UR36], gdesc[UR48], tmem[UR17], tmem[UR56], idesc[UR57], UPT ;  /* 0x00ff3830240075ea */
+/*3b80*/                   UMOV UR57, 0x8410014 ;                                                        /* 0x0841001400397882 */
+/*3b90*/                   UTCQMMA tmem[UR52], gdesc[UR4], tmem[UR53], tmem[UR56], idesc[UR57], !UPT ;   /* 0x00ff3804340079ea */
+1 @%p87 tcgen05.mma.sp.cta_group::1.kind::f8f6f4 [%r644], [%r645], %rd144, [meta_addr], sparse_desc, %p86;
+9 /*1cb0*/                   UTCQMMA gdesc[UR12], gdesc[UR4], tmem[UR17], tmem[UR56], idesc[UR57], !UPT ;  /* 0x00ff38040c0075ea */
+registers 246 spills 0
+metadata
+Verified 6 position pairs x 4 KV heads x 16 groups, identity V, shuffled slots.
+prefill
+tritonm sparse prefill torch.Size([1, 24, 256]) torch.float8_e4m3fn
+1 0 0.0
+17 3 0.015765104442834854
+64 65 0.022127745673060417
+129 127 0.022253835573792458
+257 0 0.01805759035050869
+1 128 0.023417718708515167
+191 0 0.01748359575867653
+64 7 0.01937406323850155
+257 129 0.022260436788201332
+1 128 0.023649338632822037
+191 0 0.017570318654179573
+64 7 0.019117748364806175
+257 129 0.02222578041255474
+storage_test
+Unaligned decode and prefill agree exactly with aligned storage.
+Verified E4M3 saturation and non-unit scaling.

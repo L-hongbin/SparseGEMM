@@ -1,0 +1,94 @@
+fa4_sparse paged decode torch.Size([8, 24, 256]) torch.Size([9224, 128, 4, 256]) torch.Size([8, 1]) graph False
+Capture target prefill CUDA graph begin. backend=breakable, num_tokens=[32, 128, 256, 512, 1024, 2048, 3072, 4096, 8192], avail mem=79.90 GB
+fa4_sparse paged prefill torch.Size([8192, 24, 256]) torch.Size([9224, 128, 4, 256]) torch.Size([1, 64]) graph False
+Capture target prefill CUDA graph end. elapsed=6.78 s, mem usage=2.01 GB, avail mem=77.89 GB.
+Capture target decode CUDA graph begin. backend=full, num_tokens_per_req=1, bs=[1, 2, 4, 8], avail mem=77.89 GB
+fa4_sparse paged decode torch.Size([8, 24, 256]) torch.Size([9224, 128, 4, 256]) torch.Size([8, 64]) graph True
+fa4_sparse paged decode torch.Size([4, 24, 256]) torch.Size([9224, 128, 4, 256]) torch.Size([4, 64]) graph False
+fa4_sparse paged decode torch.Size([4, 24, 256]) torch.Size([9224, 128, 4, 256]) torch.Size([4, 64]) graph True
+fa4_sparse paged decode torch.Size([2, 24, 256]) torch.Size([9224, 128, 4, 256]) torch.Size([2, 64]) graph False
+fa4_sparse paged decode torch.Size([2, 24, 256]) torch.Size([9224, 128, 4, 256]) torch.Size([2, 64]) graph True
+fa4_sparse paged decode torch.Size([1, 24, 256]) torch.Size([9224, 128, 4, 256]) torch.Size([1, 64]) graph False
+fa4_sparse paged decode torch.Size([1, 24, 256]) torch.Size([9224, 128, 4, 256]) torch.Size([1, 64]) graph True
+Capture target decode CUDA graph end. elapsed=1.51 s, mem usage=0.02 GB, avail mem=77.86 GB.
+Prefill batch, #new-seq: 1, #new-token: 122, #cached-token: 0, full token usage: 0.00, mamba usage: 0.01, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: True, input throughput (token/s): 38.05
+Prefill batch, #new-seq: 1, #new-token: 1024, #cached-token: 0, full token usage: 0.00, mamba usage: 0.02, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: True, input throughput (token/s): 1065.46
+Decode batch, #running-req: 1, #full token: 1152, full token usage: 0.00, mamba num: 4, mamba usage: 0.02, cuda graph: True, gen throughput (token/s): 9.09, #queue-req: 0
+Prefill batch, #new-seq: 1, #new-token: 4096, #cached-token: 0, full token usage: 0.00, mamba usage: 0.02, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: True, input throughput (token/s): 6633.09
+Decode batch, #running-req: 1, #full token: 4224, full token usage: 0.00, mamba num: 4, mamba usage: 0.02, cuda graph: True, gen throughput (token/s): 88.32, #queue-req: 0
+Decode batch, #running-req: 1, #full token: 4224, full token usage: 0.00, mamba num: 4, mamba usage: 0.02, cuda graph: True, gen throughput (token/s): 128.20, #queue-req: 0
+Prefill batch, #new-seq: 8, #new-token: 8192, #cached-token: 0, full token usage: 0.01, mamba usage: 0.14, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: True, input throughput (token/s): 10687.77
+Decode batch, #running-req: 8, #full token: 9216, full token usage: 0.01, mamba num: 32, mamba usage: 0.14, cuda graph: True, gen throughput (token/s): 355.86, #queue-req: 0
+Decode batch, #running-req: 8, #full token: 0, full token usage: 0.00, mamba num: 0, mamba usage: 0.00, cuda graph: True, gen throughput (token/s): 978.31, #queue-req: 0
+Prefill batch, #new-seq: 4, #new-token: 16384, #cached-token: 0, full token usage: 0.03, mamba usage: 0.12, #running-req: 0, #queue-req: 0, #pending-token: 16384, cuda graph: False, input throughput (token/s): 128
+Prefill batch, #new-seq: 4, #new-token: 16384, #cached-token: 0, full token usage: 0.03, mamba usage: 0.14, #running-req: 4, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 60322.1
+Decode batch, #running-req: 8, #full token: 33792, full token usage: 0.03, mamba num: 32, mamba usage: 0.14, cuda graph: True, gen throughput (token/s): 229.83, #queue-req: 0
+Prefill batch, #new-seq: 1, #new-token: 1024, #cached-token: 0, full token usage: 0.00, mamba usage: 0.02, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: True, input throughput (token/s): 1620.85
+Decode batch, #running-req: 1, #full token: 1152, full token usage: 0.00, mamba num: 4, mamba usage: 0.02, cuda graph: True, gen throughput (token/s): 549.90, #queue-req: 0
+Decode batch, #running-req: 1, #full token: 1152, full token usage: 0.00, mamba num: 4, mamba usage: 0.02, cuda graph: True, gen throughput (token/s): 137.23, #queue-req: 0
+Prefill batch, #new-seq: 1, #new-token: 4096, #cached-token: 0, full token usage: 0.00, mamba usage: 0.02, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: True, input throughput (token/s): 6880.66
+Decode batch, #running-req: 1, #full token: 4224, full token usage: 0.00, mamba num: 4, mamba usage: 0.02, cuda graph: True, gen throughput (token/s): 90.52, #queue-req: 0
+Prefill batch, #new-seq: 8, #new-token: 8192, #cached-token: 0, full token usage: 0.01, mamba usage: 0.14, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: True, input throughput (token/s): 10819.44
+Decode batch, #running-req: 8, #full token: 9216, full token usage: 0.01, mamba num: 32, mamba usage: 0.14, cuda graph: True, gen throughput (token/s): 167.00, #queue-req: 0
+Decode batch, #running-req: 8, #full token: 9216, full token usage: 0.01, mamba num: 32, mamba usage: 0.14, cuda graph: True, gen throughput (token/s): 977.45, #queue-req: 0
+Prefill batch, #new-seq: 4, #new-token: 16384, #cached-token: 0, full token usage: 0.03, mamba usage: 0.12, #running-req: 0, #queue-req: 0, #pending-token: 16384, cuda graph: False, input throughput (token/s): 128
+Prefill batch, #new-seq: 4, #new-token: 16384, #cached-token: 0, full token usage: 0.03, mamba usage: 0.14, #running-req: 4, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 60196.7
+Decode batch, #running-req: 8, #full token: 33792, full token usage: 0.03, mamba num: 32, mamba usage: 0.14, cuda graph: True, gen throughput (token/s): 233.52, #queue-req: 0
+Decode batch, #running-req: 8, #full token: 0, full token usage: 0.00, mamba num: 0, mamba usage: 0.00, cuda graph: True, gen throughput (token/s): 905.78, #queue-req: 0
+Prefill batch, #new-seq: 1, #new-token: 1024, #cached-token: 0, full token usage: 0.00, mamba usage: 0.02, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: True, input throughput (token/s): 1633.48
+Decode batch, #running-req: 1, #full token: 1152, full token usage: 0.00, mamba num: 4, mamba usage: 0.02, cuda graph: True, gen throughput (token/s): 117.22, #queue-req: 0
+Prefill batch, #new-seq: 1, #new-token: 4096, #cached-token: 0, full token usage: 0.00, mamba usage: 0.02, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: True, input throughput (token/s): 6887.04
+Decode batch, #running-req: 1, #full token: 4224, full token usage: 0.00, mamba num: 4, mamba usage: 0.02, cuda graph: True, gen throughput (token/s): 91.65, #queue-req: 0
+Decode batch, #running-req: 1, #full token: 4224, full token usage: 0.00, mamba num: 4, mamba usage: 0.02, cuda graph: True, gen throughput (token/s): 128.35, #queue-req: 0
+Prefill batch, #new-seq: 8, #new-token: 8192, #cached-token: 0, full token usage: 0.01, mamba usage: 0.14, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: True, input throughput (token/s): 10826.47
+Decode batch, #running-req: 8, #full token: 9216, full token usage: 0.01, mamba num: 32, mamba usage: 0.14, cuda graph: True, gen throughput (token/s): 455.46, #queue-req: 0
+Prefill batch, #new-seq: 4, #new-token: 16384, #cached-token: 0, full token usage: 0.03, mamba usage: 0.12, #running-req: 0, #queue-req: 0, #pending-token: 16384, cuda graph: False, input throughput (token/s): 128
+Prefill batch, #new-seq: 4, #new-token: 16384, #cached-token: 0, full token usage: 0.03, mamba usage: 0.14, #running-req: 4, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 60659.6
+Decode batch, #running-req: 8, #full token: 33792, full token usage: 0.03, mamba num: 32, mamba usage: 0.14, cuda graph: True, gen throughput (token/s): 235.18, #queue-req: 0
+Decode batch, #running-req: 8, #full token: 33792, full token usage: 0.03, mamba num: 32, mamba usage: 0.14, cuda graph: True, gen throughput (token/s): 902.53, #queue-req: 0
+Prefill batch, #new-seq: 1, #new-token: 1024, #cached-token: 0, full token usage: 0.00, mamba usage: 0.02, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: True, input throughput (token/s): 1630.15
+Decode batch, #running-req: 1, #full token: 1152, full token usage: 0.00, mamba num: 4, mamba usage: 0.02, cuda graph: True, gen throughput (token/s): 415.33, #queue-req: 0
+Decode batch, #running-req: 1, #full token: 0, full token usage: 0.00, mamba num: 0, mamba usage: 0.00, cuda graph: True, gen throughput (token/s): 137.31, #queue-req: 0
+Prefill batch, #new-seq: 1, #new-token: 4096, #cached-token: 0, full token usage: 0.00, mamba usage: 0.02, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: True, input throughput (token/s): 6884.44
+Decode batch, #running-req: 1, #full token: 4224, full token usage: 0.00, mamba num: 4, mamba usage: 0.02, cuda graph: True, gen throughput (token/s): 88.82, #queue-req: 0
+Prefill batch, #new-seq: 8, #new-token: 8192, #cached-token: 0, full token usage: 0.01, mamba usage: 0.14, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: True, input throughput (token/s): 10786.26
+Decode batch, #running-req: 8, #full token: 9216, full token usage: 0.01, mamba num: 32, mamba usage: 0.14, cuda graph: True, gen throughput (token/s): 263.83, #queue-req: 0
+Decode batch, #running-req: 8, #full token: 9216, full token usage: 0.01, mamba num: 32, mamba usage: 0.14, cuda graph: True, gen throughput (token/s): 978.21, #queue-req: 0
+Prefill batch, #new-seq: 4, #new-token: 16384, #cached-token: 0, full token usage: 0.03, mamba usage: 0.12, #running-req: 0, #queue-req: 0, #pending-token: 16384, cuda graph: False, input throughput (token/s): 128
+Prefill batch, #new-seq: 4, #new-token: 16384, #cached-token: 0, full token usage: 0.03, mamba usage: 0.14, #running-req: 4, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 59737.3
+Decode batch, #running-req: 8, #full token: 33792, full token usage: 0.03, mamba num: 32, mamba usage: 0.14, cuda graph: True, gen throughput (token/s): 230.67, #queue-req: 0
+Prefill batch, #new-seq: 1, #new-token: 1024, #cached-token: 0, full token usage: 0.00, mamba usage: 0.02, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: True, input throughput (token/s): 1620.89
+Decode batch, #running-req: 1, #full token: 1152, full token usage: 0.00, mamba num: 4, mamba usage: 0.02, cuda graph: True, gen throughput (token/s): 675.42, #queue-req: 0
+Decode batch, #running-req: 1, #full token: 1152, full token usage: 0.00, mamba num: 4, mamba usage: 0.02, cuda graph: True, gen throughput (token/s): 137.26, #queue-req: 0
+Prefill batch, #new-seq: 1, #new-token: 4096, #cached-token: 0, full token usage: 0.00, mamba usage: 0.02, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: True, input throughput (token/s): 6869.85
+Decode batch, #running-req: 1, #full token: 4224, full token usage: 0.00, mamba num: 4, mamba usage: 0.02, cuda graph: True, gen throughput (token/s): 90.39, #queue-req: 0
+Decode batch, #running-req: 1, #full token: 0, full token usage: 0.00, mamba num: 0, mamba usage: 0.00, cuda graph: True, gen throughput (token/s): 128.38, #queue-req: 0
+Prefill batch, #new-seq: 8, #new-token: 8192, #cached-token: 0, full token usage: 0.01, mamba usage: 0.14, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: True, input throughput (token/s): 10748.48
+Decode batch, #running-req: 8, #full token: 9216, full token usage: 0.01, mamba num: 32, mamba usage: 0.14, cuda graph: True, gen throughput (token/s): 538.64, #queue-req: 0
+Prefill batch, #new-seq: 4, #new-token: 16384, #cached-token: 0, full token usage: 0.03, mamba usage: 0.12, #running-req: 0, #queue-req: 0, #pending-token: 16384, cuda graph: False, input throughput (token/s): 127
+Prefill batch, #new-seq: 4, #new-token: 16384, #cached-token: 0, full token usage: 0.03, mamba usage: 0.14, #running-req: 4, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 60192.2
+Decode batch, #running-req: 8, #full token: 33792, full token usage: 0.03, mamba num: 32, mamba usage: 0.14, cuda graph: True, gen throughput (token/s): 233.72, #queue-req: 0
+Decode batch, #running-req: 8, #full token: 33792, full token usage: 0.03, mamba num: 32, mamba usage: 0.14, cuda graph: True, gen throughput (token/s): 906.21, #queue-req: 0
+Prefill batch, #new-seq: 1, #new-token: 1024, #cached-token: 0, full token usage: 0.00, mamba usage: 0.02, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: True, input throughput (token/s): 1624.68
+Decode batch, #running-req: 1, #full token: 1152, full token usage: 0.00, mamba num: 4, mamba usage: 0.02, cuda graph: True, gen throughput (token/s): 271.20, #queue-req: 0
+Prefill batch, #new-seq: 1, #new-token: 4096, #cached-token: 0, full token usage: 0.00, mamba usage: 0.02, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: True, input throughput (token/s): 6871.37
+Decode batch, #running-req: 1, #full token: 4224, full token usage: 0.00, mamba num: 4, mamba usage: 0.02, cuda graph: True, gen throughput (token/s): 93.00, #queue-req: 0
+Decode batch, #running-req: 1, #full token: 4224, full token usage: 0.00, mamba num: 4, mamba usage: 0.02, cuda graph: True, gen throughput (token/s): 128.02, #queue-req: 0
+Prefill batch, #new-seq: 8, #new-token: 8192, #cached-token: 0, full token usage: 0.01, mamba usage: 0.14, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: True, input throughput (token/s): 10887.82
+Decode batch, #running-req: 8, #full token: 9216, full token usage: 0.01, mamba num: 32, mamba usage: 0.14, cuda graph: True, gen throughput (token/s): 360.03, #queue-req: 0
+Decode batch, #running-req: 8, #full token: 0, full token usage: 0.00, mamba num: 0, mamba usage: 0.00, cuda graph: True, gen throughput (token/s): 979.00, #queue-req: 0
+Prefill batch, #new-seq: 4, #new-token: 16384, #cached-token: 0, full token usage: 0.03, mamba usage: 0.12, #running-req: 0, #queue-req: 0, #pending-token: 16384, cuda graph: False, input throughput (token/s): 128
+Prefill batch, #new-seq: 4, #new-token: 16384, #cached-token: 0, full token usage: 0.03, mamba usage: 0.14, #running-req: 4, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 59590.7
+Decode batch, #running-req: 8, #full token: 33792, full token usage: 0.03, mamba num: 32, mamba usage: 0.14, cuda graph: True, gen throughput (token/s): 230.80, #queue-req: 0
+Prefill batch, #new-seq: 1, #new-token: 1024, #cached-token: 0, full token usage: 0.00, mamba usage: 0.02, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: True, input throughput (token/s): 1632.93
+Decode batch, #running-req: 1, #full token: 1152, full token usage: 0.00, mamba num: 4, mamba usage: 0.02, cuda graph: True, gen throughput (token/s): 549.71, #queue-req: 0
+Decode batch, #running-req: 1, #full token: 1152, full token usage: 0.00, mamba num: 4, mamba usage: 0.02, cuda graph: True, gen throughput (token/s): 137.22, #queue-req: 0
+Prefill batch, #new-seq: 1, #new-token: 4096, #cached-token: 0, full token usage: 0.00, mamba usage: 0.02, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: True, input throughput (token/s): 6869.80
+Decode batch, #running-req: 1, #full token: 4224, full token usage: 0.00, mamba num: 4, mamba usage: 0.02, cuda graph: True, gen throughput (token/s): 90.01, #queue-req: 0
+Prefill batch, #new-seq: 8, #new-token: 8192, #cached-token: 0, full token usage: 0.01, mamba usage: 0.14, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: True, input throughput (token/s): 10809.20
+Decode batch, #running-req: 8, #full token: 9216, full token usage: 0.01, mamba num: 32, mamba usage: 0.14, cuda graph: True, gen throughput (token/s): 167.69, #queue-req: 0
+Decode batch, #running-req: 8, #full token: 9216, full token usage: 0.01, mamba num: 32, mamba usage: 0.14, cuda graph: True, gen throughput (token/s): 976.09, #queue-req: 0
+Prefill batch, #new-seq: 4, #new-token: 16384, #cached-token: 0, full token usage: 0.03, mamba usage: 0.12, #running-req: 0, #queue-req: 0, #pending-token: 16384, cuda graph: False, input throughput (token/s): 127
+Prefill batch, #new-seq: 4, #new-token: 16384, #cached-token: 0, full token usage: 0.03, mamba usage: 0.14, #running-req: 4, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 60128.8
+Decode batch, #running-req: 8, #full token: 33792, full token usage: 0.03, mamba num: 32, mamba usage: 0.14, cuda graph: True, gen throughput (token/s): 232.25, #queue-req: 0
+Decode batch, #running-req: 8, #full token: 0, full token usage: 0.00, mamba num: 0, mamba usage: 0.00, cuda graph: True, gen throughput (token/s): 906.57, #queue-req: 0

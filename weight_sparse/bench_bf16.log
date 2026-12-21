@@ -1,0 +1,6 @@
+/fsx/lihongbin/sparse_gemm/weight_sparse/bench_bf16.py:17: UserWarning: torch._cslt_sparse_mm_search is deprecated and will be removed in a future PyTorch release. Please use torch._C._cusparselt.mm_search instead. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/sparse/cuda/cuSPARSELtOps.cpp:572.)
+  alg=torch._cslt_sparse_mm_search(weights[0],x.T,transpose_result=True)
+gate_up 69
+{'default': 35.886000841856, 'search': 34.707999477783844, 'alg': 69, 'relative_l2': 0.0}
+down 72
+{'default': 30.970667799313865, 'search': 32.54333386818568, 'alg': 72, 'relative_l2': 0.00018742235261015594}

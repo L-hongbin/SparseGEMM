@@ -1,0 +1,17 @@
+.quant_summary.txt
+LICENSE
+chat_template.jinja
+config.json
+generation_config.json
+hf_quant_config.json
+merges.txt
+model-00001-of-00003.safetensors
+model-00002-of-00003.safetensors
+model-00003-of-00003.safetensors
+model.safetensors.index.json
+preprocessor_config.json
+processor_config.json
+tokenizer.json
+tokenizer_config.json
+video_preprocessor_config.json
+vocab.json

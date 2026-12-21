@@ -1,0 +1,7 @@
+Using FP8 KV cache but no scaling factors provided. Defaulting to scaling factors of 1.0.
+KV Cache is allocated. dtype: torch.float8_e4m3fn, #tokens: 1180567, K size: 18.01 GB, V size: 18.01 GB
+tritonm sparse decode torch.Size([8, 24, 256]) torch.float8_e4m3fn page 1 scales 1.0 1.0
+tritonm sparse prefill torch.Size([16384, 24, 256]) torch.float8_e4m3fn
+POST /v1/chat/completions HTTP/1.1" 200 OK
+POST /v1/chat/completions HTTP/1.1" 200 OK
+POST /v1/chat/completions HTTP/1.1" 200 OK

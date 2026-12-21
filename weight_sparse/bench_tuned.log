@@ -1,0 +1,16 @@
+fp8 64 base error 0.0
+fp8 64 compact error 0.0
+fp8 64 fused error 0.0
+fp8 64 split2 error 0.0028452614787966013
+fp8 64 split4 error 0.00261540524661541
+fp8 64 fused256 error 0.0
+fp8 64 split2_256 error 0.0028452614787966013
+fp8 64 us [('base', 71.23), ('compact', 68.59), ('fused', 63.91), ('split2', 52.44), ('split4', 54.21), ('fused256', 64.95), ('split2_256', 53.47)]
+nvfp4 64 base error 0.0
+nvfp4 64 compact error 0.0
+nvfp4 64 fused error 0.0
+nvfp4 64 split2 error 0.002847981173545122
+nvfp4 64 split4 error 0.002634983044117689
+nvfp4 64 fused256 error 0.0
+nvfp4 64 split2_256 error 0.002847981173545122
+nvfp4 64 us [('base', 46.89), ('compact', 44.91), ('fused', 40.2), ('split2', 35.16), ('split4', 37.11), ('fused256', 41.45), ('split2_256', 36.31)]

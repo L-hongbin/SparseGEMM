@@ -1,0 +1,59 @@
+{
+  "model": "/fsx/lihongbin/model/Qwen3.8-27B-BF16-MLP-SparseGPT-2of4",
+  "log": "server.1797673643369809231.log",
+  "cmd": [
+    "/opt/sglang/bin/python",
+    "-m",
+    "weight_sparse.launch",
+    "--model-path",
+    "/fsx/lihongbin/model/Qwen3.8-27B-BF16-MLP-SparseGPT-2of4",
+    "--chat-template",
+    "/fsx/lihongbin/model/Qwen3.8-27B/chat_template.jinja",
+    "--port",
+    "31205",
+    "--host",
+    "127.0.0.1",
+    "--served-model-name",
+    "q38",
+    "--max-running-requests",
+    "64",
+    "--cuda-graph-max-bs",
+    "64",
+    "--mem-fraction-static",
+    "0.86",
+    "--disable-radix-cache",
+    "--max-mamba-cache-size",
+    "80",
+    "--max-total-tokens",
+    "327680",
+    "--context-length",
+    "40960",
+    "--cuda-graph-bs",
+    "1",
+    "32",
+    "64",
+    "--disable-piecewise-cuda-graph"
+  ],
+  "batch": 64,
+  "length": 2048,
+  "rounds": [
+    {
+      "seconds": 28.641112962999614,
+      "tokens": 131072,
+      "tps": 4576.3584735456
+    },
+    {
+      "seconds": 28.698821894999128,
+      "tokens": 131072,
+      "tps": 4567.156118099739
+    },
+    {
+      "seconds": 28.78121192700928,
+      "tokens": 131072,
+      "tps": 4554.082028665288
+    }
+  ],
+  "tps": 4567.156118099739,
+  "dense": 3988.234936242342,
+  "delta_pct": 14.515724151467557
+}

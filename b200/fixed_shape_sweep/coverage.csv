@@ -1,0 +1,271 @@
+precision,shape,mode,status,reason
+bf16,4096x4096x4096,dense_full,measured,
+bf16,4096x4096x4096,sparse,measured,
+bf16,4096x4096x4096,cutlass,measured,
+bf16,4096x4096x4096,tilelang,measured,
+bf16,4096x4096x4096,torch,measured,
+bf16,4096x4096x4096,torch_cutlass,unsupported_in_this_build,BF16 operator requires compute capability 8.x
+bf16,5120x4096x16384,dense_full,measured,
+bf16,5120x4096x16384,sparse,measured,
+bf16,5120x4096x16384,cutlass,measured,
+bf16,5120x4096x16384,tilelang,measured,
+bf16,5120x4096x16384,torch,measured,
+bf16,5120x4096x16384,torch_cutlass,unsupported_in_this_build,BF16 operator requires compute capability 8.x
+bf16,2048x8192x8192,dense_full,measured,
+bf16,2048x8192x8192,sparse,measured,
+bf16,2048x8192x8192,cutlass,measured,
+bf16,2048x8192x8192,tilelang,measured,
+bf16,2048x8192x8192,torch,measured,
+bf16,2048x8192x8192,torch_cutlass,unsupported_in_this_build,BF16 operator requires compute capability 8.x
+bf16,8192x8192x8192,dense_full,measured,
+bf16,8192x8192x8192,sparse,measured,
+bf16,8192x8192x8192,cutlass,measured,
+bf16,8192x8192x8192,tilelang,measured,
+bf16,8192x8192x8192,torch,measured,
+bf16,8192x8192x8192,torch_cutlass,unsupported_in_this_build,BF16 operator requires compute capability 8.x
+bf16,16384x8192x8192,dense_full,measured,
+bf16,16384x8192x8192,sparse,measured,
+bf16,16384x8192x8192,cutlass,measured,
+bf16,16384x8192x8192,tilelang,measured,
+bf16,16384x8192x8192,torch,measured,
+bf16,16384x8192x8192,torch_cutlass,unsupported_in_this_build,BF16 operator requires compute capability 8.x
+bf16,32768x8192x8192,dense_full,measured,
+bf16,32768x8192x8192,sparse,measured,
+bf16,32768x8192x8192,cutlass,measured,
+bf16,32768x8192x8192,tilelang,measured,
+bf16,32768x8192x8192,torch,measured,
+bf16,32768x8192x8192,torch_cutlass,unsupported_in_this_build,BF16 operator requires compute capability 8.x
+bf16,65536x8192x8192,dense_full,measured,
+bf16,65536x8192x8192,sparse,measured,
+bf16,65536x8192x8192,cutlass,measured,
+bf16,65536x8192x8192,tilelang,measured,
+bf16,65536x8192x8192,torch,measured,
+bf16,65536x8192x8192,torch_cutlass,unsupported_in_this_build,BF16 operator requires compute capability 8.x
+bf16,131072x8192x8192,dense_full,measured,
+bf16,131072x8192x8192,sparse,measured,
+bf16,131072x8192x8192,cutlass,measured,
+bf16,131072x8192x8192,tilelang,measured,
+bf16,131072x8192x8192,torch,measured,
+bf16,131072x8192x8192,torch_cutlass,unsupported_in_this_build,BF16 operator requires compute capability 8.x
+bf16,262144x8192x8192,dense_full,measured,
+bf16,262144x8192x8192,sparse,measured,
+bf16,262144x8192x8192,cutlass,measured,
+bf16,262144x8192x8192,tilelang,measured,
+bf16,262144x8192x8192,torch,measured,
+bf16,262144x8192x8192,torch_cutlass,unsupported_in_this_build,BF16 operator requires compute capability 8.x
+bf16,2048x16384x16384,dense_full,measured,
+bf16,2048x16384x16384,sparse,measured,
+bf16,2048x16384x16384,cutlass,measured,
+bf16,2048x16384x16384,tilelang,measured,
+bf16,2048x16384x16384,torch,measured,
+bf16,2048x16384x16384,torch_cutlass,unsupported_in_this_build,BF16 operator requires compute capability 8.x
+bf16,8192x16384x16384,dense_full,measured,
+bf16,8192x16384x16384,sparse,measured,
+bf16,8192x16384x16384,cutlass,measured,
+bf16,8192x16384x16384,tilelang,measured,
+bf16,8192x16384x16384,torch,measured,
+bf16,8192x16384x16384,torch_cutlass,unsupported_in_this_build,BF16 operator requires compute capability 8.x
+bf16,16384x16384x16384,dense_full,measured,
+bf16,16384x16384x16384,sparse,measured,
+bf16,16384x16384x16384,cutlass,measured,
+bf16,16384x16384x16384,tilelang,measured,
+bf16,16384x16384x16384,torch,measured,
+bf16,16384x16384x16384,torch_cutlass,unsupported_in_this_build,BF16 operator requires compute capability 8.x
+bf16,32768x16384x16384,dense_full,measured,
+bf16,32768x16384x16384,sparse,measured,
+bf16,32768x16384x16384,cutlass,measured,
+bf16,32768x16384x16384,tilelang,measured,
+bf16,32768x16384x16384,torch,measured,
+bf16,32768x16384x16384,torch_cutlass,unsupported_in_this_build,BF16 operator requires compute capability 8.x
+bf16,65536x16384x16384,dense_full,measured,
+bf16,65536x16384x16384,sparse,measured,
+bf16,65536x16384x16384,cutlass,measured,
+bf16,65536x16384x16384,tilelang,measured,
+bf16,65536x16384x16384,torch,measured,
+bf16,65536x16384x16384,torch_cutlass,unsupported_in_this_build,BF16 operator requires compute capability 8.x
+bf16,131072x16384x16384,dense_full,measured,
+bf16,131072x16384x16384,sparse,measured,
+bf16,131072x16384x16384,cutlass,measured,
+bf16,131072x16384x16384,tilelang,measured,
+bf16,131072x16384x16384,torch,measured,
+bf16,131072x16384x16384,torch_cutlass,unsupported_in_this_build,BF16 operator requires compute capability 8.x
+fp8,4096x4096x4096,dense_full,measured,
+fp8,4096x4096x4096,sparse,measured,
+fp8,4096x4096x4096,cutlass,measured,
+fp8,4096x4096x4096,tilelang,measured,
+fp8,4096x4096x4096,torch,measured,
+fp8,4096x4096x4096,torch_cutlass,unsupported_in_this_build,input dtype rejected by SparseSemiStructuredTensorCUTLASS
+fp8,5120x4096x16384,dense_full,measured,
+fp8,5120x4096x16384,sparse,measured,
+fp8,5120x4096x16384,cutlass,measured,
+fp8,5120x4096x16384,tilelang,measured,
+fp8,5120x4096x16384,torch,measured,
+fp8,5120x4096x16384,torch_cutlass,unsupported_in_this_build,input dtype rejected by SparseSemiStructuredTensorCUTLASS
+fp8,2048x8192x8192,dense_full,measured,
+fp8,2048x8192x8192,sparse,measured,
+fp8,2048x8192x8192,cutlass,measured,
+fp8,2048x8192x8192,tilelang,measured,
+fp8,2048x8192x8192,torch,measured,
+fp8,2048x8192x8192,torch_cutlass,unsupported_in_this_build,input dtype rejected by SparseSemiStructuredTensorCUTLASS
+fp8,8192x8192x8192,dense_full,measured,
+fp8,8192x8192x8192,sparse,measured,
+fp8,8192x8192x8192,cutlass,measured,
+fp8,8192x8192x8192,tilelang,measured,
+fp8,8192x8192x8192,torch,measured,
+fp8,8192x8192x8192,torch_cutlass,unsupported_in_this_build,input dtype rejected by SparseSemiStructuredTensorCUTLASS
+fp8,16384x8192x8192,dense_full,measured,
+fp8,16384x8192x8192,sparse,measured,
+fp8,16384x8192x8192,cutlass,measured,
+fp8,16384x8192x8192,tilelang,measured,
+fp8,16384x8192x8192,torch,measured,
+fp8,16384x8192x8192,torch_cutlass,unsupported_in_this_build,input dtype rejected by SparseSemiStructuredTensorCUTLASS
+fp8,32768x8192x8192,dense_full,measured,
+fp8,32768x8192x8192,sparse,measured,
+fp8,32768x8192x8192,cutlass,measured,
+fp8,32768x8192x8192,tilelang,measured,
+fp8,32768x8192x8192,torch,measured,
+fp8,32768x8192x8192,torch_cutlass,unsupported_in_this_build,input dtype rejected by SparseSemiStructuredTensorCUTLASS
+fp8,65536x8192x8192,dense_full,measured,
+fp8,65536x8192x8192,sparse,measured,
+fp8,65536x8192x8192,cutlass,measured,
+fp8,65536x8192x8192,tilelang,measured,
+fp8,65536x8192x8192,torch,measured,
+fp8,65536x8192x8192,torch_cutlass,unsupported_in_this_build,input dtype rejected by SparseSemiStructuredTensorCUTLASS
+fp8,131072x8192x8192,dense_full,measured,
+fp8,131072x8192x8192,sparse,measured,
+fp8,131072x8192x8192,cutlass,measured,
+fp8,131072x8192x8192,tilelang,measured,
+fp8,131072x8192x8192,torch,measured,
+fp8,131072x8192x8192,torch_cutlass,unsupported_in_this_build,input dtype rejected by SparseSemiStructuredTensorCUTLASS
+fp8,262144x8192x8192,dense_full,measured,
+fp8,262144x8192x8192,sparse,measured,
+fp8,262144x8192x8192,cutlass,measured,
+fp8,262144x8192x8192,tilelang,measured,
+fp8,262144x8192x8192,torch,measured,
+fp8,262144x8192x8192,torch_cutlass,unsupported_in_this_build,input dtype rejected by SparseSemiStructuredTensorCUTLASS
+fp8,2048x16384x16384,dense_full,measured,
+fp8,2048x16384x16384,sparse,measured,
+fp8,2048x16384x16384,cutlass,measured,
+fp8,2048x16384x16384,tilelang,measured,
+fp8,2048x16384x16384,torch,measured,
+fp8,2048x16384x16384,torch_cutlass,unsupported_in_this_build,input dtype rejected by SparseSemiStructuredTensorCUTLASS
+fp8,8192x16384x16384,dense_full,measured,
+fp8,8192x16384x16384,sparse,measured,
+fp8,8192x16384x16384,cutlass,measured,
+fp8,8192x16384x16384,tilelang,measured,
+fp8,8192x16384x16384,torch,measured,
+fp8,8192x16384x16384,torch_cutlass,unsupported_in_this_build,input dtype rejected by SparseSemiStructuredTensorCUTLASS
+fp8,16384x16384x16384,dense_full,measured,
+fp8,16384x16384x16384,sparse,measured,
+fp8,16384x16384x16384,cutlass,measured,
+fp8,16384x16384x16384,tilelang,measured,
+fp8,16384x16384x16384,torch,measured,
+fp8,16384x16384x16384,torch_cutlass,unsupported_in_this_build,input dtype rejected by SparseSemiStructuredTensorCUTLASS
+fp8,32768x16384x16384,dense_full,measured,
+fp8,32768x16384x16384,sparse,measured,
+fp8,32768x16384x16384,cutlass,measured,
+fp8,32768x16384x16384,tilelang,measured,
+fp8,32768x16384x16384,torch,measured,
+fp8,32768x16384x16384,torch_cutlass,unsupported_in_this_build,input dtype rejected by SparseSemiStructuredTensorCUTLASS
+fp8,65536x16384x16384,dense_full,measured,
+fp8,65536x16384x16384,sparse,measured,
+fp8,65536x16384x16384,cutlass,measured,
+fp8,65536x16384x16384,tilelang,measured,
+fp8,65536x16384x16384,torch,measured,
+fp8,65536x16384x16384,torch_cutlass,unsupported_in_this_build,input dtype rejected by SparseSemiStructuredTensorCUTLASS
+fp8,131072x16384x16384,dense_full,measured,
+fp8,131072x16384x16384,sparse,measured,
+fp8,131072x16384x16384,cutlass,measured,
+fp8,131072x16384x16384,tilelang,measured,
+fp8,131072x16384x16384,torch,measured,
+fp8,131072x16384x16384,torch_cutlass,unsupported_in_this_build,input dtype rejected by SparseSemiStructuredTensorCUTLASS
+fp4,4096x4096x4096,dense_full,measured,
+fp4,4096x4096x4096,sparse,measured,
+fp4,4096x4096x4096,cutlass,measured,
+fp4,4096x4096x4096,tilelang,unsupported_in_this_build,layout inference KeyError: float4_e2m1fn
+fp4,4096x4096x4096,torch,unsupported_in_this_build,packed FP4 dtype rejected by _cslt_compress
+fp4,4096x4096x4096,torch_cutlass,unsupported_in_this_build,input dtype rejected by SparseSemiStructuredTensorCUTLASS
+fp4,5120x4096x16384,dense_full,measured,
+fp4,5120x4096x16384,sparse,measured,
+fp4,5120x4096x16384,cutlass,measured,
+fp4,5120x4096x16384,tilelang,unsupported_in_this_build,layout inference KeyError: float4_e2m1fn
+fp4,5120x4096x16384,torch,unsupported_in_this_build,packed FP4 dtype rejected by _cslt_compress
+fp4,5120x4096x16384,torch_cutlass,unsupported_in_this_build,input dtype rejected by SparseSemiStructuredTensorCUTLASS
+fp4,2048x8192x8192,dense_full,measured,
+fp4,2048x8192x8192,sparse,measured,
+fp4,2048x8192x8192,cutlass,measured,
+fp4,2048x8192x8192,tilelang,unsupported_in_this_build,layout inference KeyError: float4_e2m1fn
+fp4,2048x8192x8192,torch,unsupported_in_this_build,packed FP4 dtype rejected by _cslt_compress
+fp4,2048x8192x8192,torch_cutlass,unsupported_in_this_build,input dtype rejected by SparseSemiStructuredTensorCUTLASS
+fp4,8192x8192x8192,dense_full,measured,
+fp4,8192x8192x8192,sparse,measured,
+fp4,8192x8192x8192,cutlass,measured,
+fp4,8192x8192x8192,tilelang,unsupported_in_this_build,layout inference KeyError: float4_e2m1fn
+fp4,8192x8192x8192,torch,unsupported_in_this_build,packed FP4 dtype rejected by _cslt_compress
+fp4,8192x8192x8192,torch_cutlass,unsupported_in_this_build,input dtype rejected by SparseSemiStructuredTensorCUTLASS
+fp4,16384x8192x8192,dense_full,measured,
+fp4,16384x8192x8192,sparse,measured,
+fp4,16384x8192x8192,cutlass,measured,
+fp4,16384x8192x8192,tilelang,unsupported_in_this_build,layout inference KeyError: float4_e2m1fn
+fp4,16384x8192x8192,torch,unsupported_in_this_build,packed FP4 dtype rejected by _cslt_compress
+fp4,16384x8192x8192,torch_cutlass,unsupported_in_this_build,input dtype rejected by SparseSemiStructuredTensorCUTLASS
+fp4,32768x8192x8192,dense_full,measured,
+fp4,32768x8192x8192,sparse,measured,
+fp4,32768x8192x8192,cutlass,measured,
+fp4,32768x8192x8192,tilelang,unsupported_in_this_build,layout inference KeyError: float4_e2m1fn
+fp4,32768x8192x8192,torch,unsupported_in_this_build,packed FP4 dtype rejected by _cslt_compress
+fp4,32768x8192x8192,torch_cutlass,unsupported_in_this_build,input dtype rejected by SparseSemiStructuredTensorCUTLASS
+fp4,65536x8192x8192,dense_full,measured,
+fp4,65536x8192x8192,sparse,measured,
+fp4,65536x8192x8192,cutlass,measured,
+fp4,65536x8192x8192,tilelang,unsupported_in_this_build,layout inference KeyError: float4_e2m1fn
+fp4,65536x8192x8192,torch,unsupported_in_this_build,packed FP4 dtype rejected by _cslt_compress
+fp4,65536x8192x8192,torch_cutlass,unsupported_in_this_build,input dtype rejected by SparseSemiStructuredTensorCUTLASS
+fp4,131072x8192x8192,dense_full,measured,
+fp4,131072x8192x8192,sparse,measured,
+fp4,131072x8192x8192,cutlass,measured,
+fp4,131072x8192x8192,tilelang,unsupported_in_this_build,layout inference KeyError: float4_e2m1fn
+fp4,131072x8192x8192,torch,unsupported_in_this_build,packed FP4 dtype rejected by _cslt_compress
+fp4,131072x8192x8192,torch_cutlass,unsupported_in_this_build,input dtype rejected by SparseSemiStructuredTensorCUTLASS
+fp4,262144x8192x8192,dense_full,measured,
+fp4,262144x8192x8192,sparse,measured,
+fp4,262144x8192x8192,cutlass,measured,
+fp4,262144x8192x8192,tilelang,unsupported_in_this_build,layout inference KeyError: float4_e2m1fn
+fp4,262144x8192x8192,torch,unsupported_in_this_build,packed FP4 dtype rejected by _cslt_compress
+fp4,262144x8192x8192,torch_cutlass,unsupported_in_this_build,input dtype rejected by SparseSemiStructuredTensorCUTLASS
+fp4,2048x16384x16384,dense_full,measured,
+fp4,2048x16384x16384,sparse,measured,
+fp4,2048x16384x16384,cutlass,measured,
+fp4,2048x16384x16384,tilelang,unsupported_in_this_build,layout inference KeyError: float4_e2m1fn
+fp4,2048x16384x16384,torch,unsupported_in_this_build,packed FP4 dtype rejected by _cslt_compress
+fp4,2048x16384x16384,torch_cutlass,unsupported_in_this_build,input dtype rejected by SparseSemiStructuredTensorCUTLASS
+fp4,8192x16384x16384,dense_full,measured,
+fp4,8192x16384x16384,sparse,measured,
+fp4,8192x16384x16384,cutlass,measured,
+fp4,8192x16384x16384,tilelang,unsupported_in_this_build,layout inference KeyError: float4_e2m1fn
+fp4,8192x16384x16384,torch,unsupported_in_this_build,packed FP4 dtype rejected by _cslt_compress
+fp4,8192x16384x16384,torch_cutlass,unsupported_in_this_build,input dtype rejected by SparseSemiStructuredTensorCUTLASS
+fp4,16384x16384x16384,dense_full,measured,
+fp4,16384x16384x16384,sparse,measured,
+fp4,16384x16384x16384,cutlass,measured,
+fp4,16384x16384x16384,tilelang,unsupported_in_this_build,layout inference KeyError: float4_e2m1fn
+fp4,16384x16384x16384,torch,unsupported_in_this_build,packed FP4 dtype rejected by _cslt_compress
+fp4,16384x16384x16384,torch_cutlass,unsupported_in_this_build,input dtype rejected by SparseSemiStructuredTensorCUTLASS
+fp4,32768x16384x16384,dense_full,measured,
+fp4,32768x16384x16384,sparse,measured,
+fp4,32768x16384x16384,cutlass,measured,
+fp4,32768x16384x16384,tilelang,unsupported_in_this_build,layout inference KeyError: float4_e2m1fn
+fp4,32768x16384x16384,torch,unsupported_in_this_build,packed FP4 dtype rejected by _cslt_compress
+fp4,32768x16384x16384,torch_cutlass,unsupported_in_this_build,input dtype rejected by SparseSemiStructuredTensorCUTLASS
+fp4,65536x16384x16384,dense_full,measured,
+fp4,65536x16384x16384,sparse,measured,
+fp4,65536x16384x16384,cutlass,measured,
+fp4,65536x16384x16384,tilelang,unsupported_in_this_build,layout inference KeyError: float4_e2m1fn
+fp4,65536x16384x16384,torch,unsupported_in_this_build,packed FP4 dtype rejected by _cslt_compress
+fp4,65536x16384x16384,torch_cutlass,unsupported_in_this_build,input dtype rejected by SparseSemiStructuredTensorCUTLASS
+fp4,131072x16384x16384,dense_full,measured,
+fp4,131072x16384x16384,sparse,measured,
+fp4,131072x16384x16384,cutlass,measured,
+fp4,131072x16384x16384,tilelang,unsupported_in_this_build,layout inference KeyError: float4_e2m1fn
+fp4,131072x16384x16384,torch,unsupported_in_this_build,packed FP4 dtype rejected by _cslt_compress
+fp4,131072x16384x16384,torch_cutlass,unsupported_in_this_build,input dtype rejected by SparseSemiStructuredTensorCUTLASS

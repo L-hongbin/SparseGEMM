@@ -1,0 +1,25 @@
+tritonm torch.float8_e4m3fn
+0x8410014
+/*38f0*/                   UTCQMMA tmem[UR53], gdesc[UR4], tmem[UR54], tmem[UR58], idesc[UR59], !UPT ;   /* 0x00ff3a04350079ea */
+1 @%p88 tcgen05.mma.sp.cta_group::1.kind::f8f6f4 [%r674], [packed_addr], %rd137, [meta_addr], sparse_desc, %p87;
+9 /*1cd0*/                   UTCQMMA gdesc[UR4], gdesc[UR12], tmem[UR20], tmem[UR18], idesc[UR19], !UPT ;  /* 0x00ff120c040075ea */
+registers 248 spills 0
+FA4_sparse torch.float8_e4m3fn O and LSE bit equal
+tritonm torch.bfloat16
+0x8410494
+/*3be0*/                   UTCHMMA tmem[UR75], gdesc[UR70], tmem[UR74], tmem[UR68], idesc[UR69], !UPT ;  /* 0x00ff44464b0079ea */
+/*3c00*/                   UTCHMMA tmem[UR75], gdesc[UR14], tmem[UR74], tmem[UR76], idesc[UR77], UPT ;   /* 0x00ff4c0e4b0079ea */
+2 @%p88 tcgen05.mma.sp.cta_group::1.kind::f16 [%r663], [packed_addr], %rd180, [meta_addr], sparse_desc, %p87;
+18 /*1c80*/                   UTCHMMA gdesc[UR68], gdesc[UR70], tmem[UR5], tmem[UR72], idesc[UR73], !UPT ;  /* 0x00ff4846440075ea */
+registers 255 spills 4
+FA4_sparse torch.bfloat16 O and LSE bit equal
+cutlass___call____fa4_FlashAttentionForwardSm100_True_True_True_True_TrueFlashAttentionForwardSm100_object_at__Tensorgmemoi64i64i641_Tensorgmemoi64i64i641_Tensorgmemoi64i64i641_Ten.sm_100a.cubin
+UR37
+0x8410014
+sparse_bit=1
+/*3030*/                   UTCQMMA tmem[UR10], gdesc[UR14], tmem[UR11], tmem[UR36], idesc[UR37], UP0
+cutlass___call____fa4_FlashAttentionForwardSm100_True_False_True_True_TrueFlashAttentionForwardSm100_object_at__Tensorgmemoi64i64i641_Tensorgmemoi64i64i641_Tensorgmemoi64i64i641_Te.sm_100a.cubin
+UR11
+0x8410494
+sparse_bit=1
+/*40a0*/                   UTCHMMA tmem[UR7], gdesc[UR20], tmem[UR8], tmem[UR10], idesc[UR11], UP0

@@ -1,0 +1,6 @@
+BITS=4
+        /*3340*/                   UTCOMMA.4X gdesc[UR48], gdesc[UR50], tmem[UR15], tmem[UR46], idesc[UR47], tmem[UR10], UP2 ;
+        /*3370*/                   UTCOMMA.4X gdesc[UR42], gdesc[UR44], tmem[UR15], tmem[UR40], idesc[UR41], tmem[UR8], UPT ;
+BITS=8
+        /*3210*/                   UTCQMMA gdesc[UR38], gdesc[UR40], tmem[UR16], tmem[UR36], idesc[UR37], tmem[UR10], UP2 ;
+        /*3240*/                   UTCQMMA gdesc[UR56], gdesc[UR58], tmem[UR16], tmem[UR34], idesc[UR35], tmem[UR8], UPT ;

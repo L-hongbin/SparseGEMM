@@ -1,0 +1,27 @@
+Traceback (most recent call last):
+  File "/fsx/lihongbin/sparse_gemm/eval38/score.py", line 192, in <module>
+    while not score():
+              ^^^^^^^
+  File "/fsx/lihongbin/sparse_gemm/eval38/score.py", line 145, in score
+    subprocess.run(
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['bash', 'omni.sh', 'fp8_mlp_xhigh_extra']' returned non-zero exit status 1.
+Traceback (most recent call last):
+  File "/fsx/lihongbin/sparse_gemm/eval38/score.py", line 192, in <module>
+    while not score():
+              ^^^^^^^
+  File "/fsx/lihongbin/sparse_gemm/eval38/score.py", line 145, in score
+    subprocess.run(
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['bash', 'omni.sh', 'fp8_mlp_xhigh_extra']' returned non-zero exit status 1.
+Traceback (most recent call last):
+  File "/fsx/lihongbin/sparse_gemm/eval38/score.py", line 192, in <module>
+    while not score():
+              ^^^^^^^
+  File "/fsx/lihongbin/sparse_gemm/eval38/score.py", line 145, in score
+    subprocess.run(
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['bash', 'omni.sh', 'fp8_mlp_xhigh_extra']' returned non-zero exit status 1.
