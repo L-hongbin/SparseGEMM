@@ -2,7 +2,7 @@
 
 from pathlib import Path
 import os, json, time, sys, subprocess, fcntl
-from weight24 import TAG, MODEL, COUNTS, worker, GEMM, BASE, SUFFIX
+from weight24 import TAG, MODEL, COUNTS, worker, GEMM, BASE, SUFFIX, BITS, DOWN_ONLY
 from score_xhigh import grade_task
 
 
@@ -32,7 +32,7 @@ def update():
             assert d["gemm"] == GEMM and d["mlp_sparse_operand"] == "weight"
             assert d["params"]["reasoning_effort"] == "xhigh"
             assert d["params"]["max_tokens"] == (131072 if task == "lcb" else 65536)
-            if SUFFIX:
+            if SUFFIX and BITS != 16:
                 assert d["weight_implementation"] == "split2_acc"
             gpus.add(d["gpu"])
         for gpu in gpus:
