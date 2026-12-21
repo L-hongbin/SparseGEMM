@@ -4,10 +4,11 @@ import collections, fcntl, gzip, json, statistics, time, sys
 import requests
 from queue_sparse8 import start, stop, busy
 from sparse8 import ROOT
-from weight24 import switch, verify_projections, MODEL, BITS, KIND, SUFFIX, IMPL
+from weight24 import switch, verify_projections, MODEL, BITS, KIND, SUFFIX, IMPL, DOWN_ONLY
 import perf_xhigh_final as bench
 
 OUT = ROOT / "weight_sparse"
+GPU = int(__import__("os").environ.get("Q38_GPU", "5"))
 if IMPL != "baseline":
     assert BITS != 16 and IMPL in ("split2", "split2_acc", "fused")
     SUFFIX += "_" + IMPL
@@ -80,9 +81,8 @@ def audit_trace(path):
             pending = None
     assert pending is None
     assert len(launches) > 0 and len(stages) == len(launches) + 1
-    assert all(
-        counts == {"gate_up_proj": 64, "down_proj": 64} for counts in stages.values()
-    )
+    expected = {"down_proj": 64} if DOWN_ONLY else {"gate_up_proj": 64, "down_proj": 64}
+    assert all(counts == expected for counts in stages.values())
     (OUT / f"inference_trace{SUFFIX}.json").write_text(
         json.dumps(
             dict(
@@ -95,14 +95,15 @@ def audit_trace(path):
             indent=2,
         )
     )
-    assert kernels and (BITS != 16 or len(cslt) >= 128)
+    assert kernels and (BITS != 16 or len(cslt) >= (64 if DOWN_ONLY else 128))
 
 
 def main():
     ids = bench.prompts()
-    while busy([5]):
+    while busy([GPU]):
         time.sleep(10)
     args, env = bench.launch(KIND, "dense")
+    env["CUDA_VISIBLE_DEVICES"] = str(GPU)
     args = switch(args, env)
     log = OUT / f"server{SUFFIX}.{time.time_ns()}.log"
     proc = start(args, log, env, ROOT)

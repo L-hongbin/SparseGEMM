@@ -18,6 +18,7 @@ def install():
     if getattr(original, "_weight_low", False):
         return
     seen = set()
+    down_only = os.getenv("Q38_DOWN_ONLY") == "1"
 
     @wraps(original)
     def forward(self, x):
@@ -39,15 +40,16 @@ def install():
                 raise RuntimeError(
                     f"Unexpected shapes {g.weight.shape} {d.weight.shape}"
                 )
-            gs = low.prepare(g, bits)
+            gs = None if down_only else low.prepare(g, bits)
             ds = low.prepare(d, bits)
             self._sparse_states = (gs, ds, int(match[1]))
-            if implementation != "baseline":
+            if implementation != "baseline" and not down_only:
                 self._short_states = (
                     tuned.prepare(gs, 1),
                     tuned.prepare(ds, 2 if implementation.startswith("split") else 1),
                 )
-            g.weight.data = gs[0]
+            if gs is not None:
+                g.weight.data = gs[0]
             d.weight.data = ds[0]
         if (
             x.ndim != 2
@@ -60,7 +62,11 @@ def install():
             return x
         gs, ds, num = self._sparse_states
         path = implementation if len(x) <= 64 else "baseline"
-        if path == "baseline":
+        if down_only:
+            # Keep gate/up dense and use the sparse kernel only for down_proj.
+            gu = g(x.contiguous())
+            y = low.project(self.act_fn(gu), ds)
+        elif path == "baseline":
             gu = low.project(x.contiguous(), gs)
             y = low.project(self.act_fn(gu), ds)
         else:
@@ -75,7 +81,9 @@ def install():
                 num,
                 key[1],
                 len(x),
-                "gate_up_proj down_proj CUTLASS",
+                "dense_gate_up sparse_down CUTLASS"
+                if down_only
+                else "gate_up_proj down_proj CUTLASS",
                 path,
                 file=sys.stderr,
                 flush=True,

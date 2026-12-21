@@ -1,6 +1,6 @@
 """Build independent FP8 and NVFP4 checkpoints, keeping the original non-MLP tensors."""
 
-import json, struct, sys, time
+import json, struct, sys, time, os
 import torch
 from safetensors import safe_open
 from paths import quant_paths, DEST
@@ -70,6 +70,7 @@ class Sink:
 
     def save_layer(self, i, gu, down):
         rec = {"layer": i}
+        down_only = os.getenv("Q38_DOWN_ONLY") == "1"
         for w, names in [(gu, ["gate", "up"]), (down, ["down"])]:
             if self.kind == "nvfp4":
                 glob = w.abs().amax().float() / (6.0 * 448.0)
@@ -80,13 +81,15 @@ class Sink:
                     self.store(key + "weight_scale", scale)
                     self.store(key + "weight_scale_2", glob)
                     pairs = (data & 119).ne(0)
-                    assert pairs.view(-1, 4).sum(1).max() <= 2
+                    if not (down_only and names == ["gate", "up"]):
+                        assert pairs.view(-1, 4).sum(1).max() <= 2
                     rec[proj] = pairs.sum().item()
                 else:
                     data, scale = quant_fp8(part)
                     self.store(key + "weight_scale_inv", scale)
                     nonzero = (data.view(torch.uint8) & 127).ne(0)
-                    assert nonzero.view(-1, 4).sum(1).max() <= 2
+                    if not (down_only and names == ["gate", "up"]):
+                        assert nonzero.view(-1, 4).sum(1).max() <= 2
                     rec[proj] = nonzero.sum().item()
                 self.store(key + "weight", data)
         return rec

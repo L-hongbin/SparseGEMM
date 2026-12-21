@@ -147,10 +147,13 @@ def main(sink=None):
     )
     args = embed_positions(cfg, x[:8])
     print("calibration", x.shape, x.dtype, sha, flush=True)
-    gu_solver, down_solver = Solver(34816, pair), Solver(5120, pair)
+    down_only = os.getenv("Q38_DOWN_ONLY") == "1"
+    gu_solver = None if down_only else Solver(34816, pair)
+    down_solver = Solver(5120, pair)
     report = dict(
         method="SparseGPT",
         pattern="paired 4:8" if pair else "2:4",
+        projections="down_only" if down_only else "gate_up_and_down",
         axis="K",
         block=BLOCK,
         damping=DAMP,
@@ -182,7 +185,7 @@ def main(sink=None):
         mlp = layer.mlp
         before = torch.cat([layer.post_attention_layernorm(b) for b in x.split(8)])
         w = torch.cat([mlp.gate_proj.weight, mlp.up_proj.weight])
-        gu = gu_solver.prune(w, inverse_factor(before))
+        gu = w if down_only else gu_solver.prune(w, inverse_factor(before))
         gate, up = gu.chunk(2)
         del w
         mid = torch.cat(

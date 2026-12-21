@@ -71,7 +71,8 @@ if __name__ == "__main__":
         while not (MODEL / "sparse_mlp.json").exists():
             time.sleep(10)
         with ThreadPoolExecutor(4) as pool:
-            gpus = {"bf16": [1, 2, 3, 0], "fp8": [0, 1], "nvfp4": [2, 3]}[KIND]
+            default_gpus = {"bf16": [1, 2, 3, 0], "fp8": [0, 1], "nvfp4": [2, 3]}[KIND]
+            gpus = [int(x) for x in os.environ.get("Q38_GPUS", ",".join(map(str, default_gpus))).split(",")]
             list(pool.map(generate, gpus))
         assert complete(TAG, COUNTS)
         print(time.ctime(), "Generation complete", flush=True)

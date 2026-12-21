@@ -5,6 +5,7 @@ import sys
 from functools import wraps
 import torch
 import torch.nn.functional as F
+import os
 
 
 def compress(w):
@@ -43,6 +44,7 @@ def install():
     if getattr(cls.forward, "_q38_weights", False):
         return
     original = cls.forward
+    down_only = os.getenv("Q38_DOWN_ONLY") == "1"
     seen = set()
 
     @wraps(original)
@@ -62,7 +64,8 @@ def install():
                 raise RuntimeError("Unexpected weight shapes")
             # Replace both dense buffers before graph capture. This inference
             # worker never uses or serializes the original Linear modules.
-            g.weight.data = compress(g.weight.data)
+            if not down_only:
+                g.weight.data = compress(g.weight.data)
             d.weight.data = compress(d.weight.data)
             self._weight_layer = int(match[1])
         if (
@@ -74,7 +77,7 @@ def install():
             raise RuntimeError(f"Unsupported input {x.shape} {x.dtype}")
         if x.shape[0] == 0:
             return x
-        y = project(x.contiguous(), g.weight)
+        y = F.linear(x, g.weight) if down_only else project(x.contiguous(), g.weight)
         z = project(self.act_fn(y), d.weight)
         key = (self._weight_layer, "small" if len(x) <= 64 else "large")
         if key not in seen:
@@ -83,7 +86,9 @@ def install():
                 key[0],
                 key[1],
                 len(x),
-                "gate_up_proj down_proj cuSPARSELt",
+                "dense_gate_up sparse_down cuSPARSELt"
+                if down_only
+                else "gate_up_proj down_proj cuSPARSELt",
                 file=sys.stderr,
                 flush=True,
             )

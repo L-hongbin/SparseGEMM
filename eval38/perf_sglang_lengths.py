@@ -7,11 +7,13 @@ import perf_xhigh_final as bench
 
 KIND = sys.argv[1]
 GPU = int(os.environ.get("Q38_BENCH_GPU", "0"))
+DOWN_ONLY = os.environ.get("Q38_DOWN_ONLY") == "1"
 PORT = 31205 + GPU
 URL = f"http://127.0.0.1:{PORT}"
 LENGTHS = (4096, 8192, 16384)
 VARIANTS = ("dense", "mlp", "weight") if KIND == "bf16" else ("dense", "mlp", "weight", "tritonm", "fa4_sparse")
 OUT = ROOT / "eval38" / "perf_sglang_lengths"
+FILE_PREFIX = KIND + ("_down_only" if DOWN_ONLY else "")
 
 
 def launch(variant):
@@ -57,7 +59,7 @@ def verify(variant, text):
 def run_variant(variant):
     result = {}
     for length in LENGTHS:
-        existing = OUT / f"{KIND}_{variant}_{length}.jsonl"
+        existing = OUT / f"{FILE_PREFIX}_{variant}_{length}.jsonl"
         if existing.exists() and existing.stat().st_size:
             try:
                 result[str(length)] = json.loads(existing.read_text().splitlines()[-1])
@@ -67,7 +69,7 @@ def run_variant(variant):
                 pass
         args, env = launch(variant)
         args = configure(args, length)
-        log = OUT / f"{KIND}_{variant}_{length}.{time.time_ns()}.server.log"
+        log = OUT / f"{FILE_PREFIX}_{variant}_{length}.{time.time_ns()}.server.log"
         proc = start(args, log, env, ROOT)
         print(time.ctime(), "starting", KIND, variant, length, proc.pid, flush=True)
         try:
@@ -79,14 +81,14 @@ def run_variant(variant):
                 time.sleep(2)
             else:
                 raise TimeoutError(log)
-            benchlog = OUT / f"{KIND}_{variant}_{length}.benchmark.log"
+            benchlog = OUT / f"{FILE_PREFIX}_{variant}_{length}.benchmark.log"
             cmd = [
                 "/opt/sglang/bin/python", "-m", "sglang.benchmark.one_batch_server",
                 "--model-path", str(ROOT.parent / "model/Qwen3.8-27B"), "--base-url", URL, "--backend", "sglang",
                 "--dataset-name", "random-ids", "--batch-size", "64",
                 "--input-len", "9006", "--output-len", str(length),
                 "--skip-warmup", "--skip-token-capacity-check", "--show-report",
-                "--result-filename", str(OUT / f"{KIND}_{variant}_{length}.jsonl"),
+                "--result-filename", str(OUT / f"{FILE_PREFIX}_{variant}_{length}.jsonl"),
             ]
             with benchlog.open("w") as f:
                 subprocess.run(cmd, stdout=f, stderr=subprocess.STDOUT, check=True, timeout=7200)
@@ -105,8 +107,10 @@ def run_variant(variant):
 
 def main():
     OUT.mkdir(exist_ok=True)
-    all_results = {v: run_variant(v) for v in VARIANTS}
-    (OUT / f"{KIND}.json").write_text(json.dumps(all_results, indent=2))
+    only = os.environ.get("Q38_ONLY_VARIANT")
+    variants = (only,) if only else VARIANTS
+    all_results = {v: run_variant(v) for v in variants}
+    (OUT / f"{FILE_PREFIX}.json").write_text(json.dumps(all_results, indent=2))
 
 
 if __name__ == "__main__":

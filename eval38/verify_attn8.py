@@ -138,7 +138,11 @@ def verify(
             mlp="weight " + MASK,
             mlp_layers=64,
             mlp_dtype=KIND,
-            projections=["gate_up_proj", "down_proj"],
+            projections=(
+                ["down_proj"]
+                if os.environ.get("Q38_DOWN_ONLY") == "1"
+                else ["gate_up_proj", "down_proj"]
+            ),
             gemm=GEMM,
             weight_implementation=IMPL,
         )
