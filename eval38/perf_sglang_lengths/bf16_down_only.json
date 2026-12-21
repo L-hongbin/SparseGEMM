@@ -1,0 +1,63 @@
+{
+  "weight": {
+    "4096": {
+      "run_name": "default",
+      "batch_size": 64,
+      "input_len": 9006,
+      "output_len": 4096,
+      "latency": 155.5416,
+      "input_throughput": 5083.22,
+      "output_throughput": 6219.02,
+      "overall_throughput": 5391.02,
+      "last_ttft": 113.3896,
+      "last_gen_throughput": 97.0,
+      "acc_length": -1.0,
+      "total_output_tokens": 262144,
+      "num_early_stopped": 0,
+      "steady_state_output_throughput": null,
+      "steady_state_window_s": null,
+      "cache_hit_rate": null
+    },
+    "8192": {
+      "run_name": "default",
+      "batch_size": 64,
+      "input_len": 9006,
+      "output_len": 8192,
+      "latency": 296.4734,
+      "input_throughput": 2715.26,
+      "output_throughput": 6226.86,
+      "overall_throughput": 3712.55,
+      "last_ttft": 212.2755,
+      "last_gen_throughput": 96.66,
+      "acc_length": -1.0,
+      "total_output_tokens": 524288,
+      "num_early_stopped": 0,
+      "steady_state_output_throughput": null,
+      "steady_state_window_s": null,
+      "cache_hit_rate": null
+    },
+    "16384": {
+      "run_name": "default",
+      "batch_size": 64,
+      "input_len": 9006,
+      "output_len": 16384,
+      "latency": 582.8177,
+      "input_throughput": 1475.65,
+      "output_throughput": 5455.04,
+      "overall_throughput": 2788.11,
+      "last_ttft": 390.5962,
+      "last_gen_throughput": 545.97,
+      "acc_length": -1.0,
+      "total_output_tokens": 1048576,
+      "num_early_stopped": 0,
+      "steady_state_output_throughput": null,
+      "steady_state_window_s": null,
+      "cache_hit_rate": null,
+      "kind": "bf16",
+      "variant": "weight",
+      "length": 16384,
+      "batch": 64,
+      "input_tokens": 576384
+    }
+  }
+}
