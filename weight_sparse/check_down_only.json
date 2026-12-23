@@ -1,22 +1,32 @@
 {
   "changed_down_proj": 64,
   "unchanged_gate_up_proj": 128,
+  "timed_layers": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
   "1": {
-    "dense_down_us": 39.664000272750854,
-    "sparse_down_us": 38.816001266241074,
-    "speedup": 1.021846634863115,
+    "dense_down_us": 31.87200054526329,
+    "sparse_down_us": 33.927999436855316,
+    "speedup": 0.9394011163134295,
     "relative_l2": 4.846952288062312e-05
   },
   "64": {
-    "dense_down_us": 42.67200082540512,
-    "sparse_down_us": 36.80000081658363,
-    "speedup": 1.1595652140903028,
+    "dense_down_us": 36.39599867165089,
+    "sparse_down_us": 31.543999910354614,
+    "speedup": 1.1538168518604248,
     "relative_l2": 6.788956670789048e-05
   },
   "257": {
-    "dense_down_us": 59.728000313043594,
-    "sparse_down_us": 73.64800199866295,
-    "speedup": 0.810992813004322,
+    "dense_down_us": 53.76200005412102,
+    "sparse_down_us": 65.225999802351,
+    "speedup": 0.8242418700676356,
     "relative_l2": 0.0003866975021082908
   },
   "groups_by_nnz": {

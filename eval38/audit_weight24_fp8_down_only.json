@@ -1,0 +1,74 @@
+{
+  "ifbench": {
+    "n": 300,
+    "missing_think_close": 18,
+    "length": 3,
+    "stop_without_close": 16,
+    "empty": 2,
+    "gpus": {
+      "2": 127,
+      "6": 96,
+      "4": 77
+    }
+  },
+  "gpqa": {
+    "n": 198,
+    "missing_think_close": 9,
+    "length": 8,
+    "stop_without_close": 1,
+    "empty": 8,
+    "gpus": {
+      "2": 85,
+      "6": 51,
+      "4": 62
+    }
+  },
+  "realworldqa": {
+    "n": 765,
+    "missing_think_close": 0,
+    "length": 0,
+    "stop_without_close": 0,
+    "empty": 0,
+    "gpus": {
+      "6": 244,
+      "4": 195,
+      "2": 326
+    }
+  },
+  "erqa": {
+    "n": 400,
+    "missing_think_close": 0,
+    "length": 0,
+    "stop_without_close": 0,
+    "empty": 0,
+    "gpus": {
+      "2": 167,
+      "6": 117,
+      "4": 116
+    }
+  },
+  "lcb": {
+    "n": 1055,
+    "missing_think_close": 22,
+    "length": 21,
+    "stop_without_close": 1,
+    "empty": 21,
+    "gpus": {
+      "2": 443,
+      "4": 309,
+      "6": 303
+    }
+  },
+  "omni": {
+    "n": 1355,
+    "missing_think_close": 2,
+    "length": 2,
+    "stop_without_close": 1,
+    "empty": 2,
+    "gpus": {
+      "6": 414,
+      "2": 561,
+      "4": 380
+    }
+  }
+}

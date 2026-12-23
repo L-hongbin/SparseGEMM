@@ -1,6 +1,8 @@
 # SGLang 长序列效率补测
 
-**口径**　使用 SGLang `one_batch_server`，单卡 TP=1，64 路并发，随机 token 输入 9,006 tokens/请求，关闭 EOS，固定生成 4,096、8,192、16,384 tokens，每个配置运行一次。记录端到端延迟、最后请求 TTFT、输入吞吐、输出吞吐、整体吞吐和解码阶段 generation throughput。输出吞吐变化率按同精度、同生成长度的稠密配置计算。
+> 本表保留历史数据，`weight` 表示联合剪枝 gate/up 和 down。单独剪枝 down 的测试和更新后的 BF16 16K 基线见[同精度 Dense 对照](mlp_down_comparison.md)。
+
+**口径**　使用 SGLang `one_batch_server`，单卡 TP=1，一次提交 64 个请求，随机 token 输入 9,006 tokens/请求，关闭 EOS，固定生成 4,096、8,192、16,384 tokens，每个配置运行一次。记录端到端延迟、最后请求 TTFT、输入吞吐、输出吞吐、整体吞吐和解码阶段 generation throughput。输出吞吐变化率按同精度、同生成长度的稠密配置计算。
 
 | 精度 | 长度 | 配置 | 延迟(s) | TTFT(s) | 输入 tok/s | 输出 tok/s | 整体 tok/s | 解码 tok/s | 输出吞吐变化 |
 |:---|---:|:---|---:|---:|---:|---:|---:|---:|---:|
@@ -46,4 +48,4 @@
 
 ## 读法
 
-正值表示输出吞吐高于同精度同长度稠密版，负值表示低于稠密版。TTFT 是最后一个请求获得首 token 的时间，解码 tok/s 是 SGLang 服务端最后一段 generation throughput。该补测使用随机 token 输入和固定输出长度，适合比较系统效率，不代表自然任务质量。
+SGLang 的输出吞吐用全部输出 token 除以总延迟减去最后请求 TTFT 的差。请求分批时，分子包含此前已完成的输出，不能据此判断解码加速。比较固定工作量请看延迟和整体吞吐。TTFT 是最后一个请求获得首 token 的时间，解码 tok/s 是 SGLang 服务端最后一段 generation throughput。该补测使用随机 token 输入和固定输出长度，适合比较系统效率，不代表自然任务质量。

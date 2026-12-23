@@ -3,6 +3,12 @@
 B200/SM100 上的结构化稀疏 GEMM、Qwen3.8-27B MLP 激活与权重稀疏、以及 FA4 Attention 稀疏实验归档。
 仓库同时保存 kernel 源码、数值校验、SASS 摘录、CUDA Graph benchmark 和 SGLang 集成记录。
 
+## 实验报告
+
+- [down_proj 权重稀疏与 MLP 激活稀疏对比](eval38/mlp_down_comparison.md)汇总 BF16、FP8、NVFP4 相对 Dense 的六项 xhigh 分数与 SGLang 端到端吞吐。
+- [down_proj 权重稀疏调优](weight_sparse/down_dispatch_results.md)记录 4K 至 32K 的吞吐、延迟、算子计时和稀疏 GEMM 调用校验。
+- [联合权重稀疏与 Attention 实验](eval38/qwen38_xhigh_sparse_comparison.md)涵盖同时剪枝 gate/up 和 down 的结果及两种 Attention 稀疏实现。
+
 ## 项目索引
 
 | 目录 | 内容 | 主要入口 |

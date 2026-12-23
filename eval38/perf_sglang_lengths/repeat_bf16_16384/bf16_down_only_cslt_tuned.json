@@ -1,0 +1,73 @@
+{
+  "dense": {
+    "run_name": "default",
+    "batch_size": 64,
+    "input_len": 9006,
+    "output_len": 16384,
+    "latency": 634.5403,
+    "input_throughput": 1386.19,
+    "output_throughput": 4793.8,
+    "overall_throughput": 2560.85,
+    "last_ttft": 415.8043,
+    "last_gen_throughput": 484.96,
+    "acc_length": -1.0,
+    "total_output_tokens": 1048576,
+    "num_early_stopped": 0,
+    "steady_state_output_throughput": null,
+    "steady_state_window_s": null,
+    "cache_hit_rate": null,
+    "kind": "bf16",
+    "variant": "dense",
+    "length": 16384,
+    "batch": 64,
+    "input_tokens": 576384,
+    "server_log": "bf16_down_only_dense_16384.1797950838884443630.server.log",
+    "max_total_num_tokens": 1473728,
+    "decode_batch_sizes": [
+      57,
+      7
+    ],
+    "decode_phases": [
+      57,
+      7
+    ],
+    "end_to_end_output_throughput": 1652.5,
+    "gpu": 3
+  },
+  "weight": {
+    "run_name": "default",
+    "batch_size": 64,
+    "input_len": 9006,
+    "output_len": 16384,
+    "latency": 619.404,
+    "input_throughput": 1417.7,
+    "output_throughput": 4926.59,
+    "overall_throughput": 2623.43,
+    "last_ttft": 406.564,
+    "last_gen_throughput": 498.09,
+    "acc_length": -1.0,
+    "total_output_tokens": 1048576,
+    "num_early_stopped": 0,
+    "steady_state_output_throughput": null,
+    "steady_state_window_s": null,
+    "cache_hit_rate": null,
+    "kind": "bf16",
+    "variant": "weight",
+    "length": 16384,
+    "batch": 64,
+    "input_tokens": 576384,
+    "server_log": "bf16_down_only_cslt_tuned_weight_16384.1797950838897656919.server.log",
+    "max_total_num_tokens": 1473728,
+    "decode_batch_sizes": [
+      57,
+      7
+    ],
+    "decode_phases": [
+      57,
+      7
+    ],
+    "end_to_end_output_throughput": 1692.88,
+    "implementation": "cslt_tuned",
+    "gpu": 7
+  }
+}
