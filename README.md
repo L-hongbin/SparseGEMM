@@ -5,6 +5,8 @@ B200/SM100 上的结构化稀疏 GEMM、Qwen3.8-27B MLP 激活与权重稀疏、
 
 ## 实验报告
 
+**[Qwen3.8-27B 稀疏推理实验总表](eval38/qwen38_xhigh_results.md)** 对照官方分数与本地 Dense，分列 Attention 激活、MLP 激活、gate/up/down 联合权重和仅 down 权重四组实验的六项 xhigh 得分与 SGLang 效率。
+
 - [down_proj 权重稀疏与 MLP 激活稀疏对比](eval38/mlp_down_comparison.md)汇总 BF16、FP8、NVFP4 相对 Dense 的六项 xhigh 分数与 SGLang 端到端吞吐。
 - [down_proj 权重稀疏调优](weight_sparse/down_dispatch_results.md)记录 4K 至 32K 的吞吐、延迟、算子计时和稀疏 GEMM 调用校验。
 - [联合权重稀疏与 Attention 实验](eval38/qwen38_xhigh_sparse_comparison.md)涵盖同时剪枝 gate/up 和 down 的结果及两种 Attention 稀疏实现。
@@ -18,7 +20,7 @@ B200/SM100 上的结构化稀疏 GEMM、Qwen3.8-27B MLP 激活与权重稀疏、
 | `weight_sparse/` | gate/up/down 权重稀疏、SparseGPT、Split-K kernel | `weight_sparse/wgemm*.cu`、`weight_sparse/README.md` |
 | `fa4_sparse/` | FA4 Attention 在线 2:4 稀疏、分页 KV、BF16/FP8 | `fa4_sparse/native.py`、`fa4_sparse/paged.py` |
 | `compare_sparse/` | FA4、TritonM、Dense Attention 的单层和整图对照 | `compare_sparse/README.md` |
-| `eval38/` | Qwen3.8-27B xhigh benchmark、服务日志和汇总报告 | `eval38/qwen38_xhigh_sparse_comparison.md` |
+| `eval38/` | Qwen3.8-27B xhigh benchmark、服务日志和汇总报告 | [稀疏推理实验总表](eval38/qwen38_xhigh_results.md) |
 
 ## 当前 MLP kernel
 
