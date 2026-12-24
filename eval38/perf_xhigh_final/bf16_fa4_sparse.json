@@ -1,0 +1,74 @@
+{
+  "weights": "bf16",
+  "variant": "fa4_sparse",
+  "reasoning_effort": "xhigh",
+  "batch": 64,
+  "prompt_tokens": 9006,
+  "length": 2048,
+  "rounds": [
+    {
+      "seconds": 32.98370297497604,
+      "tokens": 131072,
+      "tps": 3973.8412663805893
+    },
+    {
+      "seconds": 33.022698608925566,
+      "tokens": 131072,
+      "tps": 3969.1486620228275
+    },
+    {
+      "seconds": 33.08748398500029,
+      "tokens": 131072,
+      "tps": 3961.3770590540976
+    }
+  ],
+  "env": {
+    "CUDA_VISIBLE_DEVICES": "2",
+    "SGLANG_JIT_DEEPGEMM_PRECOMPILE": "0",
+    "FA4_SPARSE_SPLIT_KV": "auto",
+    "Q38_REQUIRE_SPARSE_BF16": "1",
+    "Q38_FA4_LOOKAHEAD": "1",
+    "Q38_BALANCED_DECODE": "1"
+  },
+  "cmd": [
+    "/opt/sglang/bin/python",
+    "-m",
+    "fa4_sparse.launch",
+    "--model-path",
+    "/fsx/lihongbin/Models/Qwen3.8-27B",
+    "--chat-template",
+    "/fsx/lihongbin/Models/Qwen3.8-27B/chat_template.jinja",
+    "--port",
+    "31202",
+    "--host",
+    "127.0.0.1",
+    "--served-model-name",
+    "q38",
+    "--max-running-requests",
+    "64",
+    "--cuda-graph-max-bs",
+    "64",
+    "--mem-fraction-static",
+    "0.86",
+    "--attention-backend",
+    "fa4",
+    "--page-size",
+    "128",
+    "--kv-cache-dtype",
+    "bf16",
+    "--disable-radix-cache",
+    "--max-mamba-cache-size",
+    "80",
+    "--max-total-tokens",
+    "327680",
+    "--context-length",
+    "40960",
+    "--cuda-graph-bs",
+    "1",
+    "32",
+    "64",
+    "--disable-piecewise-cuda-graph"
+  ],
+  "log": "bf16_fa4_sparse.1798127839748081877.log",
+  "tps": 3969.1486620228275
+}

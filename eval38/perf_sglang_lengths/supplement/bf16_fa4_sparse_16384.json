@@ -1,0 +1,78 @@
+{
+  "dense": {
+    "16384": {
+      "run_name": "default",
+      "batch_size": 64,
+      "input_len": 9006,
+      "output_len": 16384,
+      "latency": 628.1755,
+      "input_throughput": 1403.55,
+      "output_throughput": 4820.7,
+      "overall_throughput": 2586.79,
+      "last_ttft": 410.6604,
+      "last_gen_throughput": 487.12,
+      "acc_length": -1.0,
+      "total_output_tokens": 1048576,
+      "num_early_stopped": 0,
+      "steady_state_output_throughput": null,
+      "steady_state_window_s": null,
+      "cache_hit_rate": null,
+      "kind": "bf16",
+      "variant": "dense",
+      "length": 16384,
+      "batch": 64,
+      "input_tokens": 576384,
+      "server_log": "bf16_down_only_dense_16384.1797908608208417035.server.log",
+      "max_total_num_tokens": 1473728,
+      "decode_batch_sizes": [
+        57,
+        7
+      ],
+      "end_to_end_output_throughput": 1669.24,
+      "decode_phases": [
+        57,
+        7
+      ],
+      "model": "Qwen3.8-27B",
+      "available_before_load_gb": 177.61,
+      "context_length": 40960
+    }
+  },
+  "fa4_sparse": {
+    "16384": {
+      "run_name": "default",
+      "batch_size": 64,
+      "input_len": 9006,
+      "output_len": 16384,
+      "latency": 621.4224,
+      "input_throughput": 1381.18,
+      "output_throughput": 5137.31,
+      "overall_throughput": 2614.9,
+      "last_ttft": 417.3124,
+      "last_gen_throughput": 538.53,
+      "acc_length": -1.0,
+      "total_output_tokens": 1048576,
+      "num_early_stopped": 0,
+      "steady_state_output_throughput": null,
+      "steady_state_window_s": null,
+      "cache_hit_rate": null,
+      "kind": "bf16",
+      "variant": "fa4_sparse",
+      "length": 16384,
+      "batch": 64,
+      "input_tokens": 576384,
+      "server_log": "bf16_fa4_sparse_16384.1798126786920237020.server.log",
+      "max_total_num_tokens": 1473664,
+      "decode_batch_sizes": [
+        57,
+        7
+      ],
+      "decode_phases": [
+        57,
+        7
+      ],
+      "end_to_end_output_throughput": 1687.38,
+      "gpu": 1
+    }
+  }
+}

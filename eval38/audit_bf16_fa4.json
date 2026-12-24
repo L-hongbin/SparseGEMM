@@ -1,0 +1,74 @@
+{
+  "erqa": {
+    "samples": 400,
+    "target_mismatches": 0,
+    "params_mismatches": 0,
+    "prompt_token_mismatches": 0,
+    "empty": 0,
+    "limit": 0,
+    "completion_tokens": 1706733,
+    "gpu2": 118,
+    "gpu0": 151,
+    "gpu1": 131
+  },
+  "gpqa": {
+    "samples": 198,
+    "target_mismatches": 0,
+    "params_mismatches": 0,
+    "prompt_token_mismatches": 0,
+    "empty": 10,
+    "limit": 10,
+    "completion_tokens": 2971990,
+    "gpu2": 71,
+    "gpu1": 60,
+    "gpu0": 67
+  },
+  "ifbench": {
+    "samples": 300,
+    "target_mismatches": 0,
+    "params_mismatches": 0,
+    "prompt_token_mismatches": 0,
+    "empty": 1,
+    "limit": 1,
+    "completion_tokens": 2508230,
+    "gpu0": 119,
+    "gpu2": 81,
+    "gpu1": 100
+  },
+  "lcb": {
+    "samples": 1055,
+    "target_mismatches": 0,
+    "params_mismatches": 0,
+    "prompt_token_mismatches": 0,
+    "empty": 7,
+    "limit": 7,
+    "completion_tokens": 18479895,
+    "gpu0": 382,
+    "gpu1": 351,
+    "gpu2": 322
+  },
+  "omni": {
+    "samples": 1355,
+    "target_mismatches": 0,
+    "params_mismatches": 0,
+    "prompt_token_mismatches": 0,
+    "empty": 1,
+    "limit": 0,
+    "completion_tokens": 2194655,
+    "gpu2": 432,
+    "gpu0": 502,
+    "gpu1": 421
+  },
+  "realworldqa": {
+    "samples": 765,
+    "target_mismatches": 0,
+    "params_mismatches": 0,
+    "prompt_token_mismatches": 0,
+    "empty": 0,
+    "limit": 0,
+    "completion_tokens": 708514,
+    "gpu2": 253,
+    "gpu0": 274,
+    "gpu1": 238
+  }
+}

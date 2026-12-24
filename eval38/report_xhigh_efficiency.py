@@ -49,6 +49,81 @@ def metrics(row, dense):
     return row["last_ttft"], row["overall_throughput"], output, dense["latency"] / row["latency"] - 1
 
 
+def configurations(variant, label):
+    if variant == "down":
+        return [("dense", "Dense"), ("mlp", "激活稀疏"), ("down", "权重稀疏")]
+    return [("dense", "Dense"), (variant, label)]
+
+
+def down_scores(text):
+    """Reuse the exact score cells (including the official column) from sections 1.2 and 2.2."""
+    def grid(anchor):
+        part = text.split(f'<a id="{anchor}"></a>', 1)[1]
+        table = re.search(r"^\| 任务 \| 官方 \|.*?(?=\n\n)", part, re.M | re.S).group()
+        return table, [line.strip("| ").split(" | ") for line in table.splitlines()]
+
+    _, mlp = grid("mlp")
+    old, weight = grid("down")
+    width = (len(weight[0]) - 2) // len(KINDS)
+    assert width in (2, 3) and len(mlp) == len(weight) == 9
+    updated = []
+    for index, (a, w) in enumerate(zip(mlp, weight)):
+        assert a[:2] == w[:2]
+        row = a[:2]
+        for j, k in enumerate(KINDS):
+            left, right = 2 + 2*j, 2 + width*j
+            assert a[left] == w[right]
+            if index == 0:
+                row.extend([k.upper() + " " + name for name in ("Dense", "激活稀疏", "权重稀疏")])
+            else:
+                row.extend([a[left], a[left + 1], w[right + width - 1]])
+        updated.append(row)
+    return old, updated
+
+
+def add_accuracy(book, text):
+    _, grid = down_scores(text)
+    sheet = book.create_sheet("down 精度对比")
+    sheet.freeze_panes = "C3"
+    sheet.sheet_view.showGridLines = False
+    sheet.page_setup.orientation = "landscape"
+    sheet.sheet_properties.pageSetUpPr.fitToPage = True
+    sheet.page_setup.fitToWidth = 1
+    sheet.page_setup.fitToHeight = 1
+    for col, title in enumerate(grid[0], 1):
+        sheet.column_dimensions[get_column_letter(col)].width = 25 if col == 1 else 21
+        if col < 3:
+            sheet.merge_cells(start_row=1, end_row=2, start_column=col, end_column=col)
+            sheet.cell(1, col, title)
+        else:
+            kind, mode = title.split()
+            if mode == "Dense":
+                sheet.merge_cells(start_row=1, end_row=1, start_column=col, end_column=col+2)
+                sheet.cell(1, col, kind)
+            sheet.cell(2, col, mode)
+    for i, row in enumerate(grid[2:], 3):
+        for j, value in enumerate(row, 1):
+            value = value.strip("*")
+            if j == 1 or value == "—":
+                sheet.cell(i, j, value)
+                continue
+            score, _, suffix = value.partition(" ")
+            cell = sheet.cell(i, j, float(score))
+            cell.number_format = ("0.0" if j == 2 else "0.000") + (f'" {suffix}"' if suffix else "")
+    for i, row in enumerate(sheet.rows, 1):
+        sheet.row_dimensions[i].height = 25
+        for cell in row:
+            j = cell.column
+            bg = ("173854", "54648C", "176E78", "325F97")[(j-3)//3+1] if i <= 2 else (
+                "D9E6F2" if i == 9 else ("F2F6FA", "E2F3F2", "FFF1DB")[(j-3)%3] if j > 2 else "F2F6FA"
+            )
+            cell.fill = PatternFill("solid", fgColor=bg)
+            cell.alignment = Alignment(horizontal="center", vertical="center")
+            cell.font = Font(name="Calibri", size=11, bold=i <= 2 or i == 9, color="FFFFFF" if i <= 2 else "18364B")
+    sheet.merge_cells("A11:K11")
+    sheet["A11"] = "激活稀疏筛选 down 的输入，权重稀疏只剪枝 down 的权重。括号为相对同精度 Dense 的变化，单位为百分点。"
+
+
 def add_sheet(book, rows, variant, name, label, kinds):
     sheet = book.create_sheet(name)
     sheet.sheet_view.showGridLines = False
@@ -92,11 +167,11 @@ def add_sheet(book, rows, variant, name, label, kinds):
     for n in LENGTHS:
         if not any((kind, variant, n) in rows for kind in kinds):
             continue
-        for v in ("dense", variant):
+        for v, display in configurations(variant, label):
             line += 1
             sheet.row_dimensions[line].height = 25
-            bg = "F2F6FA" if v == "dense" else "E2F3F2"
-            put(line, 1, f"{n//1024}K · " + ("Dense" if v == "dense" else label),
+            bg = {"dense": "F2F6FA", "down": "FFF1DB"}.get(v, "E2F3F2")
+            put(line, 1, f"{n//1024}K · " + display,
                 bg, bold=v != "dense", align="left")
             for i, k in enumerate(kinds):
                 r = rows.get((k, v, n))
@@ -115,12 +190,12 @@ def add_sheet(book, rows, variant, name, label, kinds):
 def table(rows, variant, label, kinds):
     columns = [k.upper() + " " + m for k in kinds for m in ("TTFT (s)", "Total tok/s", "Output tok/s")]
     lines = ["| 输出与配置 | " + " | ".join(columns) + " |", "| --- |" + " ---: |" * len(columns)]
-    changes = []
+    changes = {v: [] for v, _ in configurations(variant, label)[1:]}
     for n in LENGTHS:
         if not any((kind, variant, n) in rows for kind in kinds):
             continue
-        for v in ("dense", variant):
-            cells = [f"{n//1024}K · " + ("Dense" if v == "dense" else label)]
+        for v, display in configurations(variant, label):
+            cells = [f"{n//1024}K · " + display]
             deltas = []
             for kind in kinds:
                 r = rows.get((kind, v, n))
@@ -134,12 +209,15 @@ def table(rows, variant, label, kinds):
                     cells.append(f"{val:,.2f}" + (f" ({delta:+.2%})" if v != "dense" else ""))
                     deltas.append(delta)
             if v != "dense":
-                changes.append(deltas)
+                changes[v].append(deltas)
             lines.append("| " + " | ".join(cells) + " |")
     for n in (3, 4):
-        if len(changes) >= n:
-            cells = [f"**4K–{LENGTHS[n-1]//1024}K 平均变化**"]
-            for vals in zip(*changes[:n]):
+        for v, display in configurations(variant, label)[1:]:
+            if len(changes[v]) < n:
+                continue
+            prefix = display + " · " if variant == "down" else ""
+            cells = [f"**{prefix}4K–{LENGTHS[n-1]//1024}K 平均变化**"]
+            for vals in zip(*changes[v][:n]):
                 cells.append(f"**{sum(vals)/n:+.2%}**" if None not in vals else "—")
             lines.append("| " + " | ".join(cells) + " |")
     return "\n".join(lines)
@@ -148,12 +226,12 @@ def table(rows, variant, label, kinds):
 def update_sections(rows):
     path = BASE / "qwen38_xhigh_results.md"
     text = path.read_text()
-    variants = [("fa4_sparse", "FA4"), ("mlp", "MLP"), ("weight", "联合剪枝"), ("down", "仅 down")]
+    variants = [("fa4_sparse", "FA4"), ("mlp", "MLP"), ("weight", "联合剪枝"), ("down", "权重稀疏")]
     blocks = []
     for variant, label in variants:
         kinds = ("fp8", "nvfp4") if variant == "fa4_sparse" else KINDS
         body = [table(rows, variant, label, kinds)]
-        timings = [(variant, label)]
+        timings = configurations(variant, label)[1:]
         if variant == "fa4_sparse":
             if ("bf16", variant, 4096) in rows:
                 body.extend(["", "##### BF16 · FA4", "", table(rows, variant, label, ("bf16",))])
@@ -181,7 +259,10 @@ def update_sections(rows):
     it = iter(blocks)
     text, count = markers.subn(lambda _: next(it), text)
     assert count == 4
-    path.write_text(text)
+    old, grid = down_scores(text)
+    combined = "\n".join("| " + " | ".join(row) + " |" for row in grid)
+    before, after = text.split('<a id="down"></a>', 1)
+    path.write_text(before + '<a id="down"></a>' + after.replace(old, combined, 1))
 
 
 def export_markdown(rows):
@@ -196,7 +277,7 @@ def export_markdown(rows):
         sections.append(("fa4_sparse", "BF16 Attention · FA4", "FA4", ("bf16",)))
     sections.extend([("mlp", "MLP 激活稀疏", "MLP", KINDS),
                      ("weight", "联合权重剪枝", "联合剪枝", KINDS),
-                     ("down", "仅剪枝 down", "仅 down", KINDS)])
+                     ("down", "down 投影 · MLP 激活稀疏与权重稀疏", "权重稀疏", KINDS)])
     for variant, title, label, kinds in sections:
         lines.extend(["## " + title, ""])
         lines.extend([table(rows, variant, label, kinds), ""])
@@ -208,7 +289,7 @@ def differences(book, rows):
     sheet.freeze_panes = "D2"
     sheet.sheet_view.showGridLines = False
     sheet.append(["配置", "精度", "输出", "Δ TTFT (s)", "Δ Total tok/s", "Δ Output tok/s"])
-    for v, label in (("fa4_sparse", "FA4"), ("mlp", "MLP 激活"), ("weight", "联合剪枝"), ("down", "仅 down")):
+    for v, label in (("fa4_sparse", "FA4"), ("mlp", "MLP 激活"), ("weight", "联合剪枝"), ("down", "权重稀疏")):
         for n in LENGTHS:
             for k in KINDS:
                 if (k, v, n) not in rows:
@@ -241,7 +322,8 @@ if __name__ == "__main__":
         add_sheet(wb, data, "fa4_sparse", "BF16 FA4", "FA4", ("bf16",))
     add_sheet(wb, data, "mlp", "MLP 激活稀疏", "MLP", KINDS)
     add_sheet(wb, data, "weight", "联合权重剪枝", "联合剪枝", KINDS)
-    add_sheet(wb, data, "down", "仅剪枝 down", "仅 down", KINDS)
+    add_sheet(wb, data, "down", "down 效率对比", "权重稀疏", KINDS)
+    add_accuracy(wb, (BASE / "qwen38_xhigh_results.md").read_text())
     differences(wb, data)
     out = BASE / "qwen38_xhigh_efficiency.xlsx"
     wb.save(out)
